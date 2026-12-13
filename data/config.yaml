@@ -1,0 +1,455 @@
+# ============================================================================
+# Luxe Owned-Stock Intelligence: simulation config
+# Every volume, weight and pattern strength lives here. generate.py reads this
+# file; nothing in the generator should be hard-coded.
+# ALL DATA PRODUCED FROM THIS FILE IS SIMULATED. Calibration: calibration/calibration_notes.md
+# Money is in ₹ lakh unless a key ends in _inr.
+# ============================================================================
+
+meta:
+  seed: 42
+  window_start: 2025-12-01
+  window_end: 2026-11-30
+  snapshot_date: 2026-12-12          # "today": live stock is as of this date
+  data_label: SIMULATED DATA
+  title: "Luxe Owned-Stock Intelligence (concept build by Tushar Gupta)"
+
+assumptions:                          # shown in the dashboard and marked "assumption"
+  annual_target: 1000                 # editable on dashboard
+  last_year_sales: 600                # from interview memory, unconfirmed
+
+volumes:
+  cars24_sold: 800
+  cars24_live: 70
+  spinny_listings: 1100               # delisted within window (proxy for sold)
+  spinny_live: 90
+
+# ---------------------------------------------------------------------------
+# Brands. weight = share of Cars24 rows. Brand-level effects are pattern 12.
+# ---------------------------------------------------------------------------
+brands:
+  Mercedes-Benz: {weight: 0.30, rare: false, retention_adj_per_yr: 0.00}
+  BMW:           {weight: 0.27, rare: false, retention_adj_per_yr: 0.00}
+  Audi:          {weight: 0.17, rare: false, retention_adj_per_yr: -0.005}
+  Land Rover:    {weight: 0.08, rare: true,  retention_adj_per_yr: -0.03}   # JLR depreciates fastest
+  Volvo:         {weight: 0.05, rare: true,  retention_adj_per_yr: 0.00}
+  Mini:          {weight: 0.04, rare: false, retention_adj_per_yr: 0.00}
+  Jaguar:        {weight: 0.03, rare: true,  retention_adj_per_yr: -0.03}   # JLR
+  Porsche:       {weight: 0.03, rare: true,  retention_adj_per_yr: 0.02}    # holds value
+  Lexus:         {weight: 0.03, rare: true,  retention_adj_per_yr: 0.02}    # holds value
+
+spinny_brand_weights:                 # Spinny luxury mix is a bit more Mercedes/Audi
+  Mercedes-Benz: 0.31
+  BMW: 0.25
+  Audi: 0.19
+  Land Rover: 0.08
+  Volvo: 0.05
+  Mini: 0.04
+  Jaguar: 0.03
+  Porsche: 0.03
+  Lexus: 0.02
+
+# ---------------------------------------------------------------------------
+# Segments: base days-to-sell before any multipliers (city, patterns, noise)
+# ---------------------------------------------------------------------------
+segments:
+  entry_sedan: {label: Entry sedan, base_days: 26}
+  mid_sedan:   {label: Mid sedan,   base_days: 24}
+  large_sedan: {label: Large sedan, base_days: 30}
+  entry_suv:   {label: Entry SUV,   base_days: 21}
+  mid_suv:     {label: Mid SUV,     base_days: 23}
+  large_suv:   {label: Large SUV,   base_days: 29}
+  ev:          {label: EV,          base_days: 27}   # pattern 10 multiplies further
+  hatch:       {label: Hatch,       base_days: 25}
+  performance: {label: Performance, base_days: 33}
+
+# ---------------------------------------------------------------------------
+# Models. new_price_lakh = approx current Delhi ex-showroom, mid variant,
+# post Sept-2025 GST change (±10%). w = share within brand.
+# fuels = fuel mix for a NEW-ish car; diesel share rises with age (see age_mix).
+# ---------------------------------------------------------------------------
+models:
+  # ----- Mercedes-Benz
+  A-Class Limousine:   {brand: Mercedes-Benz, segment: entry_sedan, new_price_lakh: 46,  w: 0.08, fuels: {Petrol: 0.65, Diesel: 0.35}, variants: ["A 200", "A 200d", "AMG A 35 4MATIC"]}
+  C-Class:             {brand: Mercedes-Benz, segment: mid_sedan,   new_price_lakh: 59,  w: 0.20, fuels: {Petrol: 0.40, Diesel: 0.45, Hybrid: 0.15}, variants: ["C 200 Avantgarde", "C 220d Progressive", "C 300d AMG Line"]}
+  E-Class:             {brand: Mercedes-Benz, segment: large_sedan, new_price_lakh: 79,  w: 0.18, fuels: {Petrol: 0.45, Diesel: 0.55}, variants: ["E 200 Exclusive", "E 220d Exclusive", "E 350d AMG Line"]}
+  S-Class:             {brand: Mercedes-Benz, segment: large_sedan, new_price_lakh: 185, w: 0.04, fuels: {Petrol: 0.40, Diesel: 0.60}, variants: ["S 350d", "S 450 4MATIC"]}
+  GLA:                 {brand: Mercedes-Benz, segment: entry_suv,   new_price_lakh: 51,  w: 0.12, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["GLA 200", "GLA 220d 4MATIC", "AMG GLA 35"]}
+  GLC:                 {brand: Mercedes-Benz, segment: mid_suv,     new_price_lakh: 76,  w: 0.14, fuels: {Petrol: 0.45, Diesel: 0.55}, variants: ["GLC 300 4MATIC", "GLC 220d 4MATIC"]}
+  GLE:                 {brand: Mercedes-Benz, segment: large_suv,   new_price_lakh: 102, w: 0.10, fuels: {Petrol: 0.30, Diesel: 0.70}, variants: ["GLE 300d 4MATIC", "GLE 450 4MATIC LWB"]}
+  GLS:                 {brand: Mercedes-Benz, segment: large_suv,   new_price_lakh: 135, w: 0.06, fuels: {Petrol: 0.35, Diesel: 0.65}, variants: ["GLS 450 4MATIC", "GLS 450d 4MATIC"]}
+  EQA:                 {brand: Mercedes-Benz, segment: ev,          new_price_lakh: 67,  w: 0.04, fuels: {Electric: 1.0}, variants: ["EQA 250+"]}
+  EQB:                 {brand: Mercedes-Benz, segment: ev,          new_price_lakh: 73,  w: 0.04, fuels: {Electric: 1.0}, variants: ["EQB 350 4MATIC"]}
+  # ----- BMW
+  2 Series Gran Coupe: {brand: BMW, segment: entry_sedan, new_price_lakh: 46,  w: 0.08, fuels: {Petrol: 0.60, Diesel: 0.40}, variants: ["218i M Sport", "220d M Sport"]}
+  3 Series:            {brand: BMW, segment: mid_sedan,   new_price_lakh: 74,  w: 0.12, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["320d Luxury Line", "330i M Sport", "M340i xDrive"]}
+  3 Series Gran Limousine: {brand: BMW, segment: mid_sedan, new_price_lakh: 62, w: 0.14, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["330Li Luxury Line", "330Li M Sport", "320Ld Luxury Line"]}
+  5 Series:            {brand: BMW, segment: large_sedan, new_price_lakh: 74,  w: 0.14, fuels: {Petrol: 0.45, Diesel: 0.55}, variants: ["520d Luxury Line", "530Li M Sport", "530i M Sport"]}
+  6 Series GT:         {brand: BMW, segment: mid_sedan,   new_price_lakh: 75,  w: 0.05, fuels: {Petrol: 0.45, Diesel: 0.55}, variants: ["620d Luxury Line", "630i M Sport"]}
+  7 Series:            {brand: BMW, segment: large_sedan, new_price_lakh: 185, w: 0.04, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["740Li M Sport", "730Ld"]}
+  X1:                  {brand: BMW, segment: entry_suv,   new_price_lakh: 50,  w: 0.16, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["sDrive18i xLine", "sDrive18d M Sport", "sDrive20d xLine"]}
+  X3:                  {brand: BMW, segment: mid_suv,     new_price_lakh: 75,  w: 0.10, fuels: {Petrol: 0.40, Diesel: 0.60}, variants: ["xDrive20d Luxury Line", "xDrive30i M Sport"]}
+  X5:                  {brand: BMW, segment: large_suv,   new_price_lakh: 100, w: 0.08, fuels: {Petrol: 0.35, Diesel: 0.65}, variants: ["xDrive30d M Sport", "xDrive40i M Sport"]}
+  X7:                  {brand: BMW, segment: large_suv,   new_price_lakh: 130, w: 0.04, fuels: {Petrol: 0.40, Diesel: 0.60}, variants: ["xDrive40i M Sport", "xDrive40d DPE"]}
+  i4:                  {brand: BMW, segment: ev,          new_price_lakh: 75,  w: 0.03, fuels: {Electric: 1.0}, variants: ["eDrive40", "eDrive35 M Sport"]}
+  iX:                  {brand: BMW, segment: ev,          new_price_lakh: 125, w: 0.02, fuels: {Electric: 1.0}, variants: ["xDrive40", "xDrive50"]}
+  # ----- Audi
+  A4:                  {brand: Audi, segment: entry_sedan, new_price_lakh: 47,  w: 0.22, fuels: {Petrol: 0.80, Diesel: 0.20}, variants: ["40 TFSI Premium Plus", "40 TFSI Technology", "35 TDI Technology"]}
+  A6:                  {brand: Audi, segment: large_sedan, new_price_lakh: 66,  w: 0.17, fuels: {Petrol: 0.70, Diesel: 0.30}, variants: ["45 TFSI Premium Plus", "45 TFSI Technology", "35 TDI Matrix"]}
+  Q3:                  {brand: Audi, segment: entry_suv,   new_price_lakh: 45,  w: 0.18, fuels: {Petrol: 0.70, Diesel: 0.30}, variants: ["40 TFSI Premium Plus", "40 TFSI Technology", "35 TDI quattro"]}
+  Q5:                  {brand: Audi, segment: mid_suv,     new_price_lakh: 67,  w: 0.17, fuels: {Petrol: 0.65, Diesel: 0.35}, variants: ["45 TFSI Technology", "45 TFSI Premium Plus", "40 TDI quattro"]}
+  Q7:                  {brand: Audi, segment: large_suv,   new_price_lakh: 88,  w: 0.14, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["55 TFSI Technology", "45 TDI quattro"]}
+  Q8:                  {brand: Audi, segment: large_suv,   new_price_lakh: 117, w: 0.06, fuels: {Petrol: 1.0}, variants: ["55 TFSI quattro", "Celebration"]}
+  e-tron:              {brand: Audi, segment: ev,          new_price_lakh: 115, w: 0.06, fuels: {Electric: 1.0}, variants: ["50 quattro", "55 quattro Technology"]}
+  # ----- Land Rover
+  Discovery Sport:     {brand: Land Rover, segment: mid_suv,   new_price_lakh: 68,  w: 0.25, fuels: {Petrol: 0.45, Diesel: 0.55}, variants: ["S", "R-Dynamic SE", "HSE"]}
+  Range Rover Evoque:  {brand: Land Rover, segment: mid_suv,   new_price_lakh: 69,  w: 0.30, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["SE", "R-Dynamic SE", "HSE Dynamic"]}
+  Range Rover Velar:   {brand: Land Rover, segment: mid_suv,   new_price_lakh: 87,  w: 0.20, fuels: {Petrol: 0.50, Diesel: 0.50}, variants: ["R-Dynamic S", "Dynamic HSE"]}
+  Range Rover Sport:   {brand: Land Rover, segment: large_suv, new_price_lakh: 145, w: 0.12, fuels: {Petrol: 0.40, Diesel: 0.60}, variants: ["HSE Dynamic", "Autobiography Dynamic"]}
+  Defender:            {brand: Land Rover, segment: large_suv, new_price_lakh: 105, w: 0.13, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["110 SE", "110 X-Dynamic HSE", "90 HSE"]}
+  # ----- Volvo
+  S60:                 {brand: Volvo, segment: entry_sedan, new_price_lakh: 46,  w: 0.15, fuels: {Petrol: 0.80, Diesel: 0.20}, variants: ["T4 Inscription", "B4 Inscription"]}
+  S90:                 {brand: Volvo, segment: large_sedan, new_price_lakh: 68,  w: 0.20, fuels: {Petrol: 0.70, Diesel: 0.30}, variants: ["B5 Ultimate", "D4 Inscription"]}
+  XC40:                {brand: Volvo, segment: entry_suv,   new_price_lakh: 49,  w: 0.20, fuels: {Petrol: 0.85, Diesel: 0.15}, variants: ["B4 Ultimate", "T4 R-Design"]}
+  XC60:                {brand: Volvo, segment: mid_suv,     new_price_lakh: 70,  w: 0.25, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["B5 Ultimate", "D5 Inscription"]}
+  XC90:                {brand: Volvo, segment: large_suv,   new_price_lakh: 102, w: 0.20, fuels: {Petrol: 0.55, Diesel: 0.45}, variants: ["B6 Ultimate", "D5 Inscription"]}
+  # ----- Mini
+  Cooper 3-door:       {brand: Mini, segment: hatch, new_price_lakh: 44, w: 0.55, fuels: {Petrol: 1.0}, variants: ["Cooper S", "Cooper S JCW Inspired"]}
+  Cooper Countryman:   {brand: Mini, segment: hatch, new_price_lakh: 50, w: 0.45, fuels: {Petrol: 0.85, Diesel: 0.15}, variants: ["Cooper S", "Cooper D", "Cooper S JCW Inspired"]}
+  # ----- Jaguar
+  XE:                  {brand: Jaguar, segment: entry_sedan, new_price_lakh: 47, w: 0.30, fuels: {Petrol: 0.70, Diesel: 0.30}, variants: ["S", "SE"]}
+  XF:                  {brand: Jaguar, segment: large_sedan, new_price_lakh: 72, w: 0.40, fuels: {Petrol: 0.50, Diesel: 0.50}, variants: ["R-Dynamic SE", "Prestige 2.0 Diesel"]}
+  F-Pace:              {brand: Jaguar, segment: mid_suv,     new_price_lakh: 75, w: 0.30, fuels: {Petrol: 0.50, Diesel: 0.50}, variants: ["R-Dynamic S", "Prestige 2.0 Diesel"]}
+  # ----- Porsche
+  Macan:               {brand: Porsche, segment: performance, new_price_lakh: 96,  w: 0.55, fuels: {Petrol: 1.0}, variants: ["Base", "S", "T"]}
+  Cayenne:             {brand: Porsche, segment: performance, new_price_lakh: 140, w: 0.45, fuels: {Petrol: 0.90, Hybrid: 0.10}, variants: ["Base", "Platinum Edition", "E-Hybrid"]}
+  # ----- Lexus
+  ES:                  {brand: Lexus, segment: large_sedan, new_price_lakh: 64, w: 0.50, fuels: {Hybrid: 1.0}, variants: ["300h Exquisite", "300h Luxury"]}
+  NX:                  {brand: Lexus, segment: mid_suv,     new_price_lakh: 68, w: 0.30, fuels: {Hybrid: 1.0}, variants: ["350h Exquisite", "350h F Sport"]}
+  RX:                  {brand: Lexus, segment: large_suv,   new_price_lakh: 98, w: 0.20, fuels: {Hybrid: 1.0}, variants: ["350h Luxury", "500h F Sport"]}
+
+# Year each model (or its current name) became available in India, so the
+# generator never makes impossible cars (e.g. a 2016 EQA). Approximate.
+model_since:
+  A-Class Limousine: 2021
+  GLA: 2014
+  GLC: 2016
+  GLE: 2016
+  GLS: 2016
+  EQA: 2024
+  EQB: 2022
+  2 Series Gran Coupe: 2020
+  3 Series Gran Limousine: 2021
+  6 Series GT: 2018
+  X7: 2019
+  i4: 2022
+  iX: 2021
+  Q3: 2012
+  Q5: 2009
+  Q8: 2020
+  e-tron: 2021
+  Discovery Sport: 2015
+  Range Rover Evoque: 2011
+  Range Rover Velar: 2017
+  Defender: 2020
+  S60: 2013
+  S90: 2016
+  XC40: 2018
+  XC60: 2009
+  XC90: 2015
+  Cooper Countryman: 2011
+  XE: 2016
+  XF: 2009
+  F-Pace: 2016
+  Macan: 2014
+  ES: 2018
+  NX: 2018
+  RX: 2017
+  default: 2008
+
+# ---------------------------------------------------------------------------
+# Cities and hubs. home_states = reg states that count as "in-state" (NCR spans 3).
+# days_mult = city-level speed. capacity = default hub capacity (editable in UI).
+# ---------------------------------------------------------------------------
+cities:
+  Delhi NCR:
+    share: 0.35
+    spinny_share: 0.33
+    home_states: [DL, HR, UP]
+    days_mult: 0.95
+    price_mult: 1.00
+    hubs:
+      - {name: "M3M Urbana, Golf Course Ext., Gurugram", state: HR, capacity: 18}
+      - {name: "DLF South Court, Saket",                 state: DL, capacity: 14}
+  Mumbai:
+    share: 0.22
+    spinny_share: 0.24
+    home_states: [MH]
+    days_mult: 1.00
+    price_mult: 1.01
+    hubs:
+      - {name: "Mumbai Hub – West (simulated)",    state: MH, capacity: 12}
+      - {name: "Mumbai Hub – Navi Mumbai (simulated)", state: MH, capacity: 10}
+  Bengaluru:
+    share: 0.20
+    spinny_share: 0.22
+    home_states: [KA]
+    days_mult: 1.00
+    price_mult: 1.02
+    hubs:
+      - {name: "Bengaluru Hub – East (simulated)",  state: KA, capacity: 12}
+      - {name: "Bengaluru Hub – North (simulated)", state: KA, capacity: 10}
+  Hyderabad:
+    share: 0.13
+    spinny_share: 0.12
+    home_states: [TS]
+    days_mult: 1.05
+    price_mult: 1.00
+    hubs:
+      - {name: "Hyderabad Hub (simulated)", state: TS, capacity: 12}
+  Chandigarh Tricity:
+    share: 0.10
+    spinny_share: 0.09
+    home_states: [CH, PB, HR]
+    days_mult: 1.10
+    price_mult: 0.99
+    hubs:
+      - {name: "Chandigarh Tricity Hub (simulated)", state: CH, capacity: 10}
+
+# RTO codes per state (reg_code drawn from these)
+rto_codes:
+  DL: [DL-1C, DL-2C, DL-3C, DL-4C, DL-8C, DL-9C, DL-10, DL-12]
+  HR: [HR-26, HR-29, HR-51, HR-87, HR-98, HR-72, HR-06]
+  UP: [UP-14, UP-16, UP-32, UP-80]
+  MH: [MH-01, MH-02, MH-03, MH-04, MH-12, MH-14, MH-43, MH-46]
+  KA: [KA-01, KA-02, KA-03, KA-04, KA-05, KA-51, KA-53]
+  TS: [TS-07, TS-08, TS-09, TS-10, TS-13]
+  CH: [CH-01, CH-04]
+  PB: [PB-01, PB-10, PB-65]
+  GJ: [GJ-01, GJ-05]
+  TN: [TN-01, TN-09]
+  RJ: [RJ-14]
+  PY: [PY-01]
+  AP: [AP-09, AP-39]
+
+registration:
+  out_of_state_share: 0.12            # share of cars with reg state outside the city's home_states
+  out_of_state_share_bengaluru: 0.15
+  out_of_state_pool: [DL, HR, UP, MH, KA, TS, GJ, TN, RJ, PY, AP, PB]
+
+# Road distance (km) between cities; transport cost & transit days derive from it
+city_distance_km:
+  Delhi NCR:          {Mumbai: 1420, Bengaluru: 2150, Hyderabad: 1570, Chandigarh Tricity: 245}
+  Mumbai:             {Bengaluru: 980, Hyderabad: 710, Chandigarh Tricity: 1660}
+  Bengaluru:          {Hyderabad: 570, Chandigarh Tricity: 2390}
+  Hyderabad:          {Chandigarh Tricity: 1820}
+
+transport:                            # enclosed carrier, luxury cars (editable in UI)
+  fixed_inr: 8000
+  per_km_inr: 22
+  same_city_inr: 3000
+  km_per_transit_day: 400
+  extra_transit_days: 1
+
+# ---------------------------------------------------------------------------
+# Car profile generation
+# ---------------------------------------------------------------------------
+age_mix:                              # Cars24 owned stock age (years at listing) weights
+  weights: {1: 0.07, 2: 0.13, 3: 0.16, 4: 0.16, 5: 0.14, 6: 0.11, 7: 0.09, 8: 0.07, 9: 0.04, 10: 0.02, 11: 0.007, 12: 0.003}
+  spinny_weights: {1: 0.10, 2: 0.15, 3: 0.16, 4: 0.15, 5: 0.13, 6: 0.10, 7: 0.08, 8: 0.06, 9: 0.04, 10: 0.02, 11: 0.007, 12: 0.003}
+  diesel_tilt_per_year: 0.08          # diesel weight × (1 + 0.08 × age): older cars skew diesel
+
+km:
+  mean_km_per_year: 11500             # calibration: 11–13k km/yr
+  lognormal_sigma: 0.45
+  min_km: 2000
+
+owners: {1: 0.72, 2: 0.23, 3: 0.05}   # 3 means "3+"
+owners_young: {1: 0.90, 2: 0.09, 3: 0.01}   # cars aged ≤2 years rarely have had 3 owners
+hub_split_first: 0.55                 # in 2-hub cities, share of stock at the first hub
+
+arrivals:                             # how cars arrive for listing over time
+  start: 2025-06-01                   # simulate from here so Dec 2025 already has a full pipeline
+  cars24_growth_per_month: 0.035      # the division is scaling up (≈600 last year → ~1,000 target)
+  spinny_growth_per_month: 0.01
+  follow_seasonality: true            # procurement leans into festive months too
+colours: {White: 0.30, Black: 0.22, Grey: 0.16, Silver: 0.10, Blue: 0.09, Red: 0.05, Brown: 0.05, Green: 0.03}
+
+# ---------------------------------------------------------------------------
+# Fair value engine (section 5)
+#   fair = new_price × retention(age) × km_adj × owner_adj × fuel/city adj × noise
+#   retention(age) = base_level × (base_rate + brand.retention_adj_per_yr)^age
+# Calibration fit on real listings: 0.95 × 0.878^age.
+# ---------------------------------------------------------------------------
+depreciation:
+  base_level: 0.93
+  base_rate: 0.88
+  km_adj_per_10k_vs_expected: -0.012  # −1.2% per 10k km above age-expected km (and + below)
+  km_adj_cap: 0.10
+  price_noise_pct: 0.04               # ±4% (uniform) condition noise on the car's acquisition value
+  fuel_mult: {Petrol: 1.00, Diesel: 1.00, Hybrid: 1.03, Electric: 1.00}
+# "Book" fair value = the formula above WITHOUT the ±4% noise: what a buyer can
+# benchmark from model/age/km/owners/city. Listing prices are set off book;
+# the noisy value drives what Cars24 paid (condition varies car to car).
+
+pricing:
+  purchase_ratio: [0.82, 0.90]        # purchase = noisy fair × U(a,b)
+  # price index = first listed ÷ book. Right-skewed: base + Gamma(shape, scale).
+  # Mean 0.99, ~0.93–1.12 spread. (A 1.03 mean pushed gross margin above the 6–9% target.)
+  price_index: {base: 0.925, gamma_shape: 3, gamma_scale: 0.02, max: 1.13}
+  negotiation: [0.97, 1.00]           # final = last listed × U(a,b)
+
+refurb:                               # % of (noisy) fair value
+  old_age: 5                          # "old" for refurb purposes (matches pattern 13)
+  light_pct_young: [0.010, 0.025]
+  light_pct_old: [0.015, 0.025]
+  heavy_pct: [0.035, 0.045]           # "heavy" = clearly above the 3% threshold
+  heavy_share_young: 0.08
+  heavy_share_old: 0.35
+  heavy_highkm_bonus: 0.25            # extra heavy probability if km > 80k
+
+days:
+  global_mult: 1.25                   # one knob to tune the overall median days
+  lognormal_sigma: 0.35
+  min_days: 2
+  max_days: 240
+
+holding_cost:                         # pattern 14 (editable sliders)
+  pct_of_purchase_per_day: 0.00035
+  fixed_inr_per_day: 350
+
+# ---------------------------------------------------------------------------
+# PLANTED PATTERNS: the answer key (also documented in planted_patterns.md)
+# ---------------------------------------------------------------------------
+patterns:
+  p01_odometer_sweet_spot:
+    km_band_days_mult: {"0-15k": 1.15, "15-30k": 0.95, "30-60k": 0.75, "60-100k": 1.00, "100k+": 1.50}
+    sweet_spot_models: [GLA, X1, Q3, XC40, Range Rover Evoque, Discovery Sport]
+    sweet_spot_age: [3, 5]
+    sweet_spot_km: [30000, 60000]
+    sweet_spot_extra_mult: 0.85
+  p02_lakh_km_cliff:
+    km_threshold: 100000
+    price_mult: 0.94
+  p03_delhi_diesel_age:
+    city: Delhi NCR
+    fuel: Diesel
+    # Supply side: Delhi owners offload ageing diesels before the 10-year limit, so more of
+    # them reach dealers. Diesel weight × this for Delhi NCR cars aged ≥ supply_min_age.
+    supply_mult: 1.6
+    supply_min_age: 7
+    bands:
+      - {age_min: 7, age_max: 8,  price_mult: 0.88, days_mult: 1.6}
+      - {age_min: 9, age_max: 99, price_mult: 0.80, days_mult: 2.5}
+  p04_out_of_state:
+    default: {days_mult: 1.3, price_mult: 0.97}
+    Bengaluru: {days_mult: 1.5, price_mult: 0.95}
+  p05_city_taste:
+    large_sedan_models: [E-Class, 5 Series, 7 Series, A6, S90, XF, ES]
+    large_sedan_slow_cities: {Chandigarh Tricity: 1.5, Hyderabad: 1.5}
+    suv_cities: {Chandigarh Tricity: 0.85}
+    suv_segments: [entry_suv, mid_suv, large_suv]
+  p06_spinny_pricing:
+    # premium = Spinny listed ÷ (book × Cars24's average price index), i.e. vs a typical Cars24 listing
+    young_lowkm: {max_age: 3, max_km: 40000, premium: [0.03, 0.06], days_mult: 0.9}
+    old_highkm:  {min_age: 6, min_km: 80000, premium: [-0.03, -0.01]}   # age ≥6 OR km >80k
+    other_premium: [-0.01, 0.02]
+  p07_overpricing:
+    elasticity_k: 8.7                 # days × exp(k × (price_index − 1))
+  p08_price_cuts:
+    check_day: 21
+    cut_share_of_unsold: 0.40
+    cut_size: [0.03, 0.05]
+    post_cut_remaining_mult: 0.5
+    max_cuts: 3
+    second_cut_gap_days: 14
+    followup_cut_prob: 0.5            # cut cars still unsold 14 days later may get another (price only)
+    ageing_threshold_days: 45
+  p09_seasonality:
+    month_demand_mult: {1: 1.00, 2: 1.00, 3: 1.10, 4: 1.00, 5: 1.00, 6: 1.00, 7: 1.00, 8: 1.00, 9: 1.00, 10: 1.35, 11: 1.35, 12: 0.80}
+    december_prev_model_year_cut: [0.02, 0.03]
+  p10_ev_depreciation:
+    extra_loss_per_yr: 0.08           # for first N years
+    years: 3
+    days_mult: 1.4
+  p11_owner_count:
+    "1": {price_mult: 1.00, days_mult: 1.00}
+    "2": {price_mult: 0.93, days_mult: 1.10}
+    "3": {price_mult: 0.88, days_mult: 1.25}
+  p12_rare_brands:
+    brands: [Lexus, Volvo, Land Rover, Jaguar, Porsche]
+    days_mult: 1.4
+    margin_bonus_pts: [0.03, 0.04]    # applied as a deeper purchase discount
+    # retention_adj_per_yr in `brands` carries the JLR / Porsche / Lexus value effect
+  p13_refurb_payback:
+    min_age: 5
+    min_refurb_pct: 0.03
+    days_mult: 0.8
+    margin_penalty_pts: 0.02
+  p14_holding_cost:
+    see: holding_cost                 # values live in the holding_cost block above
+  p15_mini_cities:
+    brand: Mini
+    city_days_mult: {Bengaluru: 0.8, Mumbai: 0.8, Chandigarh Tricity: 1.3}
+
+# ---------------------------------------------------------------------------
+# Spinny-specific
+# ---------------------------------------------------------------------------
+spinny:
+  base_days_mult: 1.05                # delisting is a noisier, slightly slower proxy
+  live_age_cap_days: 120
+  hubs:                               # generic, one or two per city
+    Delhi NCR: ["Spinny Hub – Gurugram (simulated)", "Spinny Hub – South Delhi (simulated)"]
+    Mumbai: ["Spinny Hub – Mumbai (simulated)"]
+    Bengaluru: ["Spinny Hub – Bengaluru (simulated)"]
+    Hyderabad: ["Spinny Hub – Hyderabad (simulated)"]
+    Chandigarh Tricity: ["Spinny Hub – Tricity (simulated)"]
+  price_noise_sd: 0.02                # Spinny's own pricing scatter; buyers react to it (pattern 7 k)
+  reprice_share: 0.35                 # share of listings repriced once (observed real strikes 1–7%)
+  reprice_pct: [0.01, 0.05]           # Spinny = "fixed price": repricing has no speed effect
+
+# ---------------------------------------------------------------------------
+# Transfers (past, for the transferred_from_hub field)
+# ---------------------------------------------------------------------------
+transfers:
+  past_transfer_share: 0.04
+
+# ---------------------------------------------------------------------------
+# Outliers and noise
+# ---------------------------------------------------------------------------
+outliers:
+  - {model: S-Class, variant: "Maybach S 580", year: 2023, km: 9000, fuel: Petrol, fair_price_lakh: 130, city: Mumbai}
+  - {model: E-Class, variant: "E 250 CDI Avantgarde", year: 2013, km: 168000, fuel: Diesel, fair_price_lakh: 7.5, city: Bengaluru}
+  - {model: X5, variant: "xDrive30d", year: 2014, km: 142000, fuel: Diesel, fair_price_lakh: 12, city: Hyderabad}
+
+# ---------------------------------------------------------------------------
+# Messy raw format (section 4c). clean.py must undo all of this.
+# ---------------------------------------------------------------------------
+messiness:
+  missing_rate: 0.02
+  duplicate_rate: 0.01
+  impossible_values:
+    zero_km_old_car: 4                # km = 0 on a car ≥5 years old
+    future_year: 3                    # year > snapshot year
+    negative_price: 2
+  brand_spellings:
+    Mercedes-Benz: ["Mercedes-Benz", "Mercedes Benz", "MERCEDES", "Mercedes"]
+    BMW: ["BMW", "Bmw", "B.M.W."]
+    Audi: ["Audi", "AUDI"]
+    Land Rover: ["Land Rover", "Landrover", "LAND ROVER", "Land-Rover"]
+    Volvo: ["Volvo", "VOLVO"]
+    Mini: ["Mini", "MINI"]
+    Jaguar: ["Jaguar", "JAGUAR"]
+    Porsche: ["Porsche", "PORSCHE"]
+    Lexus: ["Lexus", "LEXUS"]
+  city_spellings:
+    Delhi NCR: ["Delhi NCR", "Delhi-NCR", "DELHI NCR", "New Delhi"]
+    Mumbai: ["Mumbai", "MUMBAI", "Mumbai "]
+    Bengaluru: ["Bengaluru", "Bangalore", "BANGALORE"]
+    Hyderabad: ["Hyderabad", "Hyd", "HYDERABAD"]
+    Chandigarh Tricity: ["Chandigarh Tricity", "Chandigarh", "Tricity"]
+  date_formats: ['%Y-%m-%d', '%d/%m/%Y']   # Indian dd/mm/yyyy mixed in
+  variant_case_mix: [upper, lower, title, as_is]
+  km_formats: ['{km:,} km', '{km_in} km', '{km_k}K km']   # "79,874 km", Indian "1,39,131 km", Spinny-style "59.5K km"
+  price_formats: ['₹{lakh:.2f} lakh', '₹{lakh:.2f}L', '{lakh:.2f} Lakh', '₹{cr:.2f} Crore']
+  reg_formats: ['{st}-{num}', '{st}{num}', '{st} {num}']

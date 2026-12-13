@@ -1,0 +1,63 @@
+source,city,page_seen,in_scope,brand,model,variant,year,km_driven,fuel,transmission,reg_code,listed_price_lakh,struck_price_lakh,seller_type,hub_or_location
+cars24,Delhi NCR,2026-12-12,1,BMW,6 Series GT,620d M Sport,2024,27720,Diesel,Auto,UP-32,48.81,,cars24_hub (inferred),"Wave One Mall, Sec-18, Noida"
+cars24,Delhi NCR,2026-12-12,1,BMW,3 Series Gran Limousine,330Li M Sport,2021,74452,Petrol,Auto,UP-32,26.04,,cars24_hub (inferred),"Wave One Mall, Sec-18, Noida"
+cars24,Delhi NCR,2026-12-12,1,Audi,A4,40 TFSI Technology,2021,53900,Petrol,Auto,DL-10,23.05,,cars24_hub (inferred),"Metro Walk, Rohini, New Delhi"
+cars24,Delhi NCR,2026-12-12,1,Land Rover,Discovery Sport,(not shown),2020,39275,Diesel,Auto,UP-14,31.75,,cars24_hub (inferred),"Gaur City Mall, Greater Noida"
+cars24,Delhi NCR,2026-12-12,1,BMW,3 Series Gran Limousine,330Li Luxury Line,2022,16140,Petrol,Auto,UP-14,34.45,,cars24_hub (inferred),"Wave One Mall, Sec-18, Noida"
+cars24,Delhi NCR,2026-12-12,1,BMW,X1,sDrive20i xLine,2019,21732,Petrol,Auto,DL-9C,19.75,,cars24_hub (inferred),Rajouri Garden
+cars24,Delhi NCR,2026-12-12,1,BMW,X1,sDrive18d M Sport,2023,54315,Diesel,Auto,HR-87,35.15,,cars24_hub (inferred),Sector 90 Gurgaon
+cars24,Delhi NCR,2026-12-12,1,Audi,A4,40 TFSI Premium Plus,2023,21813,Petrol,Auto,DL-10,26.75,,cars24_hub (inferred),Rajouri Garden
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,C-Class,C 220d Prime,2020,34737,Diesel,Auto,UP-21,22.25,,cars24_hub (inferred),"Gaur City Mall, Greater Noida"
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,C-Class,C 200 Avantgarde,2025,32082,Hybrid,Auto,HR-26,47.35,,cars24_hub (inferred),"Metro Walk, Rohini, New Delhi"
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,C-Class,220d,2019,44949,Diesel,Auto,DL-1C,22.85,,cars24_hub (inferred),"Metro Walk, Rohini, New Delhi"
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,GLA,200,2024,15595,Petrol,Auto,DL-1C,35.41,,cars24_hub (inferred),"Gaur City Mall, Greater Noida"
+cars24,Delhi NCR,2026-12-12,0,MG,Gloster,Savvy 2.0 Turbo 6 STR 2WD,2023,82419,Diesel,Auto,UP-14,25.09,,cars24_hub (inferred),"Gaur City Mall, Greater Noida"
+cars24,Delhi NCR,2026-12-12,0,Kia,Carnival,Prestige 2.2 7 STR,2023,75545,Diesel,Auto,UP-16,21.08,,cars24_hub (inferred),"Gaur City Mall, Greater Noida"
+cars24,Delhi NCR,2026-12-12,0,Toyota,Fortuner,2.8 4x2 AT,2018,94131,Diesel,Auto,HR-70,18.20,,direct_seller,Panipat
+cars24,Delhi NCR,2026-12-12,0,MG,Gloster,Savvy 6 STR 2.0 Twin Turbo 4WD,2023,71170,Diesel,Auto,HR-06,37.90,,direct_seller,Panipat
+cars24,Delhi NCR,2026-12-12,0,Toyota,Fortuner,Legender 4x2 AT 2.8,2022,75585,Diesel,Auto,UP-14,32.99,,direct_seller,Ghaziabad
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,GLE,300d 4MATIC,2021,55093,Diesel,Auto,HR-98,52.89,54.00,direct_seller,Ghaziabad
+cars24,Delhi NCR,2026-12-12,1,Land Rover,Discovery Sport,HSE Petrol,2016,73773,Petrol,Auto,DL-6C,14.80,,direct_seller,Faridabad
+cars24,Delhi NCR,2026-12-12,1,Mercedes-Benz,C-Class,200 CGI Avantgarde,2013,57186,Petrol,Auto,HR-51,6.54,,direct_seller,Faridabad
+cars24,Bengaluru,2026-12-12,1,BMW,2 Series Gran Coupe,220d Sportline,2020,46765,Diesel,Auto,KA-51,26.06,,cars24_hub (inferred),"Bellahalli, Bengaluru"
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,C-Class,C 200 Progressive,2019,25460,Petrol,Auto,KA-51,26.38,,cars24_hub (inferred),"Bellandur, Bangalore"
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,E-Class,E 250 CDI Avantgarde,2015,139131,Diesel,Auto,KA-02,13.96,,cars24_hub (inferred),"Bellandur, Bangalore"
+cars24,Bengaluru,2026-12-12,1,Audi,A4,40 TFSI Technology,2021,62836,Petrol,Auto,KA-01,23.31,,cars24_hub (inferred),"Bellandur, Bangalore"
+cars24,Bengaluru,2026-12-12,1,Audi,Q5,2.0 TDI quattro,2013,212252,Diesel,Auto,KA-03,9.13,,direct_seller,Indiranagar
+cars24,Bengaluru,2026-12-12,1,Volvo,S60,Summum D5,2014,123336,Diesel,Auto,KA-01,9.33,,direct_seller,Electronic City
+cars24,Bengaluru,2026-12-12,1,Audi,Q5,2.0 TDI quattro,2011,155608,Diesel,Auto,KA-20,6.75,,direct_seller,Manyata Tech Park
+cars24,Bengaluru,2026-12-12,0,Land Rover,Freelander 2,SD4 HSE,2011,62710,Diesel,Auto,KA-05,12.00,12.29,direct_seller,Central Excise Layout
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,C-Class,C 250 CDI,2011,137756,Diesel,Auto,KA-02,8.50,9.10,direct_seller,Bengaluru
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,C-Class,C 200 Avantgarde,2014,86029,Petrol,Auto,PY-01,10.00,,direct_seller,Ashok Nagar
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,GLA,200 CDI Sport,2015,117048,Diesel,Auto,KA-03,12.20,,direct_seller,RR Nagar
+cars24,Bengaluru,2026-12-12,1,BMW,5 Series,530d,2012,120707,Diesel,Auto,KA-41,12.35,,direct_seller,Talaghattapura
+cars24,Bengaluru,2026-12-12,1,Volvo,XC60,D5 Summum,2014,156573,Diesel,Auto,KA-04,9.93,,direct_seller,Tejaswini Nagar
+cars24,Bengaluru,2026-12-12,1,BMW,X3,xDrive20d,2013,161621,Diesel,Auto,KA-51,10.15,,direct_seller,Bengaluru
+cars24,Bengaluru,2026-12-12,1,Mercedes-Benz,S-Class,S350 CDI L,2010,82529,Diesel,Auto,HR-26,5.46,,direct_seller,Whitefield
+cars24,Bengaluru,2026-12-12,1,BMW,X1,sDrive20d Expedition,2019,58735,Diesel,Auto,KA-03,16.97,,direct_seller,Bengaluru
+spinny,Delhi NCR,2026-12-12,1,Audi,Q5,Technology 45 TFSI,2023,30000,Petrol,Auto,HR-98,34.98,35.90,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,1,Mercedes-Benz,C-Class,C 200 Avantgarde Edition,2018,19000,Petrol,Auto,HR-26,19.80,19.90,spinny_assured,"Sector 4, Greater Noida"
+spinny,Delhi NCR,2026-12-12,1,Audi,A4,Technology 40 TFSI,2025,17000,Petrol,Auto,DL-10,34.90,35.00,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,1,BMW,5 Series,530i M Sport,2019,19500,Petrol,Auto,UP-16,33.93,34.90,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,1,Mercedes-Benz,E-Class,E200 Avantgarde,2017,51500,Petrol,Auto,UP-16,22.22,22.50,spinny_assured,"Sector 4, Greater Noida"
+spinny,Delhi NCR,2026-12-12,1,BMW,X1,sDrive18i xLine,2023,63500,Petrol,Auto,UP-16,33.63,34.50,spinny_assured,"Nehru Place, Delhi"
+spinny,Delhi NCR,2026-12-12,1,Audi,A4,Premium 40 TFSI,2024,25000,Petrol,Auto,UP-14,30.40,31.90,spinny_assured,"Nehru Place, Delhi"
+spinny,Delhi NCR,2026-12-12,1,Porsche,Cayenne,Platinum Edition,2017,57500,Petrol,Auto,HR-29,42.84,43.50,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,1,BMW,X1,sDrive20i xLine,2020,25000,Petrol,Auto,UP-14,23.40,23.50,spinny_assured,"Nehru Place, Delhi"
+spinny,Delhi NCR,2026-12-12,1,Audi,Q3,40 TFSI Premium Plus,2023,21000,Petrol,Auto,DL-10,30.40,30.50,spinny_assured,"Nehru Place, Delhi"
+spinny,Delhi NCR,2026-12-12,1,Land Rover,Range Rover Evoque,SE,2019,73500,Petrol,Auto,UP-16,20.80,20.90,spinny_assured,"Sector 4, Greater Noida"
+spinny,Delhi NCR,2026-12-12,1,Mercedes-Benz,GLA,200 Sport,2016,61000,Petrol,Auto,DL-2C,12.15,12.25,spinny_assured,"Sector 4, Greater Noida"
+spinny,Delhi NCR,2026-12-12,0,Mercedes-Benz,B-Class,B180 Sports,2015,20500,Petrol,Auto,DL-2C,8.90,9.00,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,0,Jeep,Compass,Limited 1.4 Petrol AT,2019,59500,Petrol,Auto,HR-26,6.65,6.75,spinny_assured,"Sector 29, Gurgaon"
+spinny,Delhi NCR,2026-12-12,0,Toyota,Fortuner,4x2 MT 2.8 Diesel,2021,68500,Diesel,Manual,DL-3C,28.15,28.25,spinny_assured,"Sector 29, Gurgaon"
+spinny,Bengaluru,2026-12-12,1,BMW,X1,sDrive20d xLine,2016,86500,Diesel,Auto,KA-32,14.90,15.00,spinny_assured,"Hunasamaranahalli, Yelahanka"
+spinny,Bengaluru,2026-12-12,1,Mercedes-Benz,GLA,200 CDI Sport,2017,89000,Diesel,Auto,KA-01,12.90,13.00,spinny_assured,"Mantri Commercio, Bellandur"
+spinny,Bengaluru,2026-12-12,1,Volvo,XC60,D5 Inscription,2020,54000,Diesel,Auto,KA-01,32.40,33.90,spinny_assured,"Hunasamaranahalli, Yelahanka"
+spinny,Bengaluru,2026-12-12,1,Mini,Cooper Countryman,Cooper D,2014,53000,Diesel,Auto,KA-51,12.40,12.90,spinny_assured,"Hunasamaranahalli, Yelahanka"
+spinny,Bengaluru,2026-12-12,1,Audi,A6,35 TFSI S Line Matrix,2017,78000,Petrol,Auto,KA-01,18.90,19.90,spinny_assured,"Mantri Commercio, Bellandur"
+spinny,Bengaluru,2026-12-12,1,Mercedes-Benz,GLC,300 4MATIC,2024,38500,Petrol,Auto,KA-50,64.00,64.90,spinny_assured,"Mantri Commercio, Bellandur"
+spinny,Bengaluru,2026-12-12,1,Mercedes-Benz,C-Class,C 200,2022,14000,Petrol,Auto,KA-05,43.00,44.50,spinny_assured,Bengaluru
+spinny,Bengaluru,2026-12-12,1,Mercedes-Benz,A-Class Limousine,200,2023,13500,Petrol,Auto,KA-03,32.40,34.90,spinny_assured,"Hunasamaranahalli, Yelahanka"
+spinny,Bengaluru,2026-12-12,1,Mercedes-Benz,A-Class Limousine,200,2021,44500,Petrol,Auto,KA-09,27.50,28.25,spinny_assured,"Hunasamaranahalli, Yelahanka"
+spinny,Bengaluru,2026-12-12,0,Mercedes-Benz,CLA,200 Sport,2015,52000,Petrol,Auto,KA-01,16.40,16.90,spinny_assured,"Mantri Commercio, Bellandur"
+spinny,Bengaluru,2026-12-12,0,Jeep,Compass,Model S (O) Diesel 4x4 AT,2023,59000,Diesel,Auto,KA-02,20.58,21.00,spinny_assured,"Mantri Commercio, Bellandur"

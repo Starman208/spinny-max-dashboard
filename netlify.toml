@@ -1,0 +1,9 @@
+# Tells Netlify how to build the dashboard when it deploys from GitHub.
+# The app lives in web/: install, run the Vite build, publish web/dist.
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -1,0 +1,424 @@
+{
+ "run_date": "2026-12-12",
+ "n_pass": 15,
+ "n_patterns": 15,
+ "checks": [
+  {
+   "pattern": 2,
+   "check": "Price × above 1 lakh km",
+   "planted": 0.94,
+   "recovered": 0.9438,
+   "lo": 0.9346,
+   "hi": 0.9531,
+   "n": 216,
+   "result": "PASS"
+  },
+  {
+   "pattern": 3,
+   "check": "Delhi diesel 7–8 yrs: price ×",
+   "planted": 0.88,
+   "recovered": 0.8831,
+   "lo": 0.8718,
+   "hi": 0.8946,
+   "n": 50,
+   "result": "PASS"
+  },
+  {
+   "pattern": 3,
+   "check": "Delhi diesel ≥9 yrs: price ×",
+   "planted": 0.8,
+   "recovered": 0.7991,
+   "lo": 0.785,
+   "hi": 0.8134,
+   "n": 26,
+   "result": "PASS"
+  },
+  {
+   "pattern": 4,
+   "check": "Out-of-state (not Bengaluru): price ×",
+   "planted": 0.97,
+   "recovered": 0.9705,
+   "lo": 0.9641,
+   "hi": 0.977,
+   "n": 186,
+   "result": "PASS"
+  },
+  {
+   "pattern": 4,
+   "check": "Out-of-state in Bengaluru: price ×",
+   "planted": 0.95,
+   "recovered": 0.952,
+   "lo": 0.9416,
+   "hi": 0.9624,
+   "n": 70,
+   "result": "PASS"
+  },
+  {
+   "pattern": 11,
+   "check": "2nd owner: price ×",
+   "planted": 0.93,
+   "recovered": 0.9304,
+   "lo": 0.926,
+   "hi": 0.9348,
+   "n": 388,
+   "result": "PASS"
+  },
+  {
+   "pattern": 11,
+   "check": "3rd+ owner: price ×",
+   "planted": 0.88,
+   "recovered": 0.8803,
+   "lo": 0.8725,
+   "hi": 0.8882,
+   "n": 96,
+   "result": "PASS"
+  },
+  {
+   "pattern": 10,
+   "check": "EV extra value loss per year (first 3 yrs)",
+   "planted": 0.08,
+   "recovered": 0.0754,
+   "lo": 0.0652,
+   "hi": 0.0856,
+   "n": 121,
+   "result": "PASS"
+  },
+  {
+   "pattern": 12,
+   "check": "JLR yearly retention vs base (pts)",
+   "planted": -0.03,
+   "recovered": -0.0285,
+   "lo": -0.0307,
+   "hi": -0.0262,
+   "n": 248,
+   "result": "PASS"
+  },
+  {
+   "pattern": 12,
+   "check": "Porsche/Lexus yearly retention vs base (pts)",
+   "planted": 0.02,
+   "recovered": 0.0227,
+   "lo": 0.0196,
+   "hi": 0.0258,
+   "n": 130,
+   "result": "PASS"
+  },
+  {
+   "pattern": 6,
+   "check": "Spinny vs Cars24 price, ≤3 yrs & <40k km",
+   "planted": 0.045,
+   "recovered": 0.0429,
+   "lo": 0.0373,
+   "hi": 0.0485,
+   "n": 499,
+   "result": "PASS"
+  },
+  {
+   "pattern": 6,
+   "check": "Spinny vs Cars24 price, ≥6 yrs or >80k km",
+   "planted": -0.02,
+   "recovered": -0.0139,
+   "lo": -0.0196,
+   "hi": -0.0081,
+   "n": 383,
+   "result": "PASS"
+  },
+  {
+   "pattern": 1,
+   "check": "Days × <15k km (vs 60–100k)",
+   "planted": 1.15,
+   "recovered": 1.1845,
+   "lo": 1.0683,
+   "hi": 1.3134,
+   "n": 261,
+   "result": "PASS"
+  },
+  {
+   "pattern": 1,
+   "check": "Days × 15–30k km",
+   "planted": 0.95,
+   "recovered": 0.9635,
+   "lo": 0.8858,
+   "hi": 1.0481,
+   "n": 498,
+   "result": "PASS"
+  },
+  {
+   "pattern": 1,
+   "check": "Days × 30–60k km (sweet spot)",
+   "planted": 0.75,
+   "recovered": 0.7451,
+   "lo": 0.6938,
+   "hi": 0.8003,
+   "n": 715,
+   "result": "PASS"
+  },
+  {
+   "pattern": 1,
+   "check": "Days × >100k km",
+   "planted": 1.5,
+   "recovered": 1.4567,
+   "lo": 1.315,
+   "hi": 1.6136,
+   "n": 191,
+   "result": "PASS"
+  },
+  {
+   "pattern": 1,
+   "check": "Extra × entry/mid SUV, 3–5 yrs, 30–60k",
+   "planted": 0.85,
+   "recovered": 0.9519,
+   "lo": 0.8321,
+   "hi": 1.089,
+   "n": 86,
+   "result": "PASS"
+  },
+  {
+   "pattern": 3,
+   "check": "Delhi diesel 7–8 yrs: days ×",
+   "planted": 1.6,
+   "recovered": 1.5965,
+   "lo": 1.3396,
+   "hi": 1.9026,
+   "n": 45,
+   "result": "PASS"
+  },
+  {
+   "pattern": 3,
+   "check": "Delhi diesel ≥9 yrs: days ×",
+   "planted": 2.5,
+   "recovered": 2.5005,
+   "lo": 1.9479,
+   "hi": 3.2099,
+   "n": 22,
+   "result": "PASS"
+  },
+  {
+   "pattern": 4,
+   "check": "Out-of-state (not Bengaluru): days ×",
+   "planted": 1.3,
+   "recovered": 1.3225,
+   "lo": 1.2102,
+   "hi": 1.4452,
+   "n": 172,
+   "result": "PASS"
+  },
+  {
+   "pattern": 4,
+   "check": "Out-of-state in Bengaluru: days ×",
+   "planted": 1.5,
+   "recovered": 1.4337,
+   "lo": 1.2343,
+   "hi": 1.6654,
+   "n": 62,
+   "result": "PASS"
+  },
+  {
+   "pattern": 5,
+   "check": "Large sedans in Chandigarh/Hyderabad: days ×",
+   "planted": 1.5,
+   "recovered": 1.3557,
+   "lo": 1.1476,
+   "hi": 1.6016,
+   "n": 71,
+   "result": "PASS"
+  },
+  {
+   "pattern": 5,
+   "check": "SUVs in Chandigarh: days ×",
+   "planted": 0.85,
+   "recovered": 0.8048,
+   "lo": 0.6814,
+   "hi": 0.9505,
+   "n": 89,
+   "result": "PASS"
+  },
+  {
+   "pattern": 6,
+   "check": "Spinny young low-km: days ×",
+   "planted": 0.9,
+   "recovered": 0.9076,
+   "lo": 0.8389,
+   "hi": 0.9819,
+   "n": 461,
+   "result": "PASS"
+  },
+  {
+   "pattern": 7,
+   "check": "Overpricing k in days × exp(k·(index−1))",
+   "planted": 8.7,
+   "recovered": 8.1614,
+   "lo": 6.9751,
+   "hi": 9.3476,
+   "n": 871,
+   "result": "PASS"
+  },
+  {
+   "pattern": 9,
+   "check": "Demand × Oct–Nov (festive)",
+   "planted": 1.35,
+   "recovered": 1.3502,
+   "lo": 1.2746,
+   "hi": 1.4302,
+   "n": 464,
+   "result": "PASS"
+  },
+  {
+   "pattern": 9,
+   "check": "Demand × December",
+   "planted": 0.8,
+   "recovered": 0.764,
+   "lo": 0.6824,
+   "hi": 0.8554,
+   "n": 227,
+   "result": "PASS"
+  },
+  {
+   "pattern": 9,
+   "check": "Demand × March",
+   "planted": 1.1,
+   "recovered": 1.1304,
+   "lo": 1.0355,
+   "hi": 1.2341,
+   "n": 160,
+   "result": "PASS"
+  },
+  {
+   "pattern": 10,
+   "check": "EV: days × (vs same-base non-EV)",
+   "planted": 1.4,
+   "recovered": 1.4466,
+   "lo": 1.2766,
+   "hi": 1.6393,
+   "n": 113,
+   "result": "PASS"
+  },
+  {
+   "pattern": 11,
+   "check": "2nd owner: days ×",
+   "planted": 1.1,
+   "recovered": 1.0709,
+   "lo": 1.0039,
+   "hi": 1.1425,
+   "n": 359,
+   "result": "PASS"
+  },
+  {
+   "pattern": 11,
+   "check": "3rd+ owner: days ×",
+   "planted": 1.25,
+   "recovered": 1.2456,
+   "lo": 1.1033,
+   "hi": 1.4061,
+   "n": 90,
+   "result": "PASS"
+  },
+  {
+   "pattern": 12,
+   "check": "Rare brands: days ×",
+   "planted": 1.4,
+   "recovered": 1.4335,
+   "lo": 1.3376,
+   "hi": 1.5363,
+   "n": 441,
+   "result": "PASS"
+  },
+  {
+   "pattern": 13,
+   "check": "≥5 yrs with refurb >3%: days ×",
+   "planted": 0.8,
+   "recovered": 0.7467,
+   "lo": 0.6724,
+   "hi": 0.8293,
+   "n": 161,
+   "result": "PASS"
+  },
+  {
+   "pattern": 15,
+   "check": "Mini in Bengaluru/Mumbai: days ×",
+   "planted": 0.8,
+   "recovered": 0.7302,
+   "lo": 0.5753,
+   "hi": 0.9269,
+   "n": 46,
+   "result": "PASS"
+  },
+  {
+   "pattern": 15,
+   "check": "Mini in Chandigarh: days ×",
+   "planted": 1.3,
+   "recovered": 1.433,
+   "lo": 0.8532,
+   "hi": 2.4069,
+   "n": 7,
+   "result": "LOW-N (not graded)"
+  },
+  {
+   "pattern": 8,
+   "check": "Remaining time after a cut × (vs no cut)",
+   "planted": 0.5,
+   "recovered": 0.4968,
+   "lo": 0.3833,
+   "hi": 0.6441,
+   "n": 553,
+   "result": "PASS"
+  },
+  {
+   "pattern": 8,
+   "check": "Share of cars unsold at ~day 21 that get a cut",
+   "planted": 0.4,
+   "recovered": 0.3978,
+   "lo": 0.3442,
+   "hi": 0.4514,
+   "n": 553,
+   "result": "PASS"
+  },
+  {
+   "pattern": 12,
+   "check": "Rare brands: gross margin vs others (pts)",
+   "planted": 0.035,
+   "recovered": 0.0385,
+   "lo": 0.0306,
+   "hi": 0.0464,
+   "n": 194,
+   "result": "PASS"
+  },
+  {
+   "pattern": 13,
+   "check": "≥5 yrs with refurb >3%: gross margin (pts)",
+   "planted": -0.02,
+   "recovered": -0.0211,
+   "lo": -0.0319,
+   "hi": -0.0103,
+   "n": 156,
+   "result": "PASS"
+  },
+  {
+   "pattern": 9,
+   "check": "December year-end discount at sale (vs other months)",
+   "planted": -0.025,
+   "recovered": -0.0245,
+   "lo": -0.0271,
+   "hi": -0.022,
+   "n": 81,
+   "result": "PASS"
+  },
+  {
+   "pattern": 14,
+   "check": "Holding cost turns 39 profitable cars into losses: 6% of profitable cars held >60 days vs 4% of those sold in ≤30 days; holding cost eats 30% vs 19% of gross margin",
+   "planted": "rule",
+   "recovered": null,
+   "lo": null,
+   "hi": null,
+   "n": 847,
+   "result": "PASS"
+  }
+ ],
+ "realism": [
+  "Cars24 sold in window: 811; live/reserved at 2026-12-12: 86",
+  "Spinny delisted in window: 1121; live: 116",
+  "Median Cars24 days-to-sell: 26 (target 25–35); over 90 days: 2.4%",
+  "Average gross margin: 8.1% (target 6–9%); average net margin after holding cost: 6.3% (cars sold in window)",
+  "Price model R² (log price): 0.996; days model concordance: 0.79"
+ ]
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Luxe Owned-Stock Intelligence: one-page summary (concept, simulated data)</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --navy: #11395d; --ink: #14213d; --muted: #52617a; --line: #e2e7ee; --coral: #b8502a; --coral2: #e0602f; --peach: #fd9b6c; --sand: #e3c39d; --page: #f3f5f8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 210mm; height: 297mm; background: var(--page); color: var(--ink);
+         font: 9.2pt/1.4 "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; overflow: hidden; }
+  .band { background: var(--navy); color: #fff; padding: 8mm 12mm 6mm; }
+  .band h1 { margin: 0; font-size: 20pt; letter-spacing: -0.01em; font-weight: 650; }
+  .band h1 span { color: var(--peach); }
+  .badge { display: inline-block; margin-left: 3mm; vertical-align: 4pt; border: 1px solid var(--sand); color: var(--sand);
+           font-size: 7pt; font-weight: 700; letter-spacing: 0.16em; padding: 1px 5px; border-radius: 3px; }
+  .band p { margin: 2mm 0 0; color: #c9d4e2; font-size: 9.6pt; max-width: 165mm; }
+  .link { display: inline-block; margin-top: 3.5mm; background: #fff; color: var(--navy); text-decoration: none; font-weight: 650;
+          font-size: 11pt; padding: 2mm 4mm; border-radius: 6px; }
+  .link small { color: var(--coral); font-weight: 600; margin-left: 2mm; font-size: 8.5pt; }
+  main { padding: 5mm 12mm 0; }
+  h2 { font-size: 8.6pt; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 3mm; color: var(--ink); }
+  .insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 3.5mm 4mm;
+          box-shadow: 0 1px 2px rgb(20 33 61 / .05), 0 5px 14px rgb(20 33 61 / .06); }
+  .num { font-size: 21pt; font-weight: 700; color: var(--coral2); line-height: 1; letter-spacing: -0.01em; }
+  .num small { font-size: 9pt; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+  .card h3 { margin: 2mm 0 1.2mm; font-size: 10pt; line-height: 1.25; }
+  .card p { margin: 0; color: var(--muted); font-size: 8.5pt; }
+  .card .act { margin-top: 2mm; color: var(--ink); font-size: 8.8pt; }
+  .card .act b { color: var(--coral); }
+  .where { margin-top: 2mm; font-size: 7.6pt; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 4.5mm; }
+  .shot { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 2.5mm; overflow: hidden; }
+  .shot img { width: 100%; height: 50mm; object-fit: cover; object-position: left top; display: block; border-radius: 6px; }
+  .shot figcaption { font-size: 7.6pt; color: var(--muted); margin-top: 1.5mm; }
+  .stack { display: grid; gap: 4mm; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 4.5mm; }
+  ul { margin: 0; padding-left: 4.5mm; }
+  li { margin: 0.8mm 0; }
+  li b { color: var(--ink); }
+  .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; margin-top: 1mm; }
+  .proof div { background: var(--page); border-radius: 6px; padding: 2mm; text-align: center; }
+  .proof strong { display: block; font-size: 13pt; color: var(--navy); }
+  .proof span { font-size: 7.4pt; color: var(--muted); }
+  footer { position: absolute; left: 12mm; right: 12mm; bottom: 7mm; font-size: 7.4pt; color: var(--muted);
+           border-top: 1px solid var(--line); padding-top: 2.5mm; display: flex; justify-content: space-between; gap: 6mm; }
+</style>
+</head>
+<body>
+  <section class="band">
+    <h1>Luxe Owned-Stock <span>Intelligence</span><span class="badge">SIMULATED DATA</span></h1>
+    <p>A concept decision dashboard for a luxury used-car owned-stock team: what to buy, how to price it, where it sells fastest,
+       when to move or cut ageing stock, and how pricing compares with Spinny. Built end to end with Claude Code, by Tushar Gupta.</p>
+    <a class="link" href="https://luxe-stock-intelligence.netlify.app">luxe-stock-intelligence.netlify.app <small>opens on a phone</small></a>
+  </section>
+
+  <main>
+    <h2>Three things the tool flags</h2>
+    <div class="insights">
+      <div class="card">
+        <div class="num">15 <small>days vs 26</small></div>
+        <h3>A demand sweet spot by odometer</h3>
+        <p>The tool flags that a GLA with 30–60k km sells in a median 15 days, against 26 for the whole stock. Mid-km beats
+           low-km: very low-km and 1 lakh+ cars both sit longer.</p>
+        <div class="act"><b>Action:</b> bias procurement toward these model × km cells.</div>
+        <div class="where">Demand tab · heatmap</div>
+      </div>
+      <div class="card">
+        <div class="num">1.8× <small>slower</small></div>
+        <h3>Older diesels are stuck in Delhi NCR</h3>
+        <p>The tool flags that 7–8-year-old diesels take 47 days to sell in Delhi NCR against 26 elsewhere. Its transfer
+           recommender finds 6 moves worth ₹15.4 L, half from Delhi diesels (e.g. a 2016 Q7 moved to Chandigarh: ~26% higher price).</p>
+        <div class="act"><b>Action:</b> move them to cities without the age rule.</div>
+        <div class="where">Hubs &amp; ageing tab · transfers</div>
+      </div>
+      <div class="card">
+        <div class="num">+4% <small>Spinny premium</small></div>
+        <h3>Young cars are priced below Spinny</h3>
+        <p>The tool flags that on 0–2-year-old cars Spinny lists about 4% above comparable Cars24 cars (same model, city,
+           year ±1, km ±10k; 463 matched cars). By 5–6 years the gap has closed.</p>
+        <div class="act"><b>Action:</b> room to price young stock a little higher.</div>
+        <div class="where">vs Spinny tab · price-gap map</div>
+      </div>
+    </div>
+
+    <div class="shots">
+      <figure class="shot" style="margin:0">
+        <img src="screenshots/02_demand_heatmap.png" alt="Demand heatmap: median days to sell by model and km band" />
+        <figcaption>Demand: median days to sell by model × km band (darker = faster).</figcaption>
+      </figure>
+      <figure class="shot" style="margin:0">
+        <img src="screenshots/06_transfer_recommender.png" alt="Transfer recommender list" />
+        <figcaption>Hubs &amp; ageing: transfers ranked by net gain after transport and holding cost.</figcaption>
+      </figure>
+    </div>
+
+    <div class="row2">
+      <div class="card">
+        <h2 style="margin-bottom:2mm">What's inside (7 tabs)</h2>
+        <ul>
+          <li><b>Overview:</b> sales vs target, days to sell, margins, ageing, seasonality.</li>
+          <li><b>Demand</b> and <b>Pricing:</b> heatmaps, survival curves, fair-price calculator with expected days at any price.</li>
+          <li><b>Procurement simulator:</b> buy list within a budget, 1,000-run Monte Carlo profit range.</li>
+          <li><b>Hubs &amp; ageing:</b> transfer recommender, price-cut sizing, hub capacity.</li>
+          <li><b>Method:</b> how it was built, model accuracy, limitations.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 style="margin-bottom:2mm">How it was built</h2>
+        <p style="margin:0 0 2mm;color:var(--muted)">Simulated data calibrated on a handful of public listing pages, deliberately messy, then cleaned and
+           modelled in Python; the dashboard runs in the browser. Real data plugs in through one adapter, without dashboard changes.</p>
+        <div class="proof">
+          <div><strong>15/15</strong><span>planted patterns recovered from the data</span></div>
+          <div><strong>2.3%</strong><span>typical fair-price error on unseen cars</span></div>
+          <div><strong>2,244</strong><span>messy rows cleaned, every fix logged</span></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>All figures are simulated, calibrated on public listing pages (12 Dec 2026). They are not real Cars24 or Spinny numbers. Concept build, not affiliated with Cars24 or Spinny.</span>
+    <span style="white-space:nowrap">Tushar Gupta · Built with Claude Code</span>
+  </footer>
+</body>
+</html>

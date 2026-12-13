@@ -1,0 +1,207 @@
+[
+ {
+  "table": "Cars24 owned stock",
+  "steps": [
+   {
+    "step": "Rows in",
+    "rows": 945,
+    "note": ""
+   },
+   {
+    "step": "City names standardised (e.g. 'Bangalore' → 'Bengaluru')",
+    "rows": 594,
+    "note": ""
+   },
+   {
+    "step": "Brand spellings unified (e.g. 'MERCEDES', 'Landrover')",
+    "rows": 611,
+    "note": ""
+   },
+   {
+    "step": "Model names standardised (case / hyphens)",
+    "rows": 97,
+    "note": ""
+   },
+   {
+    "step": "Variant text case standardised (e.g. '320D LUXURY LINE')",
+    "rows": 584,
+    "note": ""
+   },
+   {
+    "step": "Missing variant → 'Unknown'",
+    "rows": 0,
+    "note": ""
+   },
+   {
+    "step": "Missing transmission → 'Automatic' (luxury stock is ~all auto)",
+    "rows": 3,
+    "note": ""
+   },
+   {
+    "step": "Registration codes normalised to 'ST-NN' (e.g. 'HR26' → 'HR-26')",
+    "rows": 190,
+    "note": ""
+   },
+   {
+    "step": "Missing colour → 'Unknown'",
+    "rows": 2,
+    "note": ""
+   },
+   {
+    "step": "Negative first_listed_price (sign error) → made positive",
+    "rows": 2,
+    "note": ""
+   },
+   {
+    "step": "Prices parsed from '₹x lakh' / 'Crore' / '₹1,23,000' text to rupees",
+    "rows": 945,
+    "note": ""
+   },
+   {
+    "step": "Dates parsed (ISO and Indian dd/mm/yyyy)",
+    "rows": 945,
+    "note": ""
+   },
+   {
+    "step": "Duplicate rows removed (same stock_id, different formatting)",
+    "rows": 9,
+    "note": ""
+   },
+   {
+    "step": "Dropped: model year in the future (> 2026)",
+    "rows": 3,
+    "note": ""
+   },
+   {
+    "step": "Impossible km (0 km on a car ≥2 years old) → treated as missing",
+    "rows": 4,
+    "note": ""
+   },
+   {
+    "step": "Missing km imputed as age × median km/yr (10,640)",
+    "rows": 7,
+    "note": ""
+   },
+   {
+    "step": "Missing owners → 1 (most common)",
+    "rows": 4,
+    "note": ""
+   },
+   {
+    "step": "Missing fuel → most common fuel for that model",
+    "rows": 2,
+    "note": ""
+   },
+   {
+    "step": "Missing registration → 'Unknown' (treated as in-state)",
+    "rows": 5,
+    "note": ""
+   },
+   {
+    "step": "Rows out",
+    "rows": 933,
+    "note": ""
+   }
+  ]
+ },
+ {
+  "table": "Spinny",
+  "steps": [
+   {
+    "step": "Rows in",
+    "rows": 1299,
+    "note": ""
+   },
+   {
+    "step": "City names standardised (e.g. 'Bangalore' → 'Bengaluru')",
+    "rows": 789,
+    "note": ""
+   },
+   {
+    "step": "Brand spellings unified (e.g. 'MERCEDES', 'Landrover')",
+    "rows": 874,
+    "note": ""
+   },
+   {
+    "step": "Model names standardised (case / hyphens)",
+    "rows": 131,
+    "note": ""
+   },
+   {
+    "step": "Variant text case standardised (e.g. '320D LUXURY LINE')",
+    "rows": 837,
+    "note": ""
+   },
+   {
+    "step": "Missing variant → 'Unknown'",
+    "rows": 0,
+    "note": ""
+   },
+   {
+    "step": "Missing transmission → 'Automatic' (luxury stock is ~all auto)",
+    "rows": 4,
+    "note": ""
+   },
+   {
+    "step": "Registration codes normalised to 'ST-NN' (e.g. 'HR26' → 'HR-26')",
+    "rows": 1166,
+    "note": ""
+   },
+   {
+    "step": "Negative first_listed_price (sign error) → made positive",
+    "rows": 2,
+    "note": ""
+   },
+   {
+    "step": "Prices parsed from 'x Lakh' text to rupees",
+    "rows": 1299,
+    "note": ""
+   },
+   {
+    "step": "Dates parsed (ISO and Indian dd/mm/yyyy)",
+    "rows": 1299,
+    "note": ""
+   },
+   {
+    "step": "Duplicate rows removed (same listing_id, different formatting)",
+    "rows": 13,
+    "note": ""
+   },
+   {
+    "step": "Dropped: model year in the future (> 2026)",
+    "rows": 3,
+    "note": ""
+   },
+   {
+    "step": "Impossible km (0 km on a car ≥2 years old) → treated as missing",
+    "rows": 4,
+    "note": ""
+   },
+   {
+    "step": "Missing km imputed as age × median km/yr (10,333)",
+    "rows": 10,
+    "note": ""
+   },
+   {
+    "step": "Missing owners → 1 (most common)",
+    "rows": 6,
+    "note": ""
+   },
+   {
+    "step": "Missing fuel → most common fuel for that model",
+    "rows": 4,
+    "note": ""
+   },
+   {
+    "step": "Missing registration → 'Unknown' (treated as in-state)",
+    "rows": 6,
+    "note": ""
+   },
+   {
+    "step": "Rows out",
+    "rows": 1283,
+    "note": ""
+   }
+  ]
+ }
+]
