@@ -1,6 +1,6 @@
 import type { Platform, Row } from "./types";
 
-export type PlatformChoice = "Cars24" | "Spinny" | "both";
+export type PlatformChoice = "Spinny" | "Cars24" | "both";
 
 export interface Filters {
   cities: string[]; hubs: string[]; brands: string[]; models: string[]; segments: string[];

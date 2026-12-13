@@ -7,7 +7,7 @@ raw column names of section 4 of BRIEF.md. Reference lists (brands, models,
 cities, home states) come from config.yaml.
 
 Run:  .venv/bin/python data/clean.py
-Out:  data/clean/cars24_owned.parquet, data/clean/spinny.parquet, data/cleaning_log.md
+Out:  data/clean/spinny_owned.parquet, data/clean/cars24.parquet, data/cleaning_log.md
 """
 from __future__ import annotations
 
@@ -30,10 +30,10 @@ def key(s) -> str:
 
 
 # Lookup tables built from the config (the "master data")
-BRAND_MAP = {key(sp): b for b, sps in CFG["messiness"]["brand_spellings"].items() for sp in sps + [b]}
+BRAND_MAP = {key(spell): b for b, sps in CFG["messiness"]["brand_spellings"].items() for spell in sps + [b]}
 BRAND_MAP.update({"mercedes": "Mercedes-Benz", "landrover": "Land Rover"})
 MODEL_MAP = {key(m): m for m in CFG["models"]}
-CITY_MAP = {key(sp): c for c, sps in CFG["messiness"]["city_spellings"].items() for sp in sps + [c]}
+CITY_MAP = {key(spell): c for c, sps in CFG["messiness"]["city_spellings"].items() for spell in sps + [c]}
 VARIANT_MAP = {(m, key(v)): v for m, mv in CFG["models"].items() for v in mv["variants"]}
 FUEL_MAP = {"petrol": "Petrol", "diesel": "Diesel", "hybrid": "Hybrid", "electric": "Electric", "ev": "Electric"}
 TRANS_MAP = {"automatic": "Automatic", "auto": "Automatic", "at": "Automatic", "manual": "Manual", "mt": "Manual"}
@@ -216,9 +216,9 @@ def dedupe(df, id_col, log):
 
 
 # ----------------------------------------------------------------------------
-# Cars24
+# Spinny
 # ----------------------------------------------------------------------------
-def clean_cars24(raw: pd.DataFrame, log: Log) -> pd.DataFrame:
+def clean_spinny(raw: pd.DataFrame, log: Log) -> pd.DataFrame:
     log.add("Rows in", len(raw))
     df = standardise_common(raw, log)
 
@@ -278,9 +278,9 @@ def clean_cars24(raw: pd.DataFrame, log: Log) -> pd.DataFrame:
 
 
 # ----------------------------------------------------------------------------
-# Spinny
+# Cars24
 # ----------------------------------------------------------------------------
-def clean_spinny(raw: pd.DataFrame, log: Log) -> pd.DataFrame:
+def clean_cars24(raw: pd.DataFrame, log: Log) -> pd.DataFrame:
     log.add("Rows in", len(raw))
     df = standardise_common(raw, log)
     for c in ["first_listed_price", "last_listed_price"]:
@@ -336,13 +336,13 @@ def write_log(logs):
 
 def main():
     (HERE / "clean").mkdir(exist_ok=True)
-    l1, l2 = Log("Cars24 owned stock"), Log("Spinny")
-    c24 = clean_cars24(pd.read_csv(HERE / "raw" / "cars24_owned_raw.csv", dtype=str, keep_default_na=False), l1)
-    sp = clean_spinny(pd.read_csv(HERE / "raw" / "spinny_raw.csv", dtype=str, keep_default_na=False), l2)
-    c24.to_parquet(HERE / "clean" / "cars24_owned.parquet", index=False)
-    sp.to_parquet(HERE / "clean" / "spinny.parquet", index=False)
+    l1, l2 = Log("Spinny owned stock"), Log("Cars24")
+    sp = clean_spinny(pd.read_csv(HERE / "raw" / "spinny_owned_raw.csv", dtype=str, keep_default_na=False), l1)
+    c24 = clean_cars24(pd.read_csv(HERE / "raw" / "cars24_raw.csv", dtype=str, keep_default_na=False), l2)
+    sp.to_parquet(HERE / "clean" / "spinny_owned.parquet", index=False)
+    c24.to_parquet(HERE / "clean" / "cars24.parquet", index=False)
     write_log([l1, l2])
-    print(f"Wrote {len(c24)} Cars24 rows, {len(sp)} Spinny rows, and cleaning_log.md")
+    print(f"Wrote {len(sp)} Spinny rows, {len(c24)} Cars24 rows, and cleaning_log.md")
 
 
 if __name__ == "__main__":

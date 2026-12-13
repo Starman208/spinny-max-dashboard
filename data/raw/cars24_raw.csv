@@ -1,0 +1,897 @@
+listing_id,city,hub,brand,model,variant,year,fuel,transmission,km_driven,owners,reg_code,first_seen_date,last_seen_date,first_listed_price,last_listed_price,status
+C24-100080,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,C Class,C 300D Amg Line,2022,DIESEL,AT,31.5K km,1,KA01,2025-11-28,2025-12-11,35.87 Lakh,35.20 Lakh,delisted
+C24-100860,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Audi,Q7,55 Tfsi Technology,2021,Petrol,Automatic,25.5K km,1,HR26,2026-11-27,2026-12-12,42.26 Lakh,₹42.26 lakh,live
+C24-100650,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),AUDI,Q5,45 TFSI Technology,2021,Petrol,Automatic,"43,000 km",1st Owner,HR29,2026-09-14,2026-10-12,33.01 Lakh,33.01 Lakh,DELISTED
+C24-100233,Delhi-NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q7,45 tdi quattro,2022,Diesel,Automatic,17K km,1,HR98,2026-02-19,2026-03-10,48.59 Lakh,48.59 Lakh,Delisted
+C24-100609,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E-Class,E 200 Exclusive,2022,PETROL,AT,37K km,1st Owner,MH02,2026-08-17,2026-09-10,₹45.03 lakh,45.03 Lakh,Delisted
+C24-100470,MUMBAI,Cars24 Hub – Mumbai (simulated),Volvo,XC40,B4 Ultimate,2021,Petrol,Automatic,29K km,1,MH04,08/06/2026,2026-06-24,24.06 Lakh,24.06 Lakh,delisted
+C24-100312,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E-Class,E 220D Exclusive,2022,DIESEL,Auto,47K km,,MH03,2026-03-25,2026-04-19,40.81 Lakh,39.56 Lakh,delisted
+C24-100337,Mumbai ,Cars24 Hub – Mumbai (simulated),BMW,3 Series Gran Limousine,320LD LUXURY LINE,2021,Diesel,Automatic,42K km,1st Owner,MH03,2026-04-05,2026-04-24,31.10 Lakh,31.10 Lakh,DELISTED
+C24-100705,MUMBAI,Cars24 Hub – Mumbai (simulated),MINI,Cooper 3-door,Cooper S,2020,Petrol,Auto,101.5K km,1st Owner,MH43,05/10/2026,2026-10-29,17.25 Lakh,17.25 Lakh,delisted
+C24-100726,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes Benz,C-Class,C 300D Amg Line,2020,Diesel,Auto,37.5K km,1,MH46,2026-10-15,2026-11-12,27.15 Lakh,27.15 Lakh,delisted
+C24-100475,Mumbai,Cars24 Hub – Mumbai (simulated),Landrover,Range Rover Velar,R-Dynamic S,2018,Diesel,Auto,67.5K km,1,MH03,2026-06-11,03/07/2026,22.82 Lakh,22.82 Lakh,delisted
+C24-100486,BANGALORE,Cars24 Hub – Bengaluru (simulated),B.M.W.,X1,sDrive18i xLine,2022,Petrol,Automatic,49K km,1,KA03,16/06/2026,2026-06-28,27.60 Lakh,26.49 Lakh,DELISTED
+C24-100273,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,C-Class,C 300D Amg Line,2023,Diesel,Auto,68K km,1st Owner,TS10,2026-03-10,2026-03-28,₹34.56 lakh,34.56 Lakh,delisted
+C24-100481,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q5,40 Tdi Quattro,2019,Diesel,Auto,96K km,1st Owner,KA04,2026-06-15,2026-07-12,24.19 Lakh,24.19 Lakh,Delisted
+C24-100446,Delhi NCR,Cars24 Hub – South Delhi (simulated),Mercedes,GLA,GLA 220D 4MATIC,2021,Diesel,Auto,"47,500 km",1,DL12,28/05/2026,2026-06-24,25.22 Lakh,₹25.22 lakh,delisted
+C24-100153,Delhi-NCR,Cars24 Hub – South Delhi (simulated),BMW,6 Series GT,620d Luxury Line,2025,Diesel,AT,15K km,1st Owner,GJ-01,2026-01-07,2026-02-11,55.91 Lakh,55.91 Lakh,delisted
+C24-100301,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes,C-Class,C 200 Avantgarde,2023,Petrol,AT,"17,500 km",1,HR72,2026-03-21,2026-04-27,36.46 Lakh,36.46 Lakh,DELISTED
+C24-100364,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,E-Class,E 350D Amg Line,2019,Diesel,AT,49K km,2,KA01,17/04/2026,25/05/2026,29.75 Lakh,29.75 Lakh,delisted
+C24-100365,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLA,Gla 220D 4Matic,2023,DIESEL,Auto,57K km,1st Owner,KA02,2026-04-17,2026-05-05,31.03 Lakh,31.03 Lakh,delisted
+C24-100882,Tricity,Cars24 Hub – Tricity (simulated),BMW,X7,Xdrive40D Dpe,2022,Diesel,Automatic,55K km,3+,CH01,2026-12-08,12/12/2026,62.47 Lakh,₹59.89 lakh,live
+C24-100844,Chandigarh,Cars24 Hub – Tricity (simulated),BMW,X5,xDrive30d M Sport,2021,Diesel,AT,"74,000 km",1st Owner,CH01,2026-11-20,12/12/2026,45.82 Lakh,₹45.82 lakh,LIVE
+C24-100666,Hyderabad,Cars24 Hub – Hyderabad (simulated),Audi,Q7,45 Tdi Quattro,2019,Diesel,Auto,49K km,1st Owner,TS07,23/09/2026,2026-10-23,₹33.68 lakh,32.91 Lakh,Delisted
+C24-100136,MUMBAI,Cars24 Hub – Mumbai (simulated),MERCEDES,E-Class,E 350D Amg Line,2022,Diesel,Auto,32.5K km,2,MH14,2025-12-30,2026-01-10,42.54 Lakh,40.95 Lakh,Delisted
+C24-100092,DELHI NCR,Cars24 Hub – South Delhi (simulated),PORSCHE,Macan,Base,2027,Petrol,Automatic,105K km,1,DL3C,2025-12-05,2026-03-15,36.47 Lakh,34.90 Lakh,DELISTED
+C24-100853,Mumbai,Cars24 Hub – Mumbai (simulated),MERCEDES,GLE,gle 300d 4matic,2024,Diesel,Automatic,"20,500 km",1st Owner,MH02,2026-11-25,12/12/2026,70.35 Lakh,70.35 Lakh,live
+C24-100226,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q8,CELEBRATION,2025,Petrol,Auto,10.5K km,1st Owner,MH-03,2026-02-17,2026-03-19,87.34 Lakh,87.34 Lakh,delisted
+C24-100234,New Delhi,Cars24 Hub – South Delhi (simulated),Jaguar,XE,s,2023,Diesel,Automatic,21K km,1,HR06,2026-02-20,2026-03-24,25.31 Lakh,25.31 Lakh,delisted
+C24-100155,MUMBAI,Cars24 Hub – Mumbai (simulated),JAGUAR,XF,R-DYNAMIC SE,2019,Petrol,Auto,"38,500 km",3rd Owner,MH03,2026-01-09,2026-04-14,₹20.42 lakh,20.42 Lakh,DELISTED
+C24-100023,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,E-Class,E 350D AMG LINE,2024,Diesel,Automatic,10K km,1st Owner,TS09,2025-10-31,2025-12-16,62.31 Lakh,62.31 Lakh,delisted
+C24-100069,Chandigarh,Cars24 Hub – Tricity (simulated),AUDI,Q8,CELEBRATION,2022,Petrol,Automatic,52K km,1,CH-01,24/11/2025,2025-12-13,₹68.76 lakh,66.16 Lakh,delisted
+C24-100515,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,X1,Sdrive18I Xline,2024,Petrol,Auto,21.5K km,2,KA02,01/07/2026,2026-08-19,30.43 Lakh,30.43 Lakh,delisted
+C24-100708,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,A4,40 TFSI Premium Plus,2022,Petrol,Auto,37.5K km,2nd Owner,MH-01,2026-10-06,2026-10-25,₹24.00 lakh,23.33 Lakh,delisted
+C24-100500,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,S-Class,S 350d,2023,Diesel,AT,47.5K km,2nd Owner,CH-01,26/06/2026,30/07/2026,102.89 Lakh,₹102.89 lakh,delisted
+C24-100734,Hyderabad,Cars24 Hub – Hyderabad (simulated),Jaguar,XF,R-Dynamic Se,2023,Petrol,Automatic,23K km,3rd Owner,TS07,2026-10-17,30/11/2026,34.35 Lakh,34.35 Lakh,delisted
+C24-100646,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,GLC,Glc 300 4Matic,2025,Petrol,Automatic,5K km,1,RJ14,2026-09-13,10/10/2026,58.29 Lakh,58.29 Lakh,delisted
+C24-100399,DELHI NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,5 Series,520d Luxury Line,2022,Diesel,Automatic,83K km,1,HR72,2026-05-02,2026-06-01,40.10 Lakh,40.10 Lakh,delisted
+C24-100210,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mini,COOPER 3-DOOR,Cooper S Jcw Inspired,2021,PETROL,Automatic,21.5K km,1,PB10,2026-02-11,2026-03-28,21.31 Lakh,20.59 Lakh,delisted
+C24-100488,Hyd,Cars24 Hub – Hyderabad (simulated),Audi,A6,45 tfsi technology,2020,Petrol,Automatic,"43,000 km",1,TS13,2026-06-17,2026-07-28,28.76 Lakh,27.98 Lakh,delisted
+C24-100411,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes,E-Class,E 220D Exclusive,2018,Diesel,Automatic,59.5K km,1,MH46,2026-05-12,2026-06-03,27.71 Lakh,27.71 Lakh,delisted
+C24-100453,Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,E-Class,E 200 Exclusive,2022,Petrol,Automatic,33.5K km,1,KA01,2026-05-30,2026-07-21,42.98 Lakh,₹42.98 lakh,delisted
+C24-100305,BANGALORE,Cars24 Hub – Bengaluru (simulated),Land-Rover,Range Rover Velar,r-dynamic s,2024,Diesel,Automatic,20K km,1,KA03,2026-03-22,05/05/2026,57.04 Lakh,57.04 Lakh,DELISTED
+C24-100803,New Delhi,Cars24 Hub – South Delhi (simulated),Land-Rover,Discovery Sport,R-DYNAMIC SE,2021,DIESEL,Auto,38K km,2nd Owner,HR51,2026-11-10,2026-12-12,26.23 Lakh,26.23 Lakh,live
+C24-100829,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Jaguar,F-Pace,Prestige 2.0 Diesel,2022,Diesel,Automatic,21K km,1st Owner,HR29,2026-11-16,12/12/2026,36.65 Lakh,36.65 Lakh,live
+C24-100191,MUMBAI,Cars24 Hub – Mumbai (simulated),BMW,X1,Sdrive18I Xline,2022,Petrol,AT,50.5K km,1,MH02,2026-01-31,2026-02-22,₹27.24 lakh,27.24 Lakh,delisted
+C24-100548,Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,C-Class,C 300D AMG LINE,2020,Diesel,Automatic,48K km,2nd Owner,CH01,2026-07-16,2026-08-02,23.68 Lakh,₹23.68 lakh,delisted
+C24-100456,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes-Benz,GLE,GLE 300d 4MATIC,2022,Diesel,AT,43K km,1,HR-06,31/05/2026,2026-07-09,56.18 Lakh,54.86 Lakh,delisted
+C24-100172,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q7,45 Tdi Quattro,2024,Diesel,Automatic,11K km,1st Owner,KA-05,2026-01-18,19/02/2026,60.62 Lakh,57.90 Lakh,delisted
+C24-100458,Hyderabad,Cars24 Hub – Hyderabad (simulated),B.M.W.,X3,xdrive20d luxury line,2022,Diesel,Automatic,58.5K km,1,TS10,31/05/2026,2026-06-25,40.45 Lakh,39.15 Lakh,delisted
+C24-100620,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q7,45 tdi quattro,2024,DIESEL,Automatic,77.5K km,1st Owner,HR72,2026-08-24,2026-11-06,₹58.87 lakh,58.87 Lakh,DELISTED
+C24-100156,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E Class,E 350D AMG LINE,2024,Diesel,Auto,35K km,1st Owner,TS08,2026-01-09,2026-03-10,54.98 Lakh,54.98 Lakh,Delisted
+C24-100534,Bangalore,Cars24 Hub – Bengaluru (simulated),Bmw,X1,SDRIVE18I XLINE,2021,Petrol,AT,45K km,1,KA-01,2026-07-10,2026-07-23,25.58 Lakh,25.12 Lakh,delisted
+C24-100516,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A6,45 tfsi technology,2016,Petrol,Auto,144.5K km,1,MH-04,2026-07-02,30/08/2026,14.63 Lakh,14.63 Lakh,Delisted
+C24-100793,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mini,Cooper 3-door,cooper s,2025,Petrol,Auto,13K km,1st Owner,UP14,2026-11-08,2026-12-12,34.63 Lakh,₹34.63 lakh,live
+C24-100373,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A4,35 TDI Technology,2015,Diesel,AT,130K km,3,MH02,2026-04-20,2026-05-20,8.14 Lakh,8.14 Lakh,DELISTED
+C24-100018,MUMBAI,Cars24 Hub – Mumbai (simulated),PORSCHE,Macan,t,2021,Petrol,Auto,63K km,2nd Owner,MH-12,2025-10-27,2025-12-04,51.20 Lakh,₹50.25 lakh,delisted
+C24-100684,BANGALORE,Cars24 Hub – Bengaluru (simulated),LAND ROVER,Discovery Sport,s,2024,Diesel,AT,"23,000 km",3,KA05,29/09/2026,2026-11-07,₹38.60 lakh,37.04 Lakh,Delisted
+C24-100502,Delhi NCR,Cars24 Hub – South Delhi (simulated),Bmw,X1,SDRIVE18I XLINE,2025,Petrol,Auto,11.5K km,1,HR72,26/06/2026,22/07/2026,38.26 Lakh,38.26 Lakh,delisted
+C24-100846,Delhi NCR,Cars24 Hub – Gurugram (simulated),JAGUAR,XF,PRESTIGE 2.0 DIESEL,2016,DIESEL,Automatic,"87,500 km",1,DL9C,22/11/2026,12/12/2026,10.93 Lakh,10.43 Lakh,Live
+C24-100111,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,X7,Xdrive40D Dpe,2022,Diesel,Automatic,35.5K km,1st Owner,MH14,2025-12-16,2026-02-19,₹76.92 lakh,76.92 Lakh,Delisted
+C24-100121,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Bmw,X5,xdrive30d m sport,2023,Diesel,Auto,14K km,1st Owner,TS09,2025-12-25,2026-03-02,66.72 Lakh,63.56 Lakh,delisted
+C24-100423,Bangalore,Cars24 Hub – Bengaluru (simulated),Bmw,2 Series Gran Coupe,220D M Sport,2025,Diesel,Automatic,14.5K km,1,KA05,16/05/2026,2026-06-27,₹36.89 lakh,36.89 Lakh,delisted
+C24-100204,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes,E-CLASS,E 220d Exclusive,2022,Diesel,Automatic,"51,000 km",1,TS09,09/02/2026,2026-04-13,43.36 Lakh,43.36 Lakh,delisted
+C24-100309,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes-Benz,GLS,Gls 450D 4Matic,2023,Diesel,Auto,34K km,1st Owner,HR98,2026-03-24,2026-05-07,80.70 Lakh,80.70 Lakh,DELISTED
+C24-100186,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,X7,XDRIVE40D DPE,2024,Diesel,Automatic,34K km,1st Owner,RJ14,28/01/2026,2026-02-26,79.36 Lakh,79.36 Lakh,delisted
+C24-100856,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLC,GLC 220D 4MATIC,2024,Diesel,Auto,19K km,1,KA04,25/11/2026,12/12/2026,53.08 Lakh,50.65 Lakh,live
+C24-100578,Tricity,Cars24 Hub – Tricity (simulated),AUDI,A6,35 TDI MATRIX,2024,Diesel,Automatic,9.5K km,1,CH04,2026-08-02,2026-10-31,42.37 Lakh,41.37 Lakh,delisted
+C24-100510,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,A4,40 Tfsi Technology,2024,Petrol,Automatic,51K km,1,MH46,2026-06-28,2026-07-16,31.06 Lakh,₹29.89 lakh,delisted
+C24-100079,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Land-Rover,Defender,110 X-DYNAMIC HSE,2021,DIESEL,AT,"34,000 km",1,HR06,2025-11-28,2026-03-07,51.67 Lakh,49.62 Lakh,delisted
+C24-100850,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,40 TFSI PREMIUM PLUS,2021,Petrol,Auto,53.5K km,1,KA53,2026-11-24,2026-12-12,21.65 Lakh,21.65 Lakh,LIVE
+C24-100824,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mercedes-Benz,GLA,GLA 220D 4MATIC,2021,Diesel,Auto,65K km,1,HR87,2026-11-15,2026-11-27,₹24.24 lakh,24.24 Lakh,delisted
+C24-100529,BANGALORE,Cars24 Hub – Bengaluru (simulated),Audi,Q3,35 tdi quattro,2021,Diesel,Automatic,70K km,1,KA05,2026-07-07,22/07/2026,21.17 Lakh,21.17 Lakh,Delisted
+C24-100748,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes,S-Class,S 450 4MATIC,2024,Petrol,Automatic,22.5K km,1st Owner,KA-03,2026-10-24,2026-11-18,125.98 Lakh,₹125.98 lakh,delisted
+C24-100335,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,X1,Sdrive20D Xline,2021,Diesel,Auto,66.5K km,1st Owner,MH43,2026-04-05,2026-05-02,24.01 Lakh,24.01 Lakh,delisted
+C24-100535,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,X5,xdrive30d m sport,2022,Diesel,Auto,"18,000 km",1st Owner,UP80,2026-07-10,2026-08-07,55.45 Lakh,55.45 Lakh,DELISTED
+C24-100041,Delhi NCR,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLE,GLE 300d 4MATIC,2022,Diesel,Auto,12K km,3,HR51,2025-11-12,19/12/2025,55.75 Lakh,55.75 Lakh,delisted
+C24-100262,Delhi NCR,Cars24 Hub – South Delhi (simulated),MERCEDES,A-CLASS LIMOUSINE,a 200,2024,Petrol,Auto,24K km,1st Owner,HR26,2026-03-06,21/03/2026,31.60 Lakh,30.14 Lakh,delisted
+C24-100574,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,Q5,40 TDI quattro,2023,Diesel,Automatic,62K km,1st Owner,KA03,2026-07-31,16/09/2026,40.15 Lakh,₹40.15 lakh,Delisted
+C24-100776,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q5,40 Tdi Quattro,2016,Diesel,Auto,130K km,1st Owner,UP16,2026-11-01,2026-12-12,₹14.75 lakh,14.75 Lakh,LIVE
+C24-100401,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,Q3,35 tdi quattro,2021,Diesel,Auto,56K km,2,TS10,2026-05-05,2026-05-16,19.47 Lakh,19.47 Lakh,delisted
+C24-100097,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,C-CLASS,c 200 avantgarde,2016,Hybrid,Automatic,51K km,2nd Owner,CH-04,2025-12-07,2026-01-27,17.60 Lakh,₹17.60 lakh,delisted
+C24-100530,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,E-Class,E 220D EXCLUSIVE,2016,Diesel,Automatic,67K km,1,TS08,08/07/2026,2026-09-10,21.41 Lakh,21.41 Lakh,delisted
+C24-100408,Bengaluru,Cars24 Hub – Bengaluru (simulated),B.M.W.,X3,xDrive20d Luxury Line,2023,Diesel,Automatic,19K km,2nd Owner,DL4C,2026-05-09,13/06/2026,41.23 Lakh,41.23 Lakh,delisted
+C24-100831,Mumbai ,Cars24 Hub – Mumbai (simulated),VOLVO,XC40,T4 R-DESIGN,2018,Petrol,Automatic,66.5K km,2,MH12,2026-11-16,12/12/2026,₹16.31 lakh,15.64 Lakh,live
+C24-100857,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,2 Series Gran Coupe,220D M Sport,2024,Diesel,Automatic,16K km,1,KA-03,2026-11-26,12/12/2026,32.12 Lakh,32.12 Lakh,LIVE
+C24-100297,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Landrover,Range Rover Sport,Hse Dynamic,2019,Diesel,Auto,51K km,1st Owner,GJ01,2026-03-18,2026-06-14,38.35 Lakh,36.69 Lakh,delisted
+C24-100087,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),B.M.W.,X1,sDrive20d xLine,2022,DIESEL,Automatic,32.5K km,1,CH01,2025-12-04,2025-12-30,29.50 Lakh,29.50 Lakh,delisted
+C24-100140,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mini,Cooper Countryman,COOPER S JCW INSPIRED,2023,Petrol,Automatic,39.5K km,2,RJ-14,2026-01-01,2026-01-18,26.39 Lakh,26.39 Lakh,delisted
+C24-100685,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLS,gls 450 4matic,2016,Petrol,Automatic,133.5K km,1st Owner,MH01,2026-09-29,01/11/2026,31.80 Lakh,31.80 Lakh,DELISTED
+C24-100246,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,e-tron,55 Quattro Technology,2021,Electric,Auto,64.5K km,1,KA-03,2026-02-27,2026-03-14,41.62 Lakh,40.36 Lakh,delisted
+C24-100109,BANGALORE,Cars24 Hub – Bengaluru (simulated),VOLVO,XC60,d5 inscription,2022,Diesel,Automatic,26K km,2,KA02,2025-12-15,2026-01-26,38.42 Lakh,38.42 Lakh,delisted
+C24-100796,Mumbai,Cars24 Hub – Mumbai (simulated),Land Rover,RANGE ROVER VELAR,r-dynamic s,2020,Petrol,Auto,73.5K km,1,MH46,2026-11-09,12/12/2026,29.92 Lakh,28.64 Lakh,live
+C24-100421,DELHI NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,X3,xDrive20d Luxury Line,2020,Diesel,AT,86.5K km,1st Owner,HR51,2026-05-14,2026-05-30,32.61 Lakh,32.61 Lakh,delisted
+C24-100200,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,E-Class,E 350d AMG Line,2019,Diesel,Auto,"81,500 km",1,DL1C,05/02/2026,25/03/2026,28.71 Lakh,28.71 Lakh,delisted
+C24-100506,Hyd,Cars24 Hub – Hyderabad (simulated),Bmw,7 Series,730Ld,2015,Diesel,Automatic,98K km,1st Owner,TS10,2026-06-26,2026-10-10,43.81 Lakh,41.62 Lakh,delisted
+C24-100066,Bengaluru,Cars24 Hub – Bengaluru (simulated),Bmw,6 Series GT,630i M Sport,2018,PETROL,Automatic,118.5K km,2,GJ05,2025-11-23,2026-02-16,22.29 Lakh,21.86 Lakh,delisted
+C24-100462,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,C-Class,C 200 Avantgarde,2024,Hybrid,Auto,15K km,1st Owner,GJ05,03/06/2026,2026-07-05,41.16 Lakh,₹40.32 lakh,delisted
+C24-100558,BANGALORE,Cars24 Hub – Bengaluru (simulated),B.M.W.,2 Series Gran Coupe,220D M SPORT,2022,Diesel,Automatic,27.5K km,1st Owner,KA51,22/07/2026,2026-08-22,₹26.30 lakh,₹26.30 lakh,delisted
+C24-100174,Bengaluru,Cars24 Hub – Bengaluru (simulated),LAND ROVER,Discovery Sport,S,2021,Petrol,Automatic,23.5K km,1st Owner,KA51,19/01/2026,16/03/2026,29.66 Lakh,₹28.50 lakh,delisted
+C24-100550,Hyd,Cars24 Hub – Hyderabad (simulated),Audi,A6,45 TFSI Technology,2022,Petrol,Auto,36K km,2nd Owner,TS09,17/07/2026,12/08/2026,33.27 Lakh,33.27 Lakh,delisted
+C24-100689,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes Benz,C-CLASS,C 220D PROGRESSIVE,2019,Diesel,Automatic,46.5K km,1st Owner,MH12,2026-09-30,2026-10-07,23.25 Lakh,23.25 Lakh,delisted
+C24-100629,New Delhi,Cars24 Hub – Gurugram (simulated),LAND ROVER,Range Rover Velar,R-Dynamic S,2023,Diesel,Auto,27K km,1,HR87,2026-08-31,06/10/2026,47.93 Lakh,47.93 Lakh,delisted
+C24-100871,Delhi NCR,Cars24 Hub – South Delhi (simulated),BMW,3 Series,M340I XDRIVE,2024,PETROL,Auto,35K km,1,HR06,2026-12-05,12/12/2026,48.50 Lakh,48.50 Lakh,Live
+C24-100086,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,C-Class,C 200 Avantgarde,2019,Hybrid,Automatic,74.5K km,2,PB10,2025-12-03,22/02/2026,23.49 Lakh,₹23.49 lakh,delisted
+C24-100358,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,X5,xdrive30d m sport,2020,Diesel,Automatic,107K km,3rd Owner,KA04,15/04/2026,2026-06-11,₹34.51 lakh,₹34.51 lakh,Delisted
+C24-100868,DELHI NCR,Cars24 Hub – South Delhi (simulated),AUDI,A4,40 TFSI Premium Plus,2025,Petrol,Automatic,6.5K km,1st Owner,UP32,2026-12-04,2026-12-12,35.74 Lakh,₹35.74 lakh,Live
+C24-100461,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI QUATTRO,2025,Diesel,Automatic,22K km,1st Owner,HR72,03/06/2026,2026-06-22,33.65 Lakh,32.36 Lakh,Delisted
+C24-100425,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Landrover,Range Rover Evoque,r-dynamic se,2025,Diesel,Auto,9.5K km,1st Owner,HR29,2026-05-17,2026-07-12,52.32 Lakh,51.43 Lakh,delisted
+C24-100849,Bangalore,Cars24 Hub – Bengaluru (simulated),Volvo,S90,B5 Ultimate,2023,PETROL,Auto,42K km,1,KA02,2026-11-23,12/12/2026,₹43.37 lakh,42.83 Lakh,live
+C24-100867,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes,GLS,GLS 450D 4MATIC,2016,Diesel,Auto,44.5K km,2nd Owner,TS09,2026-12-01,2026-12-12,34.80 Lakh,34.80 Lakh,live
+C24-100242,Delhi NCR,Cars24 Hub – Gurugram (simulated),Audi,Q3,40 Tfsi Technology,2022,Petrol,Automatic,117K km,1,HR98,24/02/2026,2026-04-05,21.38 Lakh,21.38 Lakh,delisted
+C24-100448,Bangalore,Cars24 Hub – Bengaluru (simulated),Volvo,S90,B5 Ultimate,2022,Petrol,Auto,31K km,2nd Owner,KA05,29/05/2026,2026-07-18,35.82 Lakh,35.82 Lakh,Delisted
+C24-100070,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,3 Series Gran Limousine,320ld luxury line,2022,Diesel,Auto,"19,500 km",1,KA05,2025-11-24,2025-12-27,38.75 Lakh,38.75 Lakh,delisted
+C24-100505,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLA,GLA 220D 4MATIC,2024,Diesel,Auto,38K km,2,KA01,2026-06-26,12/07/2026,₹32.07 lakh,30.67 Lakh,DELISTED
+C24-100106,New Delhi,Cars24 Hub – Gurugram (simulated),AUDI,A4,40 Tfsi Premium Plus,2023,Petrol,Automatic,15K km,1st Owner,UP32,2025-12-14,2026-02-03,32.62 Lakh,₹32.62 lakh,DELISTED
+C24-100440,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes Benz,EQA,eqa 250+,2024,Electric,Auto,11.5K km,2,HR06,2026-05-24,2026-08-06,36.80 Lakh,36.80 Lakh,delisted
+C24-100599,MUMBAI,Cars24 Hub – Mumbai (simulated),LAND ROVER,Range Rover Evoque,HSE DYNAMIC,2022,Diesel,Automatic,34.5K km,1,PB65,2026-08-09,03/09/2026,32.95 Lakh,32.95 Lakh,Delisted
+C24-100807,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,GLA,GLA 200,2025,Petrol,Automatic,"12,000 km",1st Owner,HR26,2026-11-11,2026-12-03,40.43 Lakh,39.91 Lakh,delisted
+C24-100697,Mumbai,Cars24 Hub – Mumbai (simulated),BMW,X1,sDrive20d xLine,2024,Diesel,Automatic,27.5K km,1,MH-12,2026-10-03,2026-10-14,33.08 Lakh,32.03 Lakh,delisted
+C24-100322,Delhi-NCR,Cars24 Hub – South Delhi (simulated),B.M.W.,3 Series Gran Limousine,330LI M SPORT,2022,Petrol,Automatic,39K km,1,HR72,2026-03-29,15/04/2026,32.89 Lakh,32.89 Lakh,delisted
+C24-100015,Bengaluru,Cars24 Hub – Bengaluru (simulated),Lexus,NX,350H Exquisite,2021,Hybrid,Automatic,88K km,1,KA01,25/10/2025,2025-12-15,43.71 Lakh,43.71 Lakh,delisted
+C24-100203,BANGALORE,Cars24 Hub – Bengaluru (simulated),MERCEDES,EQB,EQB 350 4MATIC,2024,Electric,AT,18.5K km,1st Owner,KA05,2026-02-07,2026-03-21,42.98 Lakh,42.04 Lakh,delisted
+C24-100737,Hyd,Cars24 Hub – Hyderabad (simulated),AUDI,Q7,45 TDI quattro,2021,Diesel,Auto,42.5K km,2,TS10,2026-10-19,2026-10-31,38.11 Lakh,37.66 Lakh,delisted
+C24-100696,Delhi NCR,Cars24 Hub – South Delhi (simulated),MERCEDES,GLC,glc 220d 4matic,2024,Diesel,Automatic,68.5K km,1st Owner,DL2C,2026-10-03,2026-10-27,49.90 Lakh,49.90 Lakh,Delisted
+C24-100731,Delhi-NCR,Cars24 Hub – Gurugram (simulated),BMW,7 Series,730Ld,2025,Diesel,Automatic,"10,000 km",1,AP09,2026-10-16,2026-11-12,136.45 Lakh,136.45 Lakh,delisted
+C24-100555,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q3,35 Tdi Quattro,2022,Diesel,Automatic,33K km,1st Owner,MH03,2026-07-21,2026-08-12,24.34 Lakh,24.34 Lakh,delisted
+C24-100382,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes,GLA,Gla 220D 4Matic,2021,Diesel,Automatic,51.5K km,1,HR98,24/04/2026,2026-05-02,24.27 Lakh,24.27 Lakh,DELISTED
+C24-100185,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes,EQB,EQB 350 4MATIC,2022,Electric,Auto,39K km,3rd Owner,TS10,2026-01-28,2026-02-19,₹27.40 lakh,27.40 Lakh,delisted
+C24-100866,New Delhi,Cars24 Hub – South Delhi (simulated),MERCEDES,E Class,E 350D Amg Line,2021,Diesel,Automatic,69K km,1,DL4C,2026-11-30,2026-12-12,37.86 Lakh,37.86 Lakh,live
+C24-100877,Chandigarh,Cars24 Hub – Tricity (simulated),LEXUS,NX,350H EXQUISITE,2023,Hybrid,AT,27K km,3,PB65,2026-12-06,2026-12-12,39.59 Lakh,39.59 Lakh,live
+C24-100380,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes,GLC,GLC 220D 4MATIC,2018,Diesel,Automatic,108K km,1,HR26,2026-04-23,2026-06-25,20.61 Lakh,20.61 Lakh,delisted
+C24-100415,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes,EQA,EQA 250+,2024,Electric,Automatic,"23,000 km",1,KA-01,2026-05-12,2026-06-24,39.37 Lakh,39.37 Lakh,delisted
+C24-100538,Mumbai ,Cars24 Hub – Mumbai (simulated),LAND ROVER,Discovery Sport,r-dynamic se,2021,Diesel,Automatic,56K km,2nd Owner,MH01,2026-07-11,19/08/2026,26.24 Lakh,₹25.00 lakh,delisted
+C24-100145,New Delhi,Cars24 Hub – Gurugram (simulated),Landrover,Range Rover Evoque,R-DYNAMIC SE,2023,PETROL,Automatic,"1,10,500 km",1,UP32,2026-01-03,2026-02-11,33.42 Lakh,32.16 Lakh,delisted
+C24-100845,Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,A-Class Limousine,A 200d,2025,Diesel,Automatic,5.5K km,,CH04,21/11/2026,2026-12-12,30.21 Lakh,29.78 Lakh,live
+C24-100667,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,A6,45 Tfsi Technology,2020,PETROL,Automatic,86K km,1,HR-87,23/09/2026,13/10/2026,26.62 Lakh,26.62 Lakh,delisted
+C24-100012,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,GLC,Glc 220D 4Matic,2019,Diesel,Auto,108K km,1,CH01,2025-10-22,15/12/2025,29.63 Lakh,28.54 Lakh,delisted
+C24-100050,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,2 Series Gran Coupe,220D M SPORT,2023,Diesel,Auto,"29,500 km",1,MH46,2025-11-17,2025-12-23,32.35 Lakh,32.35 Lakh,delisted
+C24-100652,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,A4,35 tdi technology,2022,Diesel,Auto,43.5K km,2nd Owner,KA04,14/09/2026,2026-11-14,₹22.86 lakh,22.86 Lakh,delisted
+C24-100674,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLS,Gls 450 4Matic,2024,Petrol,Auto,20K km,1st Owner,HR87,2026-09-25,2026-10-15,90.68 Lakh,90.68 Lakh,DELISTED
+C24-100346,DELHI NCR,Cars24 Hub – Gurugram (simulated),LAND ROVER,Discovery Sport,R-DYNAMIC SE,2024,Petrol,Auto,21K km,1st Owner,HR26,2026-04-08,2026-05-17,44.12 Lakh,42.70 Lakh,delisted
+C24-100072,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q5,45 Tfsi Technology,2020,Petrol,Automatic,34.5K km,1,KA01,25/11/2025,2025-12-29,31.90 Lakh,31.90 Lakh,delisted
+C24-100812,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes,C-Class,C 200 AVANTGARDE,2024,Petrol,Auto,32.5K km,1,CH01,2026-11-12,2026-11-30,38.93 Lakh,38.10 Lakh,Delisted
+C24-100523,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,E-Class,E 200 Exclusive,2022,Petrol,AT,"45,000 km",1st Owner,TN01,04/07/2026,2026-08-30,₹41.92 lakh,41.92 Lakh,delisted
+C24-100698,New Delhi,Cars24 Hub – South Delhi (simulated),Landrover,Discovery Sport,HSE,2024,Diesel,Automatic,15K km,1,HR98,2026-10-03,2026-11-08,43.48 Lakh,42.54 Lakh,delisted
+C24-100151,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,GLA,GLA 200,2025,Petrol,Auto,8K km,1,PY01,2026-01-06,2026-02-28,39.04 Lakh,₹38.03 lakh,delisted
+C24-100508,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q5,45 TFSI TECHNOLOGY,2023,Petrol,Auto,24K km,1,MH04,2026-06-27,20/07/2026,38.74 Lakh,37.44 Lakh,DELISTED
+C24-100051,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,6 Series GT,630i M Sport,2019,Petrol,Auto,24.5K km,1,KA04,2025-11-18,19/12/2025,35.14 Lakh,35.14 Lakh,delisted
+C24-100568,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,3 Series,320D LUXURY LINE,2023,Diesel,AT,42.5K km,1,KA05,2026-07-28,2026-08-25,₹46.66 lakh,46.66 Lakh,delisted
+C24-100142,Hyd,Cars24 Hub – Hyderabad (simulated),Volvo,S90,D4 Inscription,2024,Diesel,Automatic,23.5K km,1st Owner,TS-09,2026-01-02,2026-04-05,45.91 Lakh,44.24 Lakh,delisted
+C24-100091,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,X5,Xdrive30D M Sport,2024,Diesel,Automatic,15.5K km,1,MH04,2025-12-05,07/03/2026,78.23 Lakh,77.23 Lakh,delisted
+C24-100613,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,E-Class,E 220D Exclusive,2019,Diesel,Automatic,64K km,1st Owner,DL8C,2026-08-20,2026-10-08,27.54 Lakh,27.54 Lakh,delisted
+C24-100250,New Delhi,Cars24 Hub – South Delhi (simulated),BMW,3 Series,M340I XDRIVE,2023,Petrol,Automatic,29.5K km,1,UP32,2026-02-28,2026-03-18,43.59 Lakh,42.08 Lakh,delisted
+C24-100631,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series,330I M SPORT,2020,Petrol,Auto,"47,500 km",1st Owner,MH46,2026-09-01,2026-09-29,33.72 Lakh,₹33.72 lakh,DELISTED
+C24-100037,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q8,55 Tfsi Quattro,2022,Petrol,Auto,17.5K km,1,RJ14,2025-11-11,2025-12-14,70.58 Lakh,69.21 Lakh,delisted
+C24-100348,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,C-CLASS,c 200 avantgarde,2024,Hybrid,Automatic,8K km,1,MH02,09/04/2026,2026-06-03,44.03 Lakh,44.03 Lakh,delisted
+C24-100627,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,E-Class,E 220D EXCLUSIVE,2022,Diesel,Automatic,24.5K km,1st Owner,KA-04,2026-08-30,2026-10-28,46.15 Lakh,44.34 Lakh,delisted
+C24-100052,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mini,Cooper 3-door,Cooper S JCW Inspired,2014,Petrol,Automatic,120K km,1,HR87,2025-11-18,2026-01-24,₹9.66 lakh,₹9.54 lakh,delisted
+C24-100370,New Delhi,Cars24 Hub – Gurugram (simulated),AUDI,A4,40 tfsi premium plus,2025,Petrol,Automatic,7.5K km,1st Owner,DL9C,2026-04-20,2026-05-13,35.04 Lakh,33.52 Lakh,delisted
+C24-100601,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,E-Class,E 200 EXCLUSIVE,2025,Petrol,Automatic,"6,000 km",1st Owner,HR87,2026-08-10,2026-08-28,59.28 Lakh,59.28 Lakh,Delisted
+C24-100823,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes,C-CLASS,C 220D Progressive,2022,Diesel,AT,64K km,1st Owner,MH03,2026-11-15,08/12/2026,32.84 Lakh,₹32.84 lakh,delisted
+C24-100100,Hyderabad,Cars24 Hub – Hyderabad (simulated),PORSCHE,Cayenne,Base,2023,PETROL,Automatic,21.5K km,1,TS07,2025-12-12,09/01/2026,98.20 Lakh,98.20 Lakh,Delisted
+C24-100735,Mumbai ,Cars24 Hub – Mumbai (simulated),Bmw,X1,Sdrive20D Xline,2024,Diesel,Automatic,22.5K km,1,MH43,2026-10-18,2026-11-04,34.04 Lakh,33.60 Lakh,DELISTED
+C24-100439,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,GLS,Gls 450D 4Matic,2025,Diesel,Auto,"17,500 km",1,,2026-05-24,2026-07-16,103.00 Lakh,103.00 Lakh,DELISTED
+C24-100681,Hyd,Cars24 Hub – Hyderabad (simulated),Bmw,3 SERIES,M340I Xdrive,2022,Petrol,Automatic,36K km,2,TS09,2026-09-28,2026-10-08,36.84 Lakh,36.84 Lakh,DELISTED
+C24-100788,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,A4,40 Tfsi Technology,2022,Petrol,AT,29K km,1st Owner,KA01,06/11/2026,2026-12-01,₹25.47 lakh,24.79 Lakh,DELISTED
+C24-100093,MUMBAI,Cars24 Hub – Mumbai (simulated),Audi,A6,45 tfsi premium plus,2024,Petrol,Auto,8.5K km,1st Owner,MH46,2025-12-06,2026-01-08,52.01 Lakh,52.01 Lakh,DELISTED
+C24-100141,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mini,COOPER 3-DOOR,cooper s jcw inspired,2017,Petrol,Auto,56.5K km,1st Owner,HR51,2026-01-02,2026-01-27,₹13.48 lakh,13.48 Lakh,delisted
+C24-100592,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLE,Gle 450 4Matic Lwb,2021,Petrol,Automatic,69.5K km,1,KA04,07/08/2026,2026-09-04,50.23 Lakh,50.23 Lakh,Delisted
+C24-100276,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,GLC,Glc 220D 4Matic,2022,Diesel,Automatic,66.5K km,1st Owner,HR29,12/03/2026,2026-04-06,41.49 Lakh,41.49 Lakh,delisted
+C24-100728,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,S Class,S 350D,2016,Diesel,Automatic,209K km,1,TS13,2026-10-15,2026-12-12,41.68 Lakh,₹41.68 lakh,live
+C24-100816,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,A4,40 Tfsi Technology,2023,Petrol,Auto,61K km,1st Owner,MH-14,2026-11-13,2026-12-06,28.45 Lakh,28.45 Lakh,delisted
+C24-100467,Delhi NCR,Cars24 Hub – Gurugram (simulated),Land-Rover,Discovery Sport,R-DYNAMIC SE,2019,Petrol,Automatic,64K km,1st Owner,HR06,2026-06-07,2026-07-09,20.24 Lakh,20.24 Lakh,delisted
+C24-100375,DELHI NCR,Cars24 Hub – South Delhi (simulated),MINI,Cooper 3-door,Cooper S,2021,Petrol,AT,33.5K km,1,HR98,21/04/2026,2026-05-27,22.90 Lakh,22.90 Lakh,delisted
+C24-100649,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,X5,xdrive40i m sport,2021,Petrol,Auto,47.5K km,1,RJ14,13/09/2026,2026-11-13,47.32 Lakh,47.32 Lakh,Delisted
+C24-100359,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,A-CLASS LIMOUSINE,a 200d,2023,Diesel,Automatic,30.5K km,1,MH43,15/04/2026,2026-05-14,₹27.31 lakh,26.32 Lakh,delisted
+C24-100117,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,A6,45 TFSI TECHNOLOGY,2021,PETROL,Automatic,48.5K km,1st Owner,MH14,2025-12-21,2026-01-20,34.29 Lakh,33.93 Lakh,delisted
+C24-100554,Mumbai ,Cars24 Hub – Mumbai (simulated),Jaguar,XE,S,2021,PETROL,Auto,34K km,1st Owner,MH-43,2026-07-20,2026-08-24,19.86 Lakh,19.35 Lakh,delisted
+C24-100459,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,E-CLASS,E 200 Exclusive,2025,Petrol,Auto,10K km,1st Owner,MH03,2026-06-01,2026-09-30,₹62.24 lakh,62.24 Lakh,Delisted
+C24-100381,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E-Class,E 350d AMG Line,2022,Diesel,Automatic,34.5K km,1st Owner,TS13,2026-04-23,2026-06-19,42.98 Lakh,₹42.98 lakh,delisted
+C24-100228,MUMBAI,Cars24 Hub – Mumbai (simulated),BMW,5 SERIES,520d luxury line,2021,Diesel,Auto,44.5K km,1st Owner,MH04,17/02/2026,2026-03-28,36.26 Lakh,35.51 Lakh,delisted
+C24-100777,New Delhi,Cars24 Hub – South Delhi (simulated),Land Rover,RANGE ROVER EVOQUE,r-dynamic se,2025,Diesel,Auto,4K km,1st Owner,UP32,2026-11-02,2026-12-10,50.85 Lakh,50.85 Lakh,delisted
+C24-100690,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,C-Class,C 200 Avantgarde,2024,Petrol,Automatic,22.5K km,1,MH43,2026-09-30,2026-10-28,38.70 Lakh,37.03 Lakh,DELISTED
+C24-100285,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,A6,35 Tdi Matrix,2024,Diesel,Auto,12.5K km,1st Owner,KA53,2026-03-16,2026-04-13,₹45.61 lakh,45.07 Lakh,Delisted
+C24-100310,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q5,40 TDI QUATTRO,2019,Diesel,Auto,"86,500 km",2nd Owner,HR87,2026-03-25,2026-05-20,19.95 Lakh,₹19.32 lakh,delisted
+C24-100669,Mumbai,Cars24 Hub – Mumbai (simulated),Mini,Cooper 3-door,Cooper S,2021,Petrol,Automatic,52K km,2nd Owner,MH43,2026-09-23,2026-10-15,19.96 Lakh,19.66 Lakh,delisted
+C24-100198,New Delhi,Cars24 Hub – South Delhi (simulated),MERCEDES,GLS,GLS 450d 4MATIC,2016,Diesel,AT,"67,000 km",1st Owner,HR-29,04/02/2026,2026-05-10,₹28.90 lakh,28.90 Lakh,Delisted
+C24-100032,Mumbai,Cars24 Hub – Mumbai (simulated),PORSCHE,Macan,T,2021,Petrol,Automatic,64K km,1,MH12,2025-11-10,2025-12-23,57.97 Lakh,56.02 Lakh,DELISTED
+C24-100278,Delhi-NCR,Cars24 Hub – Gurugram (simulated),BMW,X1,Sdrive18D M Sport,2022,Diesel,Auto,29.5K km,2nd Owner,HR26,2026-03-12,28/03/2026,24.76 Lakh,23.67 Lakh,delisted
+C24-100675,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,C-Class,C 200 AVANTGARDE,2025,Hybrid,Auto,7K km,1,KA-04,2026-09-25,2026-10-27,48.67 Lakh,48.67 Lakh,delisted
+C24-100531,New Delhi,Cars24 Hub – South Delhi (simulated),Volvo,XC40,T4 R-Design,2024,Petrol,AT,25.5K km,1st Owner,HR29,08/07/2026,2026-08-03,32.52 Lakh,32.52 Lakh,Delisted
+C24-100582,New Delhi,Cars24 Hub – Gurugram (simulated),AUDI,e tron,55 QUATTRO TECHNOLOGY,2023,Electric,Automatic,"33,000 km",1,HR06,04/08/2026,13/08/2026,53.42 Lakh,52.20 Lakh,delisted
+C24-100085,Tricity,Cars24 Hub – Tricity (simulated),LAND ROVER,RANGE ROVER EVOQUE,R-Dynamic Se,2020,Petrol,Auto,44K km,1st Owner,CH01,2025-12-02,2025-12-19,27.75 Lakh,26.70 Lakh,delisted
+C24-100721,Chandigarh,Cars24 Hub – Tricity (simulated),MERCEDES,C-Class,C 220d Progressive,2022,Diesel,Automatic,31K km,1,CH01,2026-10-12,2026-11-04,33.72 Lakh,33.72 Lakh,DELISTED
+C24-100713,Hyd,Cars24 Hub – Hyderabad (simulated),Porsche,Macan,T,2022,PETROL,Automatic,48.5K km,2nd Owner,TS13,2026-10-10,2026-10-25,52.69 Lakh,52.69 Lakh,delisted
+C24-100138,DELHI NCR,Cars24 Hub – South Delhi (simulated),VOLVO,S60,T4 Inscription,2025,Petrol,Auto,18K km,1st Owner,HR-26,2026-01-01,2026-02-04,35.25 Lakh,35.25 Lakh,DELISTED
+C24-100409,Bangalore,Cars24 Hub – Bengaluru (simulated),Mini,Cooper 3-door,Cooper S,2025,PETROL,Automatic,14.5K km,1st Owner,KA03,09/05/2026,2026-06-14,₹34.78 lakh,33.90 Lakh,delisted
+C24-100703,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,A4,40 tfsi technology,2022,Petrol,Auto,76K km,1,UP32,2026-10-04,16/10/2026,24.63 Lakh,24.63 Lakh,DELISTED
+C24-100478,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q8,55 Tfsi Quattro,2022,Petrol,Auto,26.5K km,1,DL4C,2026-06-13,2026-08-01,63.84 Lakh,63.84 Lakh,Delisted
+C24-100878,Mumbai,Cars24 Hub – Mumbai (simulated),Porsche,Macan,T,2023,Petrol,Automatic,"32,500 km",1,AP39,2026-12-07,2026-12-12,₹57.82 lakh,57.82 Lakh,live
+C24-100056,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,A-Class Limousine,A 200d,2024,Diesel,Auto,15K km,1,CH04,2025-11-19,2025-12-09,34.14 Lakh,32.75 Lakh,delisted
+C24-100176,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Landrover,Range Rover Evoque,HSE Dynamic,2020,Petrol,Automatic,24K km,1st Owner,CH01,2026-01-21,2026-02-15,25.60 Lakh,25.60 Lakh,delisted
+C24-100465,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Volvo,XC90,B6 Ultimate,2024,Petrol,Automatic,10.5K km,1,TS13,07/06/2026,2026-09-01,₹69.71 lakh,69.71 Lakh,DELISTED
+C24-100769,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,C Class,C 220d Progressive,2024,DIESEL,Auto,31.5K km,1st Owner,MH14,2026-10-28,15/11/2026,39.61 Lakh,37.92 Lakh,delisted
+C24-100376,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,E-Class,E 200 Exclusive,2024,Petrol,Auto,33K km,1,HR87,22/04/2026,29/05/2026,52.45 Lakh,51.74 Lakh,DELISTED
+C24-100039,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q3,40 TFSI Technology,2020,Petrol,Automatic,"67,000 km",1st Owner,MH01,2025-11-12,2025-12-11,20.18 Lakh,₹20.18 lakh,delisted
+C24-100099,BANGALORE,Cars24 Hub – Bengaluru (simulated),Bmw,2 Series Gran Coupe,,2021,Diesel,Automatic,80K km,2,KA01,11/12/2025,2026-02-04,₹22.11 lakh,22.11 Lakh,delisted
+C24-100077,Delhi NCR,Cars24 Hub – Gurugram (simulated),Bmw,3 Series Gran Limousine,320ld luxury line,2021,Diesel,Automatic,51K km,1,HR06,2025-11-26,2025-12-29,33.36 Lakh,₹33.36 lakh,delisted
+C24-100618,Delhi NCR,Cars24 Hub – South Delhi (simulated),Bmw,3 Series,320d luxury line,2021,Diesel,Automatic,77.5K km,1,HR26,2026-08-24,2026-09-14,34.57 Lakh,34.57 Lakh,delisted
+C24-100433,Tricity,Cars24 Hub – Tricity (simulated),Bmw,2 Series Gran Coupe,218i M Sport,2024,Petrol,Automatic,17.5K km,1,HR51,2026-05-20,2026-06-12,29.61 Lakh,29.61 Lakh,delisted
+C24-100473,DELHI NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,X1,sdrive18i xline,2021,Petrol,Auto,14K km,1,PY01,10/06/2026,2026-07-05,24.72 Lakh,23.75 Lakh,delisted
+C24-100267,MUMBAI,Cars24 Hub – Mumbai (simulated),LAND ROVER,DEFENDER,110 X-DYNAMIC HSE,2025,Petrol,Auto,8.5K km,1,MH-12,2026-03-08,25/04/2026,82.90 Lakh,82.90 Lakh,delisted
+C24-100217,Delhi NCR,Cars24 Hub – South Delhi (simulated),Land-Rover,Discovery Sport,s,2025,PETROL,Automatic,16K km,1st Owner,HR-29,2026-02-14,10/03/2026,₹50.76 lakh,48.84 Lakh,Delisted
+C24-100343,Delhi NCR,Cars24 Hub – Gurugram (simulated),Volvo,XC90,B6 Ultimate,2018,PETROL,Auto,143K km,2,HR51,07/04/2026,29/08/2026,28.63 Lakh,27.58 Lakh,delisted
+C24-100167,DELHI NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,3 Series,320d luxury line,2022,Diesel,Auto,23.5K km,1,UP14,2026-01-16,2026-02-08,41.00 Lakh,41.00 Lakh,delisted
+C24-100227,New Delhi,Cars24 Hub – South Delhi (simulated),AUDI,Q5,40 Tdi Quattro,2022,Diesel,Automatic,54K km,1,RJ14,2026-02-17,2026-03-03,33.67 Lakh,33.67 Lakh,DELISTED
+C24-100549,Delhi NCR,Cars24 Hub – Gurugram (simulated),AUDI,A4,35 Tdi Technology,2016,Diesel,Automatic,63K km,2,UP16,2026-07-16,2026-11-03,9.24 Lakh,9.24 Lakh,DELISTED
+C24-100438,Delhi NCR,Cars24 Hub – Gurugram (simulated),Audi,A4,40 TFSI TECHNOLOGY,2023,Petrol,Auto,44K km,2,HR72,2026-05-24,2026-06-15,26.98 Lakh,26.98 Lakh,delisted
+C24-100215,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mini,Cooper 3-door,Cooper S Jcw Inspired,2021,Petrol,Automatic,35K km,3rd Owner,TS13,13/02/2026,2026-03-03,19.22 Lakh,19.22 Lakh,Delisted
+C24-100232,Delhi NCR,Cars24 Hub – Gurugram (simulated),VOLVO,XC90,D5 INSCRIPTION,2021,Diesel,Automatic,30K km,1st Owner,HR29,19/02/2026,19/03/2026,51.54 Lakh,51.54 Lakh,delisted
+C24-100177,Mumbai,Cars24 Hub – Mumbai (simulated),Bmw,5 Series,520D LUXURY LINE,2024,Diesel,Automatic,9K km,1,MH43,2026-01-21,2026-03-21,51.77 Lakh,51.07 Lakh,delisted
+C24-100165,HYDERABAD,Cars24 Hub – Hyderabad (simulated),PORSCHE,Macan,base,2023,Petrol,Automatic,20.5K km,1,TS08,15/01/2026,2026-03-23,60.37 Lakh,60.37 Lakh,delisted
+C24-100522,Delhi NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q5,40 TDI quattro,2023,Diesel,Automatic,"53,500 km",1,HR72,2026-07-04,18/08/2026,40.81 Lakh,40.81 Lakh,delisted
+C24-100559,Hyd,Cars24 Hub – Hyderabad (simulated),JAGUAR,XF,Prestige 2.0 Diesel,2021,Diesel,Automatic,50.5K km,1,TS-13,2026-07-23,2026-09-23,28.31 Lakh,27.43 Lakh,delisted
+C24-100395,Mumbai ,Cars24 Hub – Mumbai (simulated),VOLVO,XC60,D5 INSCRIPTION,2024,Diesel,Automatic,10.5K km,1,MH02,2026-04-30,30/05/2026,48.07 Lakh,₹48.07 lakh,DELISTED
+C24-100127,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E-Class,e 220d exclusive,2022,Diesel,,9K km,1,MH01,27/12/2025,2026-01-26,₹48.50 lakh,48.50 Lakh,delisted
+C24-100839,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,E-Class,E 220D EXCLUSIVE,2018,Diesel,Auto,85.5K km,1st Owner,HR29,2026-11-19,2026-12-12,23.61 Lakh,23.31 Lakh,live
+C24-100626,Delhi NCR,Cars24 Hub – Gurugram (simulated),Lexus,NX,350h exquisite,2025,Hybrid,Automatic,22K km,1,HR98,2026-08-29,2026-09-28,55.00 Lakh,55.00 Lakh,Delisted
+C24-100494,New Delhi,Cars24 Hub – South Delhi (simulated),BMW,6 Series GT,620d Luxury Line,2023,Diesel,Automatic,13.5K km,2nd Owner,HR98,23/06/2026,23/07/2026,43.35 Lakh,43.35 Lakh,Delisted
+C24-100020,Hyd,Cars24 Hub – Hyderabad (simulated),Porsche,Macan,T,2023,Petrol,Automatic,42.5K km,1,TS-13,2025-10-28,12/12/2025,₹71.34 lakh,68.45 Lakh,Delisted
+C24-100288,New Delhi,Cars24 Hub – Gurugram (simulated),B.M.W.,3 Series Gran Limousine,320ld luxury line,2023,Diesel,AT,28K km,1st Owner,HR29,2026-03-16,2026-04-27,39.52 Lakh,39.52 Lakh,delisted
+C24-100624,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,EQB,eqb 350 4matic,2025,Electric,Automatic,4.5K km,1,KA53,2026-08-28,2026-10-10,53.54 Lakh,53.54 Lakh,delisted
+C24-100344,Hyderabad,Cars24 Hub – Hyderabad (simulated),MERCEDES,GLA,Gla 220D 4Matic,2023,Diesel,Auto,18K km,2nd Owner,TS09,2026-04-08,2026-05-08,28.84 Lakh,28.84 Lakh,delisted
+C24-100670,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,S-Class,s 450 4matic,2024,PETROL,Auto,23K km,1st Owner,MH03,2026-09-24,2026-10-05,120.53 Lakh,120.53 Lakh,DELISTED
+C24-100541,BANGALORE,Cars24 Hub – Bengaluru (simulated),Bmw,5 Series,520D Luxury Line,2024,Diesel,Auto,20K km,1st Owner,KA51,13/07/2026,2026-09-05,50.73 Lakh,48.65 Lakh,delisted
+C24-100637,Delhi NCR,Cars24 Hub – Gurugram (simulated),MINI,Cooper Countryman,COOPER S JCW INSPIRED,2025,Petrol,Auto,8K km,1,DL3C,2026-09-04,20/10/2026,38.55 Lakh,38.55 Lakh,delisted
+C24-100563,Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,C-CLASS,C 200 Avantgarde,2022,HYBRID,AT,61K km,1st Owner,HR98,2026-07-26,2026-08-21,32.31 Lakh,32.31 Lakh,delisted
+C24-100819,Hyderabad,Cars24 Hub – Hyderabad (simulated),B.M.W.,5 Series,530li m sport,2018,Petrol,AT,85.5K km,1,TS08,14/11/2026,12/12/2026,25.20 Lakh,25.20 Lakh,live
+C24-100517,HYDERABAD,Cars24 Hub – Hyderabad (simulated),AUDI,A4,35 Tdi Technology,2020,Diesel,Auto,84.5K km,1st Owner,TS10,2026-07-02,07/08/2026,18.88 Lakh,18.88 Lakh,delisted
+C24-100428,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,A6,45 Tfsi Technology,2019,Petrol,Auto,0 km,1st Owner,MH43,2026-05-18,2026-06-02,25.21 Lakh,24.11 Lakh,delisted
+C24-100327,Tricity,Cars24 Hub – Tricity (simulated),PORSCHE,Macan,S,2020,Petrol,Auto,23K km,1st Owner,CH01,2026-04-01,21/06/2026,48.32 Lakh,48.32 Lakh,delisted
+C24-100112,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,2 Series Gran Coupe,220d m sport,2023,Diesel,Auto,"23,000 km",1,HR72,18/12/2025,2026-01-21,32.24 Lakh,32.24 Lakh,delisted
+C24-100001,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Volvo,S90,B5 Ultimate,2023,PETROL,Automatic,12K km,1st Owner,RJ14,04/06/2025,30/01/2026,45.27 Lakh,43.80 Lakh,delisted
+C24-100353,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes,C-Class,C 200 Avantgarde,2016,Petrol,Auto,59.5K km,1,KA02,12/04/2026,2026-05-24,16.73 Lakh,16.73 Lakh,delisted
+C24-100784,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q7,45 TDI quattro,2024,DIESEL,AT,11.5K km,1st Owner,MH03,2026-11-04,2026-12-12,₹61.24 lakh,₹61.24 lakh,DELISTED
+C24-100094,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E Class,e 220d exclusive,2023,Diesel,Automatic,"16,000 km",1st Owner,MH04,2025-12-07,2026-01-12,₹56.39 lakh,53.73 Lakh,DELISTED
+C24-100225,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,GLA,AMG GLA 35,2022,Petrol,AT,32K km,1st Owner,HR26,17/02/2026,2026-02-28,28.47 Lakh,27.99 Lakh,delisted
+C24-100842,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A4,40 TFSI Premium Plus,2017,Petrol,Auto,56.5K km,1,MH14,2026-11-20,06/12/2026,14.29 Lakh,14.29 Lakh,delisted
+C24-100213,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q7,55 Tfsi Technology,2021,Petrol,Auto,77K km,1st Owner,KA01,2026-02-12,2026-04-16,39.31 Lakh,38.51 Lakh,delisted
+C24-100701,MUMBAI,Cars24 Hub – Mumbai (simulated),LAND ROVER,RANGE ROVER EVOQUE,R-Dynamic SE,2025,Petrol,AT,"24,000 km",1st Owner,MH03,03/10/2026,2026-10-21,50.60 Lakh,₹50.60 lakh,Delisted
+C24-100283,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLA,GLA 220d 4MATIC,2023,Diesel,Automatic,41.5K km,1,KA01,2026-03-16,05/04/2026,32.69 Lakh,32.69 Lakh,delisted
+C24-100692,Delhi-NCR,Cars24 Hub – Gurugram (simulated),BMW,X3,xDrive30i M Sport,2022,Petrol,Auto,"71,000 km",2,HR29,2026-09-30,2026-10-27,36.40 Lakh,35.54 Lakh,delisted
+C24-100098,DELHI NCR,Cars24 Hub – South Delhi (simulated),Audi,e-tron,50 QUATTRO,2021,Electric,Automatic,40.5K km,1st Owner,,2025-12-11,2026-01-01,47.93 Lakh,47.14 Lakh,DELISTED
+C24-100314,Mumbai,Cars24 Hub – Mumbai (simulated),MERCEDES,GLC,GLC 220D 4MATIC,2024,Diesel,Automatic,10K km,1,MH03,2026-03-26,2026-04-08,52.84 Lakh,₹50.90 lakh,DELISTED
+C24-100468,MUMBAI,Cars24 Hub – Mumbai (simulated),MERCEDES,C Class,c 200 avantgarde,2022,Petrol,Auto,66.5K km,1,MH14,2026-06-08,14/07/2026,30.75 Lakh,30.75 Lakh,Delisted
+C24-100607,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,X3,XDRIVE30I M SPORT,2022,Petrol,Automatic,"31,500 km",1st Owner,KA05,2026-08-14,2026-09-03,₹41.72 lakh,39.78 Lakh,delisted
+C24-100840,Delhi NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,E Class,E 350D Amg Line,2020,Diesel,Automatic,53.5K km,1,UP14,20/11/2026,2026-12-12,34.76 Lakh,34.76 Lakh,live
+C24-100887,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Audi,Q5,45 Tfsi Premium Plus,2022,Petrol,Automatic,29K km,1st Owner,TS08,2026-12-12,2026-12-12,36.60 Lakh,36.60 Lakh,live
+C24-100678,Bengaluru,Cars24 Hub – Bengaluru (simulated),LAND ROVER,RANGE ROVER EVOQUE,HSE Dynamic,2022,Diesel,Auto,44.5K km,1,AP09,2026-09-26,2026-11-05,32.31 Lakh,31.10 Lakh,delisted
+C24-100182,Hyderabad,Cars24 Hub – Hyderabad (simulated),LEXUS,NX,350h Exquisite,2018,Hybrid,Auto,107K km,1st Owner,TS08,26/01/2026,2026-03-10,25.03 Lakh,25.03 Lakh,delisted
+C24-100193,Bengaluru,Cars24 Hub – Bengaluru (simulated),Volvo,S60,b4 inscription,2021,Petrol,Automatic,39K km,1,KA02,2026-02-02,2026-03-05,22.99 Lakh,22.55 Lakh,delisted
+C24-100216,Mumbai ,Cars24 Hub – Mumbai (simulated),Volvo,XC40,B4 ULTIMATE,2023,Petrol,Automatic,30K km,2,MH03,2026-02-13,09/03/2026,27.73 Lakh,27.73 Lakh,delisted
+C24-100600,Mumbai ,Cars24 Hub – Mumbai (simulated),Jaguar,XF,R-Dynamic Se,2024,Petrol,Automatic,66K km,1,MH43,2026-08-10,2026-10-16,45.91 Lakh,45.91 Lakh,delisted
+C24-100206,MUMBAI,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series Gran Limousine,320Ld Luxury Line,2024,Diesel,Auto,22.5K km,1st Owner,MH04,2026-02-10,2026-03-28,₹42.26 lakh,41.47 Lakh,delisted
+C24-100360,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Audi,Q3,40 TFSI Premium Plus,2019,Petrol,Automatic,100.5K km,1,HR98,2026-04-16,01/05/2026,15.20 Lakh,15.20 Lakh,delisted
+C24-100229,MUMBAI,Cars24 Hub – Mumbai (simulated),BMW,X3,XDRIVE20D LUXURY LINE,2023,Diesel,Automatic,35K km,1,MH12,2026-02-17,25/02/2026,43.81 Lakh,43.81 Lakh,delisted
+C24-100294,BANGALORE,Cars24 Hub – Bengaluru (simulated),B.M.W.,6 Series GT,620D Luxury Line,2024,Diesel,Automatic,25.5K km,1st Owner,KA04,2026-03-18,2026-04-04,51.57 Lakh,51.57 Lakh,delisted
+C24-100237,Delhi NCR,Cars24 Hub – South Delhi (simulated),MERCEDES,GLS,GLS 450 4MATIC,2024,Petrol,Automatic,25.5K km,3,UP14,2026-02-22,2026-03-26,80.05 Lakh,76.81 Lakh,delisted
+C24-100852,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,3 Series,330I M SPORT,2022,Petrol,Automatic,51K km,1,KA-04,2026-11-25,2026-12-12,39.46 Lakh,39.46 Lakh,live
+C24-100180,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,C-Class,C 200 Avantgarde,2024,Hybrid,Automatic,6K km,1,TS08,2026-01-24,2026-03-03,₹43.10 lakh,₹43.10 lakh,delisted
+C24-100663,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLC,glc 220d 4matic,2022,Diesel,Automatic,"59,000 km",1st Owner,UP32,2026-09-18,2026-10-16,38.56 Lakh,38.56 Lakh,delisted
+C24-100645,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q3,40 TFSI PREMIUM PLUS,2020,Petrol,Automatic,94K km,2,AP39,2026-09-12,2026-10-28,16.96 Lakh,16.96 Lakh,DELISTED
+C24-100639,MUMBAI,Cars24 Hub – Mumbai (simulated),BMW,3 Series Gran Limousine,330Li M Sport,2022,Petrol,Automatic,34.5K km,2nd Owner,MH12,05/09/2026,2026-09-20,32.49 Lakh,31.50 Lakh,delisted
+C24-100187,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,Q8,55 Tfsi Quattro,2023,Petrol,Automatic,23.5K km,2,KA02,2026-01-29,2026-03-05,64.50 Lakh,64.50 Lakh,delisted
+C24-100661,Mumbai,Cars24 Hub – Mumbai (simulated),Mini,Cooper Countryman,cooper d,2025,Diesel,Automatic,18K km,1st Owner,MH-03,2026-09-17,07/10/2026,39.16 Lakh,37.77 Lakh,delisted
+C24-100666,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Audi,Q7,45 tdi quattro,2019,DIESEL,Automatic,"49,000 km",1,TS07,23/09/2026,2026-10-23,33.68 Lakh,₹32.91 lakh,delisted
+C24-100547,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes,C-Class,C 220D PROGRESSIVE,2019,Diesel,AT,105K km,1,TS13,2026-07-16,16/08/2026,20.95 Lakh,20.95 Lakh,DELISTED
+C24-100593,New Delhi,Cars24 Hub – South Delhi (simulated),AUDI,Q7,45 TDI quattro,2022,Diesel,Automatic,44.5K km,1st Owner,HR29,2026-08-08,17/08/2026,45.76 Lakh,45.76 Lakh,Delisted
+C24-100060,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,X5,XDRIVE30D M SPORT,2023,Diesel,Automatic,14.5K km,1,MH-04,20/11/2025,2026-01-17,69.39 Lakh,69.39 Lakh,delisted
+C24-100352,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q8,55 TFSI quattro,2024,Petrol,Auto,17K km,1,HR26,2026-04-12,2026-05-19,79.73 Lakh,76.11 Lakh,delisted
+C24-100830,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q7,45 tdi quattro,2023,Diesel,Auto,22K km,2nd Owner,MH14,2026-11-16,2026-12-03,47.72 Lakh,47.72 Lakh,delisted
+C24-100247,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,e-tron,55 quattro Technology,2021,Electric,Automatic,164K km,1st Owner,HR87,27/02/2026,2026-04-08,35.43 Lakh,35.43 Lakh,Delisted
+C24-100602,Hyd,Cars24 Hub – Hyderabad (simulated),Mini,Cooper 3-door,Cooper S,2022,Petrol,Auto,50K km,1st Owner,TS07,11/08/2026,2026-09-18,24.42 Lakh,24.42 Lakh,delisted
+C24-100239,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,i4,edrive40,2024,Electric,Automatic,26K km,1,KA53,2026-02-22,2026-04-03,44.89 Lakh,44.32 Lakh,delisted
+C24-100096,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,C-Class,C 300D AMG LINE,2024,Diesel,Automatic,9.5K km,1,MH04,07/12/2025,2026-01-01,44.29 Lakh,43.33 Lakh,Delisted
+C24-100197,Mumbai,Cars24 Hub – Mumbai (simulated),Land Rover,Range Rover Evoque,se,2023,Diesel,Automatic,48K km,1,MH14,2026-02-04,19/02/2026,39.43 Lakh,39.43 Lakh,delisted
+C24-100024,Hyd,Cars24 Hub – Hyderabad (simulated),MERCEDES,E-Class,e 200 exclusive,2024,PETROL,Automatic,7K km,1,TS07,2025-10-31,2025-12-03,60.01 Lakh,57.04 Lakh,Delisted
+C24-100372,Chandigarh,Cars24 Hub – Tricity (simulated),Audi,A4,35 TDI TECHNOLOGY,2024,Diesel,Automatic,16K km,1,CH04,2026-04-20,2026-05-20,30.94 Lakh,29.49 Lakh,DELISTED
+C24-100588,BANGALORE,Cars24 Hub – Bengaluru (simulated),Audi,Q5,45 TFSI Premium Plus,2024,Petrol,Automatic,14.5K km,1,KA01,06/08/2026,2026-08-25,46.50 Lakh,44.98 Lakh,delisted
+C24-100166,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q7,55 Tfsi Technology,2018,Petrol,Automatic,81.5K km,1,MH43,2026-01-16,2026-02-20,27.96 Lakh,27.96 Lakh,delisted
+C24-100269,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,GLA,amg gla 35,2022,PETROL,Automatic,21.5K km,1st Owner,MH43,2026-03-09,2026-04-15,29.52 Lakh,29.52 Lakh,delisted
+C24-100272,Delhi NCR,Cars24 Hub – South Delhi (simulated),Land Rover,Range Rover Velar,DYNAMIC HSE,2025,Petrol,Automatic,16.5K km,1,UP32,09/03/2026,2026-04-14,61.77 Lakh,₹59.29 lakh,delisted
+C24-100238,BANGALORE,Cars24 Hub – Bengaluru (simulated),MERCEDES,A-Class Limousine,A 200D,2023,DIESEL,Automatic,28.5K km,1,AP39,2026-02-22,2026-03-27,25.99 Lakh,25.99 Lakh,delisted
+C24-100676,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,A4,40 tfsi premium plus,2023,Petrol,Auto,40K km,1st Owner,MH03,2026-09-25,2026-10-12,₹28.85 lakh,28.85 Lakh,Delisted
+C24-100827,Tricity,Cars24 Hub – Tricity (simulated),Land-Rover,RANGE ROVER VELAR,Dynamic HSE,2019,Petrol,Automatic,52.5K km,1st Owner,HR29,2026-11-16,2026-12-03,25.89 Lakh,25.89 Lakh,delisted
+C24-100128,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,X1,sdrive20d xline,2014,Diesel,Auto,"1,64,000 km",1st Owner,MH14,28/12/2025,2026-02-16,10.71 Lakh,10.26 Lakh,delisted
+C24-100190,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q7,45 TDI quattro,2018,Diesel,AT,0 km,1,RJ14,2026-01-31,2026-06-04,₹26.14 lakh,25.23 Lakh,delisted
+C24-100723,Tricity,Cars24 Hub – Tricity (simulated),Mercedes,GLA,AMG GLA 35,2025,Petrol,Automatic,14.5K km,1,CH04,2026-10-14,2026-10-25,37.67 Lakh,36.30 Lakh,delisted
+C24-100880,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,A4,40 TFSI Premium Plus,2027,PETROL,Automatic,95K km,1st Owner,KA02,2026-12-08,2026-12-12,19.50 Lakh,19.50 Lakh,live
+C24-100580,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,i4,EDRIVE40,2025,Electric,Auto,"6,000 km",1,KA03,2026-08-02,2026-09-16,54.73 Lakh,54.73 Lakh,Delisted
+C24-100133,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLE,,2020,Diesel,Auto,23.5K km,1,MH01,2025-12-29,2026-01-27,50.96 Lakh,50.96 Lakh,delisted
+C24-100102,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,X1,sdrive18i xline,2016,Petrol,Automatic,130.5K km,1,KA53,2025-12-13,2026-01-16,13.88 Lakh,13.88 Lakh,delisted
+C24-100347,Bangalore,Cars24 Hub – Bengaluru (simulated),JAGUAR,XE,S,2024,DIESEL,Automatic,21.5K km,1st Owner,KA53,2026-04-09,15/06/2026,31.29 Lakh,31.29 Lakh,delisted
+C24-100546,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,Q8,55 TFSI QUATTRO,2024,Petrol,Automatic,20.5K km,1,,2026-07-15,20/08/2026,80.82 Lakh,₹80.82 lakh,delisted
+C24-100132,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,Q8,55 TFSI QUATTRO,2020,Petrol,Automatic,"50,500 km",1st Owner,HR06,29/12/2025,02/02/2026,54.57 Lakh,54.57 Lakh,delisted
+C24-100431,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLC,glc 300 4matic,2022,Petrol,Auto,57K km,2nd Owner,KA04,2026-05-20,2026-06-24,39.63 Lakh,39.63 Lakh,delisted
+C24-100463,Delhi NCR,Cars24 Hub – South Delhi (simulated),Jaguar,XE,S,2021,Diesel,Automatic,95K km,2,DL10,04/06/2026,2026-08-24,17.52 Lakh,16.68 Lakh,delisted
+C24-100556,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,2 Series Gran Coupe,218I M SPORT,2021,Petrol,Auto,"44,500 km",2nd Owner,MH12,2026-07-21,2026-08-20,21.60 Lakh,21.60 Lakh,delisted
+C24-100391,DELHI NCR,Cars24 Hub – South Delhi (simulated),LEXUS,ES,300h luxury,2024,Hybrid,AT,13.5K km,1st Owner,HR-98,29/04/2026,2026-07-24,46.24 Lakh,45.54 Lakh,delisted
+C24-100022,Bangalore,Cars24 Hub – Bengaluru (simulated),Volvo,S60,B4 INSCRIPTION,2024,Petrol,Automatic,13.5K km,1,KA51,2025-10-31,2025-12-14,34.89 Lakh,34.89 Lakh,delisted
+C24-100184,New Delhi,Cars24 Hub – Gurugram (simulated),Bmw,X3,Xdrive20D Luxury Line,2022,Diesel,Auto,31.5K km,1,HR29,2026-01-27,2026-02-14,43.24 Lakh,₹43.24 lakh,delisted
+C24-100147,Mumbai ,Cars24 Hub – Mumbai (simulated),Audi,A4,40 TFSI PREMIUM PLUS,2022,Petrol,Automatic,35.5K km,1st Owner,MH02,2026-01-04,2026-01-21,25.84 Lakh,25.84 Lakh,delisted
+C24-100110,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,GLE,GLE 300D 4MATIC,2023,Diesel,Auto,13.5K km,1st Owner,MH43,2025-12-16,2026-01-19,₹70.62 lakh,70.62 Lakh,DELISTED
+C24-100277,Delhi-NCR,Cars24 Hub – South Delhi (simulated),AUDI,A6,45 tfsi technology,2025,PETROL,Auto,21K km,1st Owner,DL4C,2026-03-12,2026-04-09,50.36 Lakh,48.54 Lakh,delisted
+C24-100545,HYDERABAD,Cars24 Hub – Hyderabad (simulated),BMW,5 Series,520D LUXURY LINE,2022,Diesel,Auto,21.5K km,2,TS10,2026-07-15,2026-08-12,37.51 Lakh,37.51 Lakh,DELISTED
+C24-100031,Delhi-NCR,Cars24 Hub – South Delhi (simulated),MINI,Cooper 3-door,Cooper S JCW Inspired,2023,Petrol,Auto,10.5K km,1st Owner,HR26,2025-11-10,2025-12-13,30.51 Lakh,29.65 Lakh,delisted
+C24-100621,HYDERABAD,Cars24 Hub – Hyderabad (simulated),LEXUS,ES,300h Exquisite,2022,Hybrid,Auto,40K km,1st Owner,TS08,2026-08-25,2026-10-08,39.89 Lakh,38.85 Lakh,delisted
+C24-100304,DELHI NCR,Cars24 Hub – South Delhi (simulated),Bmw,5 Series,530Li M Sport,2025,Petrol,Automatic,14.5K km,1,HR26,2026-03-22,2026-04-23,56.94 Lakh,56.16 Lakh,delisted
+C24-100739,Bengaluru,Cars24 Hub – Bengaluru (simulated),B.M.W.,5 Series,520d luxury line,2023,Diesel,Automatic,"25,500 km",1st Owner,KA05,2026-10-19,2026-11-29,45.16 Lakh,45.16 Lakh,Delisted
+C24-100464,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,EQB,EQB 350 4MATIC,2025,Electric,Automatic,"15,000 km",1st Owner,TS13,2026-06-04,2026-08-17,51.42 Lakh,51.42 Lakh,DELISTED
+C24-100188,Bangalore,Cars24 Hub – Bengaluru (simulated),JAGUAR,F-Pace,R-Dynamic S,2022,PETROL,AT,34K km,1st Owner,KA04,2026-01-29,03/03/2026,37.42 Lakh,37.42 Lakh,delisted
+C24-100040,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,e-tron,55 Quattro Technology,2022,Electric,AT,23.5K km,1,RJ14,2025-11-12,19/12/2025,50.68 Lakh,49.96 Lakh,delisted
+C24-100342,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E-Class,E 350d AMG Line,2020,Diesel,Automatic,64.5K km,1st Owner,MH12,2026-04-07,2026-06-10,35.59 Lakh,35.59 Lakh,delisted
+C24-100332,Hyd,Cars24 Hub – Hyderabad (simulated),Land-Rover,Defender,110 X-Dynamic Hse,2020,Diesel,Auto,22.5K km,1st Owner,TS13,2026-04-03,2026-05-15,39.35 Lakh,₹38.88 lakh,delisted
+C24-100413,Tricity,Cars24 Hub – Tricity (simulated),AUDI,Q5,45 Tfsi Premium Plus,2020,Petrol,Automatic,99K km,1,CH04,2026-05-12,08/06/2026,₹26.92 lakh,26.92 Lakh,DELISTED
+C24-100542,Bangalore,Cars24 Hub – Bengaluru (simulated),VOLVO,XC90,,2020,Diesel,Auto,49.5K km,1,KA01,2026-07-14,12/10/2026,48.48 Lakh,48.48 Lakh,delisted
+C24-100049,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,X1,sdrive18i xline,2022,Petrol,Automatic,33.5K km,1,KA-02,2025-11-17,2026-01-03,31.85 Lakh,31.85 Lakh,Delisted
+C24-100653,New Delhi,Cars24 Hub – Gurugram (simulated),MERCEDES,GLA,AMG GLA 35,2020,Petrol,Automatic,60K km,1,DL1C,15/09/2026,2026-10-07,22.01 Lakh,22.01 Lakh,delisted
+C24-100718,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q3,40 TFSI TECHNOLOGY,2022,Petrol,Automatic,32K km,1,MH02,2026-10-11,28/10/2026,24.56 Lakh,24.56 Lakh,delisted
+C24-100422,HYDERABAD,Cars24 Hub – Hyderabad (simulated),AUDI,Q3,40 TFSI PREMIUM PLUS,2019,Petrol,Auto,70.5K km,1,TS08,2026-05-15,2026-06-16,17.33 Lakh,₹17.33 lakh,Delisted
+C24-100780,Mumbai,Cars24 Hub – Mumbai (simulated),Land-Rover,Discovery Sport,R-Dynamic SE,2022,DIESEL,Automatic,53K km,1,PB01,03/11/2026,2026-11-25,31.46 Lakh,30.41 Lakh,delisted
+C24-100570,DELHI NCR,Cars24 Hub – Gurugram (simulated),Bmw,5 SERIES,520D LUXURY LINE,2017,Diesel,AT,84K km,1st Owner,HR87,30/07/2026,2026-11-15,18.01 Lakh,18.01 Lakh,Delisted
+C24-100004,BANGALORE,Cars24 Hub – Bengaluru (simulated),Audi,Q3,40 Tfsi Technology,2024,Petrol,Automatic,8K km,1,KA03,2025-09-11,08/12/2025,36.58 Lakh,36.58 Lakh,delisted
+C24-100311,MUMBAI,Cars24 Hub – Mumbai (simulated),Audi,A4,40 tfsi premium plus,2024,Petrol,Auto,21.5K km,1,MH46,2026-03-25,2026-04-17,₹32.02 lakh,32.02 Lakh,DELISTED
+C24-100789,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLA,GLA 220d 4MATIC,2024,Diesel,Automatic,26.5K km,2,MH46,2026-11-07,30/11/2026,32.11 Lakh,32.11 Lakh,delisted
+C24-100073,Delhi-NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q3,40 Tfsi Technology,2019,Petrol,Auto,63K km,1st Owner,HR-29,2025-11-25,2025-12-24,18.81 Lakh,18.81 Lakh,delisted
+C24-100223,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLA,amg gla 35,2021,Petrol,Auto,136.5K km,1,TS09,17/02/2026,12/04/2026,20.92 Lakh,20.15 Lakh,delisted
+C24-100683,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,GLE,Gle 300D 4Matic,2024,Diesel,Automatic,50K km,1,MH03,2026-09-29,2026-10-19,69.38 Lakh,₹69.38 lakh,delisted
+C24-100252,DELHI NCR,Cars24 Hub – Gurugram (simulated),Land-Rover,Range Rover Velar,Dynamic HSE,2017,Diesel,Automatic,107.5K km,2nd Owner,HR87,2026-03-01,30/05/2026,12.68 Lakh,₹12.68 lakh,delisted
+C24-100644,Tricity,Cars24 Hub – Tricity (simulated),Bmw,X1,sDrive20d xLine,2020,Diesel,Auto,85K km,1st Owner,CH04,10/09/2026,2026-09-30,20.69 Lakh,20.02 Lakh,delisted
+C24-100498,Mumbai ,Cars24 Hub – Mumbai (simulated),BMW,7 Series,740li m sport,2021,Petrol,Automatic,54.5K km,1st Owner,TN09,2026-06-25,2026-08-16,87.49 Lakh,87.49 Lakh,delisted
+C24-100402,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLE,gle 300d 4matic,2023,Diesel,Auto,"20,000 km",2,MH01,2026-05-05,2026-06-28,58.15 Lakh,58.15 Lakh,delisted
+C24-100608,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLC,glc 300 4matic,2017,Petrol,Auto,72.5K km,1,KA04,15/08/2026,2026-09-13,23.73 Lakh,₹22.80 lakh,DELISTED
+C24-100427,Delhi-NCR,Cars24 Hub – South Delhi (simulated),LAND ROVER,Discovery Sport,Hse,2023,Diesel,Automatic,16K km,1,HR06,2026-05-17,11/06/2026,37.22 Lakh,36.29 Lakh,delisted
+C24-100436,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mini,Cooper 3-door,Cooper S,2023,Petrol,Auto,19.5K km,1,HR29,23/05/2026,2026-07-12,27.22 Lakh,₹27.22 lakh,delisted
+C24-100741,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,Q8,55 TFSI QUATTRO,2025,Petrol,Automatic,10.5K km,1st Owner,UP14,2026-10-20,23/11/2026,₹90.28 lakh,86.59 Lakh,delisted
+C24-100135,BANGALORE,Cars24 Hub – Bengaluru (simulated),Land Rover,RANGE ROVER VELAR,R-Dynamic S,2020,Petrol,Automatic,52.5K km,2nd Owner,KA53,2025-12-30,2026-02-10,32.90 Lakh,₹32.90 lakh,Delisted
+C24-100220,Tricity,Cars24 Hub – Tricity (simulated),Audi,Q3,40 tfsi technology,2025,Petrol,Automatic,10K km,1st Owner,CH01,2026-02-14,2026-03-16,33.11 Lakh,₹32.15 lakh,delisted
+C24-100178,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,E-Class,E 220D EXCLUSIVE,2020,DIESEL,AT,59.5K km,1st Owner,CH04,2026-01-22,2026-04-10,35.41 Lakh,₹34.34 lakh,Delisted
+C24-100336,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,S-Class,S 450 4MATIC,2025,Petrol,Automatic,8K km,1st Owner,KA53,2026-04-05,2026-05-04,151.39 Lakh,₹151.39 lakh,DELISTED
+C24-100245,Hyd,Cars24 Hub – Hyderabad (simulated),AUDI,Q3,40 TFSI Technology,2018,Petrol,Automatic,60K km,1,TS08,2026-02-26,2026-03-20,14.69 Lakh,14.08 Lakh,delisted
+C24-100693,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q5,45 Tfsi Technology,2022,Petrol,Auto,36.5K km,1st Owner,MH03,30/09/2026,10/10/2026,₹35.47 lakh,35.47 Lakh,delisted
+C24-100485,New Delhi,Cars24 Hub – Gurugram (simulated),Lexus,NX,350h Exquisite,2020,Hybrid,Automatic,68K km,1st Owner,UP80,2026-06-16,2026-07-15,35.00 Lakh,34.01 Lakh,Delisted
+C24-100598,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,GLA,gla 220d 4matic,2022,DIESEL,Auto,83K km,1,HR26,2026-08-09,26/08/2026,27.49 Lakh,27.49 Lakh,delisted
+C24-100345,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,C-Class,C 220D PROGRESSIVE,2023,DIESEL,Automatic,25K km,2,TS08,2026-04-08,2026-05-22,32.88 Lakh,32.88 Lakh,DELISTED
+C24-100107,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,C-Class,c 300d amg line,2021,Diesel,Auto,"65,000 km",3,KA53,15/12/2025,18/01/2026,28.05 Lakh,₹28.05 lakh,delisted
+C24-100095,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,GLE,GLE 300D 4MATIC,2023,Diesel,Auto,20.5K km,1,KA01,2025-12-07,2026-01-22,71.23 Lakh,68.35 Lakh,delisted
+C24-100369,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Porsche,CAYENNE,BASE,2023,Petrol,Automatic,27K km,1,HR-51,2026-04-18,2026-05-30,89.48 Lakh,88.32 Lakh,delisted
+C24-100082,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,GLA,GLA 200,2022,Petrol,AT,14K km,1,HR06,29/11/2025,07/01/2026,31.19 Lakh,₹30.84 lakh,delisted
+C24-100622,BANGALORE,Cars24 Hub – Bengaluru (simulated),MERCEDES,E-Class,E 200 EXCLUSIVE,2022,Petrol,Auto,19K km,1st Owner,KA53,2026-08-27,2026-09-14,₹45.53 lakh,44.28 Lakh,delisted
+C24-100208,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes-Benz,GLA,GLA 200,2022,Petrol,Automatic,27.5K km,1,PB10,11/02/2026,2026-03-05,27.17 Lakh,27.17 Lakh,delisted
+C24-100443,Chandigarh,Cars24 Hub – Tricity (simulated),PORSCHE,Cayenne,E-Hybrid,2021,Hybrid,Auto,45K km,1st Owner,CH04,2026-05-27,2026-08-28,79.95 Lakh,75.97 Lakh,delisted
+C24-100724,Delhi NCR,Cars24 Hub – South Delhi (simulated),JAGUAR,F-Pace,prestige 2.0 diesel,2021,Diesel,Automatic,92.5K km,1,HR87,2026-10-14,2026-11-05,29.38 Lakh,29.38 Lakh,delisted
+C24-100119,DELHI NCR,Cars24 Hub – South Delhi (simulated),BMW,X7,xDrive40d DPE,2022,Diesel,Automatic,50K km,1st Owner,HR98,24/12/2025,2026-01-23,₹79.16 lakh,79.16 Lakh,delisted
+C24-100619,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,A-Class Limousine,AMG A 35 4MATIC,2023,Petrol,Automatic,41.5K km,1st Owner,TS09,2026-08-24,09/10/2026,29.50 Lakh,₹28.98 lakh,delisted
+C24-100349,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,Q8,Celebration,2024,Petrol,Auto,23.5K km,1st Owner,HR72,2026-04-11,2026-05-03,80.35 Lakh,₹80.35 lakh,delisted
+C24-100665,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,E-Class,e 350d amg line,2022,Diesel,Automatic,32K km,1,MH04,22/09/2026,2026-10-12,₹45.10 lakh,42.87 Lakh,Delisted
+C24-100230,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLC,GLC 300 4MATIC,2021,Petrol,Automatic,34.5K km,3,HR87,2026-02-18,2026-03-18,32.72 Lakh,₹32.72 lakh,Delisted
+C24-100286,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,GLA,GLA 200,2025,Petrol,AT,6K km,1,MH02,16/03/2026,23/04/2026,39.22 Lakh,39.22 Lakh,delisted
+C24-100471,Bengaluru,Cars24 Hub – Bengaluru (simulated),B.M.W.,3 Series,320D LUXURY LINE,2022,Diesel,Automatic,21.5K km,1,KA01,2026-06-09,2026-06-27,43.06 Lakh,43.06 Lakh,delisted
+C24-100043,DELHI NCR,Cars24 Hub – South Delhi (simulated),BMW,5 Series,520d Luxury Line,2019,Diesel,AT,80K km,1,HR-72,2025-11-13,2025-12-01,31.47 Lakh,31.47 Lakh,Delisted
+C24-100201,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,C-CLASS,C 220D PROGRESSIVE,2015,Diesel,Automatic,121.5K km,2nd Owner,HR26,2026-02-05,2026-08-12,9.91 Lakh,9.80 Lakh,delisted
+C24-100591,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q3,35 tdi quattro,2025,Diesel,Auto,8K km,1,MH14,2026-08-07,2026-09-03,33.86 Lakh,33.86 Lakh,DELISTED
+C24-100855,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes,A-Class Limousine,AMG A 35 4MATIC,2021,Petrol,Auto,32.5K km,2,HR06,25/11/2026,2026-12-12,₹21.45 lakh,21.13 Lakh,live
+C24-100565,Tricity,Cars24 Hub – Tricity (simulated),B.M.W.,7 Series,730ld,2018,Diesel,Auto,86.5K km,1,CH04,27/07/2026,2026-09-15,60.17 Lakh,60.17 Lakh,Delisted
+C24-100248,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),B.M.W.,X5,Xdrive30D M Sport,2024,Diesel,Auto,23K km,1st Owner,PB-10,2026-02-27,2026-03-20,67.61 Lakh,65.15 Lakh,DELISTED
+C24-100418,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,A-CLASS LIMOUSINE,A 200,2022,Petrol,Auto,42.5K km,1st Owner,HR06,2026-05-13,12/06/2026,25.35 Lakh,24.46 Lakh,delisted
+C24-100727,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,GLS,GLS 450d 4MATIC,2025,DIESEL,AT,5.5K km,1,CH04,2026-10-15,04/11/2026,106.63 Lakh,106.63 Lakh,Delisted
+C24-100772,Tricity,Cars24 Hub – Tricity (simulated),MERCEDES,E-Class,E 200 Exclusive,2018,Petrol,Automatic,48K km,2nd Owner,CH04,2026-10-29,2026-12-10,24.64 Lakh,24.64 Lakh,delisted
+C24-100263,Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,S-Class,S 350d,2018,Diesel,Auto,73K km,1st Owner,CH04,2026-03-06,2026-03-24,60.88 Lakh,60.88 Lakh,DELISTED
+C24-100679,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLS,GLS 450 4MATIC,2021,Petrol,Automatic,34K km,2nd Owner,KA04,2026-09-27,2026-10-26,65.32 Lakh,₹64.53 lakh,delisted
+C24-100587,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes Benz,C-Class,C 200 AVANTGARDE,2024,Petrol,Auto,34K km,1st Owner,MH02,2026-08-05,2026-08-23,40.71 Lakh,₹40.71 lakh,delisted
+C24-100654,Delhi NCR,Cars24 Hub – South Delhi (simulated),LAND ROVER,RANGE ROVER EVOQUE,Se,2023,Diesel,AT,61.5K km,1,HR87,2026-09-15,2026-11-12,37.70 Lakh,₹36.19 lakh,delisted
+C24-100612,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes,C-Class,C 300D AMG LINE,2016,Diesel,Automatic,25.5K km,1,CH01,2026-08-20,2026-09-21,16.18 Lakh,16.18 Lakh,Delisted
+C24-100695,New Delhi,Cars24 Hub – Gurugram (simulated),B.M.W.,X1,sDrive20d xLine,2020,Diesel,Automatic,115K km,1,HR29,02/10/2026,2026-10-19,₹19.52 lakh,19.52 Lakh,DELISTED
+C24-100885,DELHI NCR,Cars24 Hub – South Delhi (simulated),AUDI,Q7,45 TDI quattro,2023,Diesel,Automatic,20K km,1,HR87,2026-12-12,2026-12-12,51.11 Lakh,51.11 Lakh,LIVE
+C24-100756,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mini,Cooper Countryman,cooper s,2018,Petrol,Auto,106.5K km,2nd Owner,HR72,2026-10-26,12/12/2026,14.27 Lakh,13.57 Lakh,LIVE
+C24-100362,Mumbai ,Cars24 Hub – Mumbai (simulated),Bmw,2 Series Gran Coupe,220d m sport,2024,Diesel,Automatic,23.5K km,1st Owner,MH43,2026-04-16,2026-05-07,30.30 Lakh,30.30 Lakh,Delisted
+C24-100746,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Land Rover,Range Rover Evoque,R-Dynamic SE,2022,Diesel,Automatic,34.5K km,2,HR-51,2026-10-24,06/11/2026,29.77 Lakh,29.77 Lakh,DELISTED
+C24-100034,Mumbai,Cars24 Hub – Mumbai (simulated),LAND ROVER,Discovery Sport,R-Dynamic Se,2021,Diesel,Auto,81.5K km,1st Owner,MH43,2025-11-10,01/12/2025,31.54 Lakh,30.61 Lakh,delisted
+C24-100340,Bangalore,Cars24 Hub – Bengaluru (simulated),Mini,Cooper 3-door,COOPER S JCW INSPIRED,2019,Petrol,Automatic,155K km,1,KA51,2026-04-07,12/05/2026,14.31 Lakh,14.31 Lakh,DELISTED
+C24-100088,Bengaluru,Cars24 Hub – Bengaluru (simulated),LAND ROVER,Discovery Sport,HSE,2018,Petrol,Automatic,54.5K km,2,PB01,2025-12-04,2026-01-31,18.60 Lakh,18.60 Lakh,delisted
+C24-100730,Hyderabad,Cars24 Hub – Hyderabad (simulated),Land Rover,Discovery Sport,HSE,2025,Diesel,Automatic,6.5K km,1st Owner,TS13,2026-10-15,04/12/2026,51.14 Lakh,51.14 Lakh,delisted
+C24-100487,New Delhi,Cars24 Hub – South Delhi (simulated),LAND ROVER,Discovery Sport,S,2023,Diesel,Automatic,30.5K km,1st Owner,HR98,2026-06-16,2026-07-07,36.62 Lakh,36.62 Lakh,delisted
+C24-100137,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,C-CLASS,C 200 AVANTGARDE,2023,Hybrid,Automatic,18K km,1,DL12,31/12/2025,17/01/2026,42.19 Lakh,42.19 Lakh,DELISTED
+C24-100479,Delhi-NCR,Cars24 Hub – Gurugram (simulated),BMW,5 Series,530Li M Sport,2018,Petrol,Automatic,70K km,1st Owner,GJ01,2026-06-13,2026-07-18,23.73 Lakh,23.73 Lakh,delisted
+C24-100157,Tricity,Cars24 Hub – Tricity (simulated),Bmw,X5,xdrive30d m sport,2020,Diesel,AT,57K km,1,KA05,2026-01-09,2026-02-06,40.06 Lakh,39.39 Lakh,delisted
+C24-100614,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes-Benz,GLE,gle 300d 4matic,2019,Diesel,Auto,46K km,1st Owner,HR51,20/08/2026,2026-09-01,40.46 Lakh,₹40.46 lakh,delisted
+C24-100350,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,E-Class,e 200 exclusive,2024,Petrol,Automatic,51.5K km,1st Owner,KA-05,11/04/2026,03/05/2026,₹55.11 lakh,55.11 Lakh,delisted
+C24-100302,New Delhi,Cars24 Hub – South Delhi (simulated),Land-Rover,RANGE ROVER VELAR,R-DYNAMIC S,2022,Diesel,Automatic,51.5K km,1,HR98,2026-03-21,2026-05-01,₹40.62 lakh,40.62 Lakh,delisted
+C24-100255,Delhi NCR,Cars24 Hub – Gurugram (simulated),VOLVO,XC60,D5 Inscription,2016,Diesel,Automatic,61.5K km,2,PB10,2026-03-02,2026-07-12,13.94 Lakh,13.30 Lakh,delisted
+C24-100126,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLC,GLC 220D 4MATIC,2021,Diesel,Automatic,58K km,1,KA03,26/12/2025,2026-02-01,41.72 Lakh,41.72 Lakh,delisted
+C24-100199,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,e-tron,55 quattro technology,2022,Electric,Automatic,31K km,2,HR06,05/02/2026,2026-03-12,44.97 Lakh,44.97 Lakh,delisted
+C24-100076,DELHI NCR,Cars24 Hub – South Delhi (simulated),AUDI,A6,45 tfsi premium plus,2019,Petrol,Auto,113.5K km,2nd Owner,HR29,2025-11-26,2026-01-28,23.56 Lakh,23.56 Lakh,delisted
+C24-100865,Mumbai ,Cars24 Hub – Mumbai (simulated),PORSCHE,Macan,s,2019,Petrol,AT,98K km,1st Owner,MH46,30/11/2026,2026-12-12,41.71 Lakh,₹41.71 lakh,live
+C24-100590,Bengaluru,Cars24 Hub – Bengaluru (simulated),Land Rover,Range Rover Evoque,hse dynamic,2024,PETROL,Automatic,13K km,1st Owner,KA03,06/08/2026,2026-10-06,₹45.28 lakh,45.28 Lakh,delisted
+C24-100354,New Delhi,Cars24 Hub – Gurugram (simulated),JAGUAR,XF,PRESTIGE 2.0 DIESEL,2024,Diesel,Auto,26.5K km,1st Owner,HR-98,2026-04-13,2026-06-02,45.69 Lakh,44.10 Lakh,delisted
+C24-100651,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Volvo,S90,D4 INSCRIPTION,2020,Diesel,Auto,52K km,1st Owner,HR87,2026-09-14,2026-10-09,29.93 Lakh,29.93 Lakh,delisted
+C24-100447,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,40 TFSI TECHNOLOGY,2019,Petrol,AT,93K km,1st Owner,KA03,2026-05-28,2026-06-16,16.05 Lakh,16.05 Lakh,delisted
+C24-100706,New Delhi,Cars24 Hub – Gurugram (simulated),AUDI,Q5,40 TDI quattro,2023,Diesel,Automatic,30.5K km,1,HR72,2026-10-06,2026-10-14,37.95 Lakh,37.95 Lakh,delisted
+C24-100065,Hyd,Cars24 Hub – Hyderabad (simulated),JAGUAR,F-Pace,r-dynamic s,2017,Petrol,Auto,76K km,1,TS08,23/11/2025,2026-01-19,19.59 Lakh,₹19.59 lakh,delisted
+C24-100794,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q7,55 Tfsi Technology,2024,Petrol,Automatic,"11,000 km",1st Owner,MH03,2026-11-08,2026-12-03,59.94 Lakh,59.94 Lakh,delisted
+C24-100611,DELHI NCR,Cars24 Hub – Gurugram (simulated),BMW,X3,Xdrive30I M Sport,2022,Petrol,Automatic,103.5K km,1,HR-98,19/08/2026,08/10/2026,36.91 Lakh,36.91 Lakh,delisted
+C24-100253,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,5 Series,520d Luxury Line,2024,Diesel,Auto,45.5K km,1,MH14,02/03/2026,2026-04-05,53.07 Lakh,50.95 Lakh,delisted
+C24-100259,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes,E-Class,E 200 EXCLUSIVE,2022,Petrol,Automatic,"29,000 km",1st Owner,TS08,2026-03-05,2026-04-23,43.95 Lakh,43.95 Lakh,delisted
+C24-100583,New Delhi,Cars24 Hub – Gurugram (simulated),Audi,A4,40 TFSI Premium Plus,2019,Petrol,Automatic,63.5K km,2,HR26,2026-08-04,2026-09-01,16.39 Lakh,16.39 Lakh,delisted
+C24-100366,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Audi,Q3,35 tdi quattro,2022,Diesel,Auto,24K km,2,RJ14,17/04/2026,2026-05-08,22.63 Lakh,21.90 Lakh,delisted
+C24-100455,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Audi,Q7,55 Tfsi Technology,2017,PETROL,Automatic,137K km,1st Owner,TS09,31/05/2026,2026-07-24,21.77 Lakh,20.84 Lakh,delisted
+C24-100870,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Audi,A4,40 TFSI Premium Plus,2021,Petrol,Automatic,27K km,1,HR72,04/12/2026,12/12/2026,23.29 Lakh,23.29 Lakh,live
+C24-100173,MUMBAI,Cars24 Hub – Mumbai (simulated),MERCEDES,C-CLASS,C 200 Avantgarde,2021,Petrol,Automatic,65.5K km,2,MH14,2026-01-18,2026-02-20,27.01 Lakh,27.01 Lakh,DELISTED
+C24-100003,HYDERABAD,Cars24 Hub – Hyderabad (simulated),LEXUS,ES,,2024,Hybrid,Automatic,"11,500 km",1,GJ-05,2025-07-25,2025-12-15,50.11 Lakh,50.11 Lakh,delisted
+C24-100274,DELHI NCR,Cars24 Hub – Gurugram (simulated),LAND ROVER,Discovery Sport,HSE,2023,Petrol,Automatic,"56,000 km",1st Owner,HR51,2026-03-10,2026-03-29,36.94 Lakh,35.67 Lakh,delisted
+C24-100113,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes,E-Class,E 220D EXCLUSIVE,2021,Diesel,Auto,34K km,1st Owner,HR51,18/12/2025,2026-01-22,43.00 Lakh,43.00 Lakh,delisted
+C24-100657,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,GLC,GLC 220D 4MATIC,2025,Diesel,Auto,13K km,1st Owner,MH03,2026-09-16,2026-10-22,59.27 Lakh,59.27 Lakh,delisted
+C24-100393,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI quattro,2019,Diesel,AT,60.5K km,1,HR87,2026-04-30,27/06/2026,14.88 Lakh,14.88 Lakh,delisted
+C24-100664,MUMBAI,Cars24 Hub – Mumbai (simulated),VOLVO,XC60,D5 Inscription,2021,DIESEL,Auto,"31,500 km",1st Owner,MH12,2026-09-21,2026-10-11,36.63 Lakh,36.63 Lakh,delisted
+C24-100405,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLE,Gle 300D 4Matic,2023,Diesel,Automatic,32K km,1,KA04,2026-05-07,2026-06-02,60.18 Lakh,₹59.01 lakh,delisted
+C24-100826,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Audi,A6,35 TDI Matrix,2023,Diesel,Automatic,22K km,2,HR72,16/11/2026,2026-12-03,35.35 Lakh,35.35 Lakh,delisted
+C24-100222,HYDERABAD,Cars24 Hub – Hyderabad (simulated),BMW,i4,Edrive35 M Sport,2024,Electric,Auto,25.5K km,1,DL-4C,2026-02-16,2026-03-27,43.75 Lakh,43.75 Lakh,delisted
+C24-100007,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,C-Class,C 300D Amg Line,2014,Diesel,AT,"73,500 km",1,UP16,2025-09-27,2026-01-01,11.54 Lakh,₹11.54 lakh,delisted
+C24-100374,Mumbai,Cars24 Hub – Mumbai (simulated),BMW,6 Series GT,620D LUXURY LINE,2024,Diesel,Auto,26K km,1st Owner,MH46,2026-04-21,2026-05-27,50.62 Lakh,₹50.62 lakh,Delisted
+C24-100813,BANGALORE,Cars24 Hub – Bengaluru (simulated),Jaguar,XE,s,2020,Petrol,Auto,85K km,1,KA-04,2026-11-13,2026-12-06,16.60 Lakh,16.60 Lakh,Delisted
+C24-100521,HYDERABAD,Cars24 Hub – Hyderabad (simulated),MINI,Cooper 3-door,cooper s jcw inspired,2016,Petrol,Auto,134K km,1st Owner,TS07,2026-07-03,2026-10-14,10.53 Lakh,10.53 Lakh,delisted
+C24-100716,MUMBAI,Cars24 Hub – Mumbai (simulated),Porsche,Macan,Base,2015,Petrol,AT,92K km,1st Owner,MH01,2026-10-10,2026-12-07,29.52 Lakh,29.52 Lakh,DELISTED
+C24-100281,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q3,35 Tdi Quattro,2021,Diesel,Automatic,"42,000 km",1,MH14,2026-03-14,2026-04-01,₹21.56 lakh,₹21.02 lakh,delisted
+C24-100442,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,A6,35 tdi matrix,2018,Diesel,Auto,54K km,1st Owner,MH43,2026-05-26,2026-06-25,22.36 Lakh,21.79 Lakh,delisted
+C24-100539,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Land-Rover,Defender,90 hse,2020,PETROL,Automatic,58.5K km,1st Owner,TS10,12/07/2026,2026-09-16,36.68 Lakh,36.68 Lakh,DELISTED
+C24-100567,MUMBAI,Cars24 Hub – Mumbai (simulated),JAGUAR,XF,prestige 2.0 diesel,2019,Diesel,Auto,41K km,1,GJ-05,2026-07-28,2026-09-07,22.08 Lakh,22.08 Lakh,delisted
+C24-100063,Hyderabad,Cars24 Hub – Hyderabad (simulated),LAND ROVER,Range Rover Velar,Dynamic HSE,2024,Petrol,Auto,11K km,1st Owner,TS09,2025-11-21,2026-01-11,₹65.28 lakh,65.28 Lakh,delisted
+C24-100426,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),AUDI,Q5,45 Tfsi Premium Plus,2023,Petrol,AT,19.5K km,2,CH04,2026-05-17,23/06/2026,37.99 Lakh,37.99 Lakh,DELISTED
+C24-100429,Tricity,Cars24 Hub – Tricity (simulated),LEXUS,ES,300H LUXURY,2019,Hybrid,AT,68.5K km,1st Owner,CH01,2026-05-18,2026-08-04,29.67 Lakh,28.82 Lakh,Delisted
+C24-100875,Delhi-NCR,Cars24 Hub – South Delhi (simulated),AUDI,Q7,55 TFSI Technology,2023,Petrol,Auto,51.5K km,1st Owner,DL1C,2026-12-05,2026-12-12,₹50.97 lakh,₹50.97 lakh,live
+C24-100640,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,C-Class,C 200 AVANTGARDE,2023,Petrol,Auto,34.5K km,1st Owner,UP32,2026-09-06,2026-09-24,₹33.97 lakh,33.14 Lakh,delisted
+C24-100585,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes Benz,GLS,gls 450 4matic,2022,Petrol,Automatic,41.5K km,2nd Owner,HR06,2026-08-05,2026-08-26,68.39 Lakh,67.16 Lakh,delisted
+C24-100396,Chandigarh,Cars24 Hub – Tricity (simulated),Audi,A6,45 TFSI TECHNOLOGY,2024,Petrol,Automatic,18.5K km,1,TS08,2026-05-01,2026-06-17,42.09 Lakh,40.11 Lakh,delisted
+C24-100617,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,E-Class,E 200 Exclusive,2023,Petrol,AT,"16,000 km",1st Owner,MH02,2026-08-23,2026-10-31,47.83 Lakh,₹47.83 lakh,delisted
+C24-100575,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLC,glc 300 4matic,2023,Petrol,Auto,45.5K km,3rd Owner,MH03,01/08/2026,2026-09-05,42.18 Lakh,42.18 Lakh,delisted
+C24-100257,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,C-Class,C 200 Avantgarde,2019,Petrol,Auto,55K km,,MH12,2026-03-03,2026-05-05,₹20.49 lakh,20.49 Lakh,DELISTED
+C24-100240,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,GLA,GLA 220d 4MATIC,2024,Diesel,Auto,18.5K km,2,HR06,2026-02-23,2026-03-30,33.18 Lakh,₹33.18 lakh,DELISTED
+C24-100115,Mumbai ,Cars24 Hub – Mumbai (simulated),JAGUAR,XF,PRESTIGE 2.0 DIESEL,2022,Diesel,Automatic,50.5K km,1,MH43,2025-12-21,2026-01-29,40.29 Lakh,40.29 Lakh,delisted
+C24-100879,Mumbai,Cars24 Hub – Mumbai (simulated),Mini,Cooper Countryman,cooper s,2014,Petrol,Auto,120K km,3,MH12,2026-12-08,2026-12-12,8.25 Lakh,7.98 Lakh,live
+C24-100552,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,Q7,45 tdi quattro,2025,Diesel,Automatic,13.5K km,1st Owner,KA04,2026-07-18,2026-09-14,70.11 Lakh,70.11 Lakh,Delisted
+C24-100071,Mumbai ,Cars24 Hub – Mumbai (simulated),Bmw,X3,XDRIVE20D LUXURY LINE,2022,Diesel,Automatic,51K km,1st Owner,MH12,2025-11-25,2025-12-19,47.63 Lakh,47.63 Lakh,delisted
+C24-100513,Chandigarh,Cars24 Hub – Tricity (simulated),Jaguar,XF,Prestige 2.0 Diesel,2017,Diesel,Automatic,211.5K km,1,CH01,2026-06-30,2026-08-18,12.33 Lakh,11.92 Lakh,delisted
+C24-100053,MUMBAI,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series Gran Limousine,320LD LUXURY LINE,2023,Diesel,Automatic,26.5K km,1st Owner,MH03,2025-11-18,27/12/2025,₹41.37 lakh,41.37 Lakh,delisted
+C24-100604,HYDERABAD,Cars24 Hub – Hyderabad (simulated),MERCEDES,GLA,GLA 220d 4MATIC,2023,Diesel,Automatic,21.5K km,1st Owner,TS07,2026-08-12,2026-09-05,30.89 Lakh,29.70 Lakh,delisted
+C24-100333,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,GLA,GLA 220d 4MATIC,2021,Diesel,Automatic,31K km,1st Owner,HR98,2026-04-05,2026-04-23,25.74 Lakh,25.25 Lakh,Delisted
+C24-100610,Mumbai ,Cars24 Hub – Mumbai (simulated),BMW,X1,sdrive18d m sport,2023,Diesel,Auto,27K km,1st Owner,MH01,18/08/2026,2026-09-24,₹31.90 lakh,31.90 Lakh,delisted
+C24-100576,Tricity,Cars24 Hub – Tricity (simulated),BMW,6 Series GT,630i m sport,2018,Petrol,Auto,56.5K km,1,CH04,2026-08-01,2026-09-01,26.44 Lakh,₹26.44 lakh,delisted
+C24-100715,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,3 Series,M340i xDrive,2023,Petrol,Auto,"58,000 km",1,KA-53,2026-10-10,2026-10-17,44.50 Lakh,43.41 Lakh,delisted
+C24-100752,BANGALORE,Cars24 Hub – Bengaluru (simulated),PORSCHE,Macan,T,2024,Petrol,Auto,15.5K km,1,KA05,2026-10-25,2026-12-12,68.92 Lakh,68.92 Lakh,Live
+C24-100367,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,GLE,gle 300d 4matic,2024,Diesel,AT,22.5K km,1st Owner,HR51,18/04/2026,30/04/2026,₹69.02 lakh,₹69.02 lakh,delisted
+C24-100680,MUMBAI,Cars24 Hub – Mumbai (simulated),B.M.W.,X1,sdrive18i xline,2019,Petrol,Automatic,33.5K km,1,MH46,2026-09-28,09/10/2026,20.09 Lakh,19.83 Lakh,delisted
+C24-100592,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes,GLE,Gle 450 4Matic Lwb,2021,Petrol,Automatic,69.5K km,1st Owner,KA04,07/08/2026,2026-09-04,50.23 Lakh,50.23 Lakh,Delisted
+C24-100202,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,GLC,Glc 220D 4Matic,2020,Diesel,Automatic,107.5K km,1,KA53,06/02/2026,2026-03-13,28.83 Lakh,28.83 Lakh,delisted
+C24-100170,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,GLA,Gla 200,2020,Petrol,Auto,39K km,1,HR26,2026-01-17,07/02/2026,₹23.48 lakh,23.48 Lakh,DELISTED
+C24-100275,MUMBAI,Cars24 Hub – Mumbai (simulated),Land Rover,Range Rover Velar,DYNAMIC HSE,2021,PETROL,Auto,57.5K km,1st Owner,MH-12,2026-03-11,2026-04-01,35.19 Lakh,33.65 Lakh,delisted
+C24-100524,Bengaluru,Cars24 Hub – Bengaluru (simulated),Audi,Q5,45 Tfsi Technology,2018,Petrol,Automatic,150.5K km,2nd Owner,KA01,2026-07-04,2026-08-09,17.64 Lakh,17.64 Lakh,delisted
+C24-100490,Mumbai,Cars24 Hub – Mumbai (simulated),Lexus,NX,350H EXQUISITE,2022,Hybrid,Automatic,34K km,1,DL-12,2026-06-21,11/08/2026,₹42.39 lakh,₹40.64 lakh,delisted
+C24-100712,DELHI NCR,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI quattro,2024,Diesel,Automatic,16.5K km,1st Owner,UP16,09/10/2026,2026-10-25,29.95 Lakh,₹29.42 lakh,delisted
+C24-100154,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,Q7,45 Tdi Quattro,2021,Diesel,Auto,79K km,2,DL10,2026-01-08,31/03/2026,37.17 Lakh,₹37.17 lakh,delisted
+C24-100029,Mumbai,Cars24 Hub – Mumbai (simulated),JAGUAR,XE,se,2021,Diesel,Automatic,67.5K km,2nd Owner,MH43,2025-11-07,2025-12-25,20.45 Lakh,20.45 Lakh,delisted
+C24-100158,Mumbai,Cars24 Hub – Mumbai (simulated),PORSCHE,Macan,T,2025,PETROL,,15K km,1,MH02,2026-01-09,2026-03-02,76.51 Lakh,76.51 Lakh,delisted
+C24-100059,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes Benz,C-Class,C 200 Avantgarde,2023,Hybrid,Auto,68K km,1,MH01,2025-11-20,2025-12-21,39.57 Lakh,₹38.86 lakh,delisted
+C24-100642,Delhi NCR,Cars24 Hub – Gurugram (simulated),Lexus,ES,300h Exquisite,2023,Hybrid,Auto,24.5K km,1,HR-98,2026-09-08,2026-11-26,42.55 Lakh,41.36 Lakh,Delisted
+C24-100368,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes,E-Class,E 220D Exclusive,2024,Diesel,Automatic,42.5K km,1st Owner,CH04,2026-04-18,26/06/2026,53.91 Lakh,53.91 Lakh,delisted
+C24-100299,Hyderabad,Cars24 Hub – Hyderabad (simulated),BMW,5 SERIES,520d Luxury Line,2024,Diesel,Automatic,28.5K km,1st Owner,AP09,19/03/2026,2026-07-29,48.41 Lakh,48.41 Lakh,delisted
+C24-100341,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,A4,40 tfsi technology,2025,PETROL,Auto,"16,500 km",1,TS09,2026-04-07,2026-05-09,34.68 Lakh,34.68 Lakh,delisted
+C24-100292,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes,C-CLASS,c 300d amg line,2023,Diesel,Auto,81K km,1st Owner,TS09,2026-03-17,2026-03-29,34.38 Lakh,34.38 Lakh,DELISTED
+C24-100303,Mumbai,Cars24 Hub – Mumbai (simulated),Bmw,5 Series,520D LUXURY LINE,2020,Diesel,Auto,89.5K km,1,AP09,2026-03-21,29/04/2026,₹30.62 lakh,₹30.62 lakh,delisted
+C24-100083,DELHI NCR,Cars24 Hub – Gurugram (simulated),Bmw,X1,SDRIVE18I XLINE,2022,Petrol,Automatic,15.5K km,1st Owner,KA03,30/11/2025,2026-02-11,30.21 Lakh,₹30.21 lakh,Delisted
+C24-100014,Mumbai,Cars24 Hub – Mumbai (simulated),Jaguar,F-Pace,R-Dynamic S,2020,Petrol,,97K km,1,MH14,2025-10-25,2025-12-12,30.32 Lakh,30.32 Lakh,delisted
+C24-100672,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,C Class,c 220d progressive,2023,Diesel,Automatic,65K km,1st Owner,PB10,25/09/2026,2026-10-19,34.18 Lakh,34.18 Lakh,Delisted
+C24-100131,BANGALORE,Cars24 Hub – Bengaluru (simulated),Volvo,XC40,t4 r-design,2020,Petrol,Automatic,88.5K km,1,HR-26,2025-12-28,2026-02-18,22.42 Lakh,₹22.42 lakh,delisted
+C24-100573,Delhi NCR,Cars24 Hub – South Delhi (simulated),B.M.W.,X1,Sdrive20D Xline,2021,Diesel,Auto,32K km,3,HR26,31/07/2026,2026-08-22,22.55 Lakh,22.55 Lakh,DELISTED
+C24-100847,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mini,Cooper 3-door,COOPER S,2019,Petrol,Automatic,95.5K km,1,KA02,2026-11-23,2026-12-09,16.30 Lakh,16.30 Lakh,Delisted
+C24-100287,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,5 Series,520D Luxury Line,2025,Diesel,Auto,5K km,1st Owner,KA-53,2026-03-16,11/05/2026,59.04 Lakh,59.04 Lakh,delisted
+C24-100019,HYDERABAD,Cars24 Hub – Hyderabad (simulated),VOLVO,XC60,d5 inscription,2018,Diesel,Auto,81.5K km,1st Owner,TS10,2025-10-28,05/12/2025,25.82 Lakh,25.82 Lakh,delisted
+C24-100027,New Delhi,Cars24 Hub – South Delhi (simulated),VOLVO,XC60,D5 INSCRIPTION,2016,Diesel,Automatic,104K km,1,HR72,05/11/2025,2026-02-28,₹15.30 lakh,15.30 Lakh,delisted
+C24-100742,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,X3,XDRIVE20D LUXURY LINE,2022,DIESEL,Auto,26.5K km,1,KA04,2026-10-20,17/11/2026,41.95 Lakh,41.12 Lakh,delisted
+C24-100209,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes,A-Class Limousine,A 200d,2023,Diesel,AT,25.5K km,1st Owner,CH04,2026-02-11,2026-04-06,28.30 Lakh,27.29 Lakh,delisted
+C24-100638,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q8,CELEBRATION,2023,PETROL,Auto,54K km,1,MH03,2026-09-04,26/09/2026,70.12 Lakh,70.12 Lakh,delisted
+C24-100751,Hyderabad,Cars24 Hub – Hyderabad (simulated),Audi,A6,45 TFSI TECHNOLOGY,2017,Petrol,Automatic,40.5K km,2nd Owner,TS09,2026-10-25,2026-11-25,18.87 Lakh,₹18.29 lakh,Delisted
+C24-100324,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,C-CLASS,C 300D Amg Line,2018,Diesel,Auto,71.5K km,1,KA-01,01/04/2026,29/05/2026,₹20.86 lakh,20.60 Lakh,delisted
+C24-100321,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,A6,35 Tdi Matrix,2025,Diesel,Auto,20K km,1st Owner,KA53,2026-03-29,13/04/2026,49.52 Lakh,49.52 Lakh,delisted
+C24-100162,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLA,GLA 200,2022,Petrol,Auto,26.5K km,1st Owner,KA04,2026-01-13,30/01/2026,₹29.01 lakh,27.99 Lakh,Delisted
+C24-100551,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Land-Rover,Range Rover Velar,R-Dynamic S,2018,Petrol,Automatic,103K km,2nd Owner,RJ14,2026-07-17,2026-11-19,18.90 Lakh,18.90 Lakh,delisted
+C24-100795,Tricity,Cars24 Hub – Tricity (simulated),JAGUAR,XE,S,2023,Petrol,Auto,26.5K km,1,CH01,2026-11-08,2026-12-12,26.48 Lakh,26.48 Lakh,live
+C24-100804,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q5,45 tfsi premium plus,2019,Petrol,Auto,88.5K km,1,MH01,10/11/2026,28/11/2026,24.25 Lakh,23.49 Lakh,delisted
+C24-100765,MUMBAI,Cars24 Hub – Mumbai (simulated),VOLVO,S90,b5 ultimate,2024,Petrol,Auto,16.5K km,1,RJ14,2026-10-28,2026-12-12,46.53 Lakh,₹46.53 lakh,live
+C24-100385,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,Q5,40 TDI quattro,2023,DIESEL,Auto,40K km,1st Owner,HR-87,25/04/2026,2026-05-15,41.40 Lakh,41.40 Lakh,delisted
+C24-100544,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes Benz,A-CLASS LIMOUSINE,A 200D,2025,Diesel,Auto,9.5K km,1,CH01,2026-07-15,22/08/2026,34.32 Lakh,34.32 Lakh,delisted
+C24-100636,Delhi-NCR,Cars24 Hub – Gurugram (simulated),PORSCHE,Macan,S,2022,Petrol,Automatic,60.5K km,1,HR06,2026-09-04,2026-10-08,54.47 Lakh,₹54.47 lakh,delisted
+C24-100841,Chandigarh,Cars24 Hub – Tricity (simulated),Audi,A4,35 tdi technology,2023,Diesel,Automatic,39.5K km,1st Owner,CH04,2026-11-20,2026-12-12,28.01 Lakh,28.01 Lakh,live
+C24-100469,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,A4,40 TFSI Technology,2023,Petrol,Auto,22.5K km,1st Owner,KA05,2026-06-08,2026-07-11,28.80 Lakh,28.22 Lakh,DELISTED
+C24-100771,Delhi NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q3,35 TDI quattro,2024,Diesel,Auto,33K km,1st Owner,HR72,29/10/2026,2026-11-05,30.48 Lakh,30.48 Lakh,delisted
+C24-100805,Delhi NCR,Cars24 Hub – Gurugram (simulated),Audi,Q3,35 Tdi Quattro,2016,Diesel,AT,108K km,2,DL12,2026-11-10,2026-12-12,7.77 Lakh,7.77 Lakh,LIVE
+C24-100560,HYDERABAD,Cars24 Hub – Hyderabad (simulated),B.M.W.,X3,xdrive20d luxury line,2021,Diesel,AT,75K km,1,TS07,2026-07-24,2026-08-31,35.76 Lakh,35.27 Lakh,Delisted
+C24-100407,Tricity,Cars24 Hub – Tricity (simulated),Bmw,X5,XDRIVE40I M SPORT,2028,Petrol,Auto,59K km,3+,CH01,2026-05-08,2026-06-28,52.19 Lakh,₹50.62 lakh,delisted
+C24-100687,DELHI NCR,Cars24 Hub – Gurugram (simulated),Mercedes,A-Class Limousine,a 200,2024,Petrol,Automatic,20K km,1st Owner,DL2C,2026-09-29,2026-10-29,30.11 Lakh,28.91 Lakh,delisted
+C24-100417,Bangalore,Cars24 Hub – Bengaluru (simulated),MINI,Cooper Countryman,cooper s jcw inspired,2025,Petrol,Automatic,17.5K km,1st Owner,KA05,2026-05-12,2026-06-13,39.78 Lakh,39.78 Lakh,delisted
+C24-100317,Delhi NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,X3,XDRIVE20D LUXURY LINE,2021,Diesel,Auto,21K km,2nd Owner,AP39,2026-03-27,2026-05-28,₹34.83 lakh,34.83 Lakh,delisted
+C24-100148,Hyd,Cars24 Hub – Hyderabad (simulated),Mini,Cooper Countryman,COOPER S JCW INSPIRED,2020,PETROL,Auto,60K km,1,TS08,2026-01-04,2026-02-27,₹21.19 lakh,20.98 Lakh,Delisted
+C24-100720,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,A4,40 TFSI Technology,2020,Petrol,Automatic,111K km,2,HR98,2026-10-11,2026-11-14,₹16.09 lakh,16.09 Lakh,delisted
+C24-100528,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI QUATTRO,2018,DIESEL,AT,103K km,1st Owner,HR29,07/07/2026,31/10/2026,12.16 Lakh,11.87 Lakh,delisted
+C24-100048,Delhi NCR,Cars24 Hub – South Delhi (simulated),Porsche,Macan,S,2019,Petrol,Auto,67K km,1,HR-98,2025-11-14,2025-12-20,47.51 Lakh,45.14 Lakh,DELISTED
+C24-100872,HYDERABAD,Cars24 Hub – Hyderabad (simulated),MERCEDES,C-Class,c 200 avantgarde,2022,Hybrid,Automatic,39.5K km,1,TS07,2026-12-05,2026-12-12,33.03 Lakh,33.03 Lakh,live
+C24-100526,Hyd,Cars24 Hub – Hyderabad (simulated),Bmw,2 Series Gran Coupe,220d M Sport,2025,Diesel,Auto,7.5K km,1,TS07,2026-07-05,2026-08-14,₹36.48 lakh,₹36.48 lakh,Delisted
+C24-100586,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,X5,Xdrive40I M Sport,2020,Petrol,Auto,72.5K km,3,KA01,2026-08-05,2026-09-03,38.56 Lakh,37.95 Lakh,delisted
+C24-100055,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,Q5,45 TFSI TECHNOLOGY,2023,Petrol,Automatic,10.5K km,1,MH46,2025-11-19,2025-12-12,₹47.03 lakh,45.95 Lakh,delisted
+C24-100798,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A4,40 TFSI TECHNOLOGY,2022,Petrol,Automatic,50.5K km,1st Owner,MH12,2026-11-09,2026-11-30,25.65 Lakh,25.65 Lakh,delisted
+C24-100633,Mumbai ,Cars24 Hub – Mumbai (simulated),Audi,A4,40 TFSI Technology,2021,Petrol,Automatic,87K km,2nd Owner,MH46,2026-09-01,2026-10-12,20.49 Lakh,₹20.49 lakh,delisted
+C24-100884,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,5 Series,530I M Sport,2021,Petrol,Auto,46K km,1,HR72,2026-12-11,12/12/2026,36.16 Lakh,35.22 Lakh,Live
+C24-100175,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),MINI,Cooper Countryman,cooper s,2019,Petrol,Automatic,62K km,2nd Owner,CH04,2026-01-20,23/03/2026,18.20 Lakh,17.66 Lakh,DELISTED
+C24-100316,BANGALORE,Cars24 Hub – Bengaluru (simulated),MINI,Cooper 3-door,COOPER S,2019,Petrol,Automatic,52K km,1st Owner,KA53,2026-03-26,04/05/2026,17.75 Lakh,17.75 Lakh,delisted
+C24-100435,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Bmw,6 Series GT,620d luxury line,2023,Diesel,Auto,22.5K km,1,DL4C,2026-05-23,17/06/2026,44.93 Lakh,44.05 Lakh,delisted
+C24-100061,Hyderabad,Cars24 Hub – Hyderabad (simulated),B.M.W.,3 Series,320d Luxury Line,2020,Diesel,Automatic,62.5K km,2,AP09,2025-11-20,2026-01-05,31.68 Lakh,₹31.68 lakh,Delisted
+C24-100268,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes Benz,GLC,GLC 220d 4MATIC,2018,Diesel,Automatic,143K km,1st Owner,MH04,2026-03-09,2026-03-30,22.08 Lakh,22.08 Lakh,delisted
+C24-100437,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,C Class,C 220d Progressive,2024,Diesel,Automatic,18K km,1st Owner,KA01,2026-05-23,2026-07-02,41.18 Lakh,39.63 Lakh,delisted
+C24-100424,Mumbai,Cars24 Hub – Mumbai (simulated),BMW,X5,xdrive30d m sport,2019,DIESEL,Auto,155K km,2,RJ14,2026-05-16,2026-07-27,29.84 Lakh,29.84 Lakh,delisted
+C24-100218,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mini,COOPER 3-DOOR,COOPER S,2020,Petrol,Automatic,74K km,1,HR26,2026-02-14,2026-03-08,18.57 Lakh,18.57 Lakh,Delisted
+C24-100412,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q8,CELEBRATION,2022,Petrol,Automatic,28K km,1st Owner,MH03,12/05/2026,2026-07-25,63.29 Lakh,63.29 Lakh,delisted
+C24-100492,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),MINI,COOPER COUNTRYMAN,COOPER D,2023,DIESEL,Automatic,19.5K km,2,PB10,2026-06-21,2026-07-22,27.14 Lakh,26.43 Lakh,delisted
+C24-100671,Tricity,Cars24 Hub – Tricity (simulated),Volvo,XC90,d5 inscription,2023,Diesel,Auto,33.5K km,2,CH01,2026-09-24,2026-10-25,54.97 Lakh,54.97 Lakh,DELISTED
+C24-100318,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,C-Class,C 200 Avantgarde,2023,Hybrid,Auto,31.5K km,2,MH01,27/03/2026,2026-04-10,34.22 Lakh,32.65 Lakh,Delisted
+C24-100536,Bangalore,Cars24 Hub – Bengaluru (simulated),Bmw,3 Series,330i M Sport,2015,Petrol,Automatic,78K km,2nd Owner,KA01,2026-07-10,18/08/2026,17.89 Lakh,17.89 Lakh,delisted
+C24-100743,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Mercedes,GLC,glc 300 4matic,2018,Petrol,Automatic,"95,000 km",1,HR26,2026-10-22,2026-11-11,24.95 Lakh,24.95 Lakh,Delisted
+C24-100725,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Audi,Q5,45 Tfsi Premium Plus,2022,PETROL,Automatic,48K km,1,UP80,2026-10-14,2026-11-13,-34.96 lakh,34.96 Lakh,Delisted
+C24-100214,Mumbai ,Cars24 Hub – Mumbai (simulated),B.M.W.,3 SERIES GRAN LIMOUSINE,330li m sport,2022,Petrol,Auto,33.5K km,1,MH02,2026-02-12,2026-03-12,34.35 Lakh,34.35 Lakh,delisted
+C24-100688,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,EQA,EQA 250+,2025,Electric,Auto,9.5K km,1,HR26,2026-09-30,2026-10-23,48.06 Lakh,48.06 Lakh,delisted
+C24-100064,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,GLE,GLE 450 4MATIC LWB,2017,Petrol,Automatic,"62,000 km",3+,TS10,2025-11-21,2026-03-10,32.06 Lakh,32.06 Lakh,DELISTED
+C24-100033,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,5 Series,530I M Sport,2021,Petrol,Auto,36K km,2nd Owner,HR51,10/11/2025,2025-12-19,38.50 Lakh,38.50 Lakh,DELISTED
+C24-100768,Bengaluru,Cars24 Hub – Bengaluru (simulated),Land Rover,Range Rover Velar,Dynamic HSE,2024,Diesel,Auto,20K km,1st Owner,TN09,2026-10-28,2026-11-23,52.14 Lakh,52.14 Lakh,delisted
+C24-100537,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,5 Series,520d Luxury Line,2022,DIESEL,Automatic,18.5K km,3,KA05,10/07/2026,15/11/2026,38.50 Lakh,37.29 Lakh,delisted
+C24-100454,Tricity,Cars24 Hub – Tricity (simulated),JAGUAR,F-Pace,Prestige 2.0 Diesel,2024,Diesel,,24.5K km,1,CH01,2026-05-30,12/07/2026,48.63 Lakh,46.45 Lakh,delisted
+C24-100579,BANGALORE,Cars24 Hub – Bengaluru (simulated),MERCEDES,C-Class,C 300D Amg Line,2022,Diesel,Auto,26.5K km,1,KA02,02/08/2026,2026-08-26,33.33 Lakh,33.33 Lakh,Delisted
+C24-100499,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes Benz,GLE,gle 450 4matic lwb,2023,Petrol,Automatic,25K km,2,HR72,2026-06-25,31/07/2026,57.88 Lakh,₹57.88 lakh,Delisted
+C24-100434,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Jaguar,XE,S,2024,Diesel,Auto,8K km,1st Owner,HR98,2026-05-22,2026-07-18,30.36 Lakh,30.36 Lakh,delisted
+C24-100808,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,Q8,celebration,2023,Petrol,Auto,30K km,1,HR29,2026-11-11,2026-12-08,70.90 Lakh,₹70.90 lakh,Delisted
+C24-100782,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,A-Class Limousine,AMG A 35 4MATIC,2024,Petrol,Automatic,11K km,1,HR51,2026-11-04,25/11/2026,31.71 Lakh,30.25 Lakh,DELISTED
+C24-100603,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI QUATTRO,2023,Diesel,Auto,19K km,1,HR72,2026-08-12,19/09/2026,26.72 Lakh,26.72 Lakh,delisted
+C24-100164,Mumbai ,Cars24 Hub – Mumbai (simulated),JAGUAR,XE,SE,2024,Petrol,Automatic,"28,500 km",1,MH-02,15/01/2026,28/02/2026,29.24 Lakh,₹28.30 lakh,delisted
+C24-100809,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,GLC,GLC 220d 4MATIC,2017,Diesel,Automatic,86.5K km,1st Owner,HR06,2026-11-12,12/12/2026,₹18.96 lakh,18.96 Lakh,live
+C24-100329,Hyd,Cars24 Hub – Hyderabad (simulated),B.M.W.,3 Series,320d luxury line,2021,Diesel,Automatic,60K km,1,TS07,2026-04-02,29/04/2026,34.49 Lakh,34.49 Lakh,Delisted
+C24-100802,Bengaluru,Cars24 Hub – Bengaluru (simulated),Bmw,3 SERIES GRAN LIMOUSINE,320LD LUXURY LINE,2022,Diesel,AT,25.5K km,2,KA51,2026-11-09,2026-12-02,33.73 Lakh,₹32.57 lakh,delisted
+C24-100722,Delhi NCR,Cars24 Hub – Gurugram (simulated),Land-Rover,Range Rover Evoque,r-dynamic se,2023,Diesel,Auto,"37,000 km",1,HR-51,13/10/2026,2026-10-26,37.03 Lakh,37.03 Lakh,delisted
+C24-100632,DELHI NCR,Cars24 Hub – South Delhi (simulated),AUDI,A4,40 TFSI TECHNOLOGY,2023,Petrol,Automatic,39K km,2nd Owner,MH14,2026-09-01,27/09/2026,25.88 Lakh,25.88 Lakh,DELISTED
+C24-100883,New Delhi,Cars24 Hub – South Delhi (simulated),Bmw,X1,SDRIVE18I XLINE,2016,Petrol,Auto,212K km,1,HR26,2026-12-09,12/12/2026,11.19 Lakh,11.04 Lakh,live
+C24-100068,Bengaluru,Cars24 Hub – Bengaluru (simulated),MINI,Cooper Countryman,Cooper D,2015,Diesel,Auto,38.5K km,1,KA02,2025-11-24,2025-12-21,₹14.45 lakh,14.45 Lakh,delisted
+C24-100797,Delhi-NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q3,35 TDI quattro,2024,Diesel,Auto,22.5K km,1st Owner,HR87,2026-11-09,29/11/2026,30.96 Lakh,₹30.96 lakh,delisted
+C24-100394,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Bmw,X7,XDRIVE40D DPE,2023,Diesel,Auto,17K km,1,HR87,2026-04-30,04/06/2026,77.97 Lakh,77.97 Lakh,delisted
+C24-100589,Hyd,Cars24 Hub – Hyderabad (simulated),B.M.W.,X1,sdrive18i xline,2023,,Auto,78K km,1,TS13,2026-08-06,30/08/2026,₹28.31 lakh,27.18 Lakh,delisted
+C24-100658,DELHI NCR,Cars24 Hub – Gurugram (simulated),PORSCHE,Cayenne,Platinum Edition,2024,Petrol,Automatic,21.5K km,1st Owner,DL4C,2026-09-16,2026-11-04,₹94.97 lakh,91.27 Lakh,delisted
+C24-100457,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLS,GLS 450d 4MATIC,2023,Diesel,Auto,65K km,2,KA53,2026-05-31,2026-07-02,74.60 Lakh,₹72.16 lakh,delisted
+C24-100235,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Land Rover,Range Rover Evoque,Se,2019,Diesel,Automatic,63.5K km,1,PB10,2026-02-22,2026-04-07,21.91 Lakh,21.91 Lakh,Delisted
+C24-100368,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes Benz,E-Class,E 220D Exclusive,2024,Diesel,Auto,42.5K km,1,CH04,2026-04-18,2026-06-26,53.91 Lakh,53.91 Lakh,DELISTED
+C24-100702,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes,EQA,EQA 250+,2024,Electric,Automatic,17.5K km,2nd Owner,CH01,2026-10-04,2026-11-07,35.88 Lakh,₹35.88 lakh,delisted
+C24-100648,MUMBAI,Cars24 Hub – Mumbai (simulated),MERCEDES,C-Class,C 220D PROGRESSIVE,2024,Diesel,Auto,16.5K km,1,DL2C,13/09/2026,2026-10-08,-40.48 Lakh,40.48 Lakh,delisted
+C24-100837,New Delhi,Cars24 Hub – South Delhi (simulated),Land-Rover,Range Rover Evoque,Hse Dynamic,2024,Diesel,Automatic,16.5K km,1,DL2C,2026-11-18,2026-12-12,42.86 Lakh,42.86 Lakh,live
+C24-100130,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 TDI quattro,2023,Diesel,Auto,29.5K km,1,UP16,2025-12-28,08/02/2026,30.45 Lakh,30.45 Lakh,delisted
+C24-100815,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Audi,Q7,45 TDI QUATTRO,2022,Diesel,Auto,"1,01,500 km",1,HR26,2026-11-13,12/12/2026,41.94 Lakh,40.09 Lakh,live
+C24-100707,MUMBAI,Cars24 Hub – Mumbai (simulated),MINI,Cooper 3-door,Cooper S JCW Inspired,2022,Petrol,Auto,23K km,1,MH01,2026-10-06,2026-10-30,24.78 Lakh,24.78 Lakh,delisted
+C24-100279,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,5 Series,520D Luxury Line,2024,Diesel,Automatic,16K km,1st Owner,HR06,13/03/2026,2026-04-25,50.01 Lakh,50.01 Lakh,delisted
+C24-100630,Delhi NCR,Cars24 Hub – South Delhi (simulated),AUDI,Q3,40 TFSI PREMIUM PLUS,2020,Petrol,Auto,104.5K km,1,HR72,01/09/2026,23/09/2026,16.39 Lakh,16.39 Lakh,Delisted
+C24-100749,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,A4,40 TFSI Premium Plus,2025,Petrol,AT,15.5K km,1,MH-46,2026-10-24,2026-11-05,35.37 Lakh,35.37 Lakh,delisted
+C24-100785,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,5 Series,520d luxury line,2021,Diesel,AT,46K km,1st Owner,KA05,05/11/2026,2026-11-29,37.30 Lakh,37.30 Lakh,delisted
+C24-100774,Delhi-NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,GLA,gla 220d 4matic,2020,Diesel,Automatic,"34,000 km",1st Owner,HR87,2026-10-30,2026-11-19,23.88 Lakh,23.88 Lakh,Delisted
+C24-100838,Delhi NCR,Cars24 Hub – South Delhi (simulated),VOLVO,XC90,D5 INSCRIPTION,2021,Diesel,Auto,"41,000 km",2,RJ14,19/11/2026,2026-12-12,45.33 Lakh,₹43.65 lakh,live
+C24-100662,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E-CLASS,E 220d Exclusive,2021,DIESEL,Automatic,89K km,1st Owner,TS07,2026-09-18,2026-10-22,₹37.74 lakh,₹37.74 lakh,delisted
+C24-100388,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,Q3,35 Tdi Quattro,2023,Diesel,Automatic,"25,500 km",1,PB10,2026-04-28,17/06/2026,25.73 Lakh,25.22 Lakh,delisted
+C24-100766,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E-Class,E 220D Exclusive,2019,Diesel,Automatic,53.5K km,2,TS09,2026-10-28,12/12/2026,28.81 Lakh,28.81 Lakh,live
+C24-100474,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,E-CLASS,E 220D Exclusive,2019,Diesel,Auto,"64,500 km",1st Owner,MH46,2026-06-10,25/10/2026,26.90 Lakh,26.90 Lakh,delisted
+C24-100291,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes,EQB,eqb 350 4matic,2025,Electric,Auto,15K km,1st Owner,MH04,2026-03-17,2026-04-05,50.72 Lakh,48.83 Lakh,delisted
+C24-100800,Mumbai,Cars24 Hub – Mumbai (simulated),Landrover,Range Rover Evoque,se,2024,Petrol,Automatic,26.5K km,1,MH12,2026-11-09,2026-11-30,45.28 Lakh,₹45.28 lakh,delisted
+C24-100758,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,E Class,E 200 Exclusive,2024,Petrol,Automatic,"31,500 km",1,MH46,26/10/2026,2026-11-07,51.76 Lakh,51.76 Lakh,delisted
+C24-100430,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Volvo,S60,b4 inscription,2016,Petrol,Auto,"1,24,500 km",1st Owner,CH04,19/05/2026,2026-08-14,10.73 Lakh,₹10.41 lakh,delisted
+C24-100266,New Delhi,Cars24 Hub – Gurugram (simulated),AUDI,Q3,35 tdi quattro,2023,Diesel,Automatic,32.5K km,1,HR87,08/03/2026,22/03/2026,26.12 Lakh,25.57 Lakh,DELISTED
+C24-100035,DELHI NCR,Cars24 Hub – South Delhi (simulated),VOLVO,S90,B5 Ultimate,2018,PETROL,Auto,41.5K km,2nd Owner,HR98,10/11/2025,19/12/2025,26.06 Lakh,26.06 Lakh,delisted
+C24-100476,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,40 tfsi premium plus,2021,Petrol,Auto,66K km,2nd Owner,GJ05,2026-06-12,16/09/2026,19.54 Lakh,19.54 Lakh,delisted
+C24-100809,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,GLC,Glc 220D 4Matic,2017,DIESEL,Auto,86.5K km,1st Owner,HR06,2026-11-12,12/12/2026,18.96 Lakh,18.96 Lakh,Live
+C24-100298,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series Gran Limousine,320Ld Luxury Line,2023,DIESEL,Automatic,26.5K km,1,HR26,2026-03-19,2026-04-26,₹36.62 lakh,35.07 Lakh,delisted
+C24-100482,Hyd,Cars24 Hub – Hyderabad (simulated),Mini,COOPER COUNTRYMAN,cooper s,2025,Petrol,Automatic,6.5K km,1,TS13,2026-06-15,2026-08-11,38.75 Lakh,37.51 Lakh,delisted
+C24-100361,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,40 TFSI TECHNOLOGY,2025,PETROL,Automatic,10.5K km,1st Owner,KA51,2026-04-16,17/05/2026,34.95 Lakh,34.95 Lakh,delisted
+C24-100211,Mumbai,Cars24 Hub – Mumbai (simulated),Land-Rover,Range Rover Evoque,Se,2025,Petrol,Automatic,7.5K km,1,MH43,2026-02-11,09/03/2026,51.52 Lakh,₹51.52 lakh,delisted
+C24-100682,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLC,Glc 300 4Matic,2023,Petrol,Automatic,40.5K km,2nd Owner,RJ14,29/09/2026,2026-10-21,41.44 Lakh,39.60 Lakh,delisted
+C24-100192,Delhi-NCR,Cars24 Hub – South Delhi (simulated),B.M.W.,5 Series,520d luxury line,2019,Diesel,AT,44K km,1st Owner,HR72,2026-02-01,2026-04-30,26.03 Lakh,26.03 Lakh,delisted
+C24-100325,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,A4,40 TFSI TECHNOLOGY,2024,Petrol,Auto,54.5K km,1,HR06,2026-04-01,19/04/2026,30.89 Lakh,30.89 Lakh,delisted
+C24-100828,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,GLC,GLC 220D 4MATIC,2022,Diesel,AT,37K km,1,MH12,2026-11-16,2026-11-28,40.99 Lakh,40.16 Lakh,DELISTED
+C24-100514,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,A4,40 tfsi technology,2023,Petrol,Auto,36.5K km,3rd Owner,AP09,2026-07-01,2026-09-01,₹24.32 lakh,24.32 Lakh,Delisted
+C24-100656,Tricity,Cars24 Hub – Tricity (simulated),Volvo,S90,B5 Ultimate,2023,Petrol,Automatic,"18,500 km",2nd Owner,HR-72,16/09/2026,07/11/2026,36.72 Lakh,36.72 Lakh,Delisted
+C24-100251,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Bmw,6 Series GT,630i M Sport,2023,Petrol,Automatic,43.5K km,1st Owner,HR87,01/03/2026,19/03/2026,45.46 Lakh,45.46 Lakh,DELISTED
+C24-100406,MUMBAI,Cars24 Hub – Mumbai (simulated),VOLVO,XC60,D5 Inscription,2024,Diesel,Auto,23.5K km,1,MH-12,2026-05-07,2026-05-26,45.20 Lakh,43.15 Lakh,delisted
+C24-100125,Bengaluru,Cars24 Hub – Bengaluru (simulated),Lexus,ES,300H LUXURY,2022,Hybrid,AT,28.5K km,1,KA53,2025-12-26,25/01/2026,44.04 Lakh,44.04 Lakh,delisted
+C24-100677,MUMBAI,Cars24 Hub – Mumbai (simulated),Landrover,Range Rover Evoque,SE,2025,Petrol,Auto,8K km,1,HR87,25/09/2026,08/11/2026,50.62 Lakh,50.62 Lakh,DELISTED
+C24-100306,BANGALORE,Cars24 Hub – Bengaluru (simulated),PORSCHE,Macan,S,2024,Petrol,Automatic,21.5K km,1,KA01,2026-03-22,25/05/2026,72.87 Lakh,72.87 Lakh,delisted
+C24-100518,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,E-CLASS,E 200 EXCLUSIVE,2025,Petrol,Automatic,14K km,1,MH02,2026-07-02,31/07/2026,60.65 Lakh,60.65 Lakh,delisted
+C24-100328,Chandigarh,Cars24 Hub – Tricity (simulated),Mini,Cooper 3-door,Cooper S JCW Inspired,2016,Petrol,Automatic,49.5K km,1,CH01,2026-04-02,28/04/2026,12.32 Lakh,₹12.00 lakh,Delisted
+C24-100497,Mumbai ,Cars24 Hub – Mumbai (simulated),Bmw,7 Series,730Ld,2024,Diesel,Automatic,16.5K km,1,MH43,2026-06-25,2026-08-15,128.07 Lakh,128.07 Lakh,delisted
+C24-100404,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,A6,45 tfsi premium plus,2024,Petrol,Auto,17K km,1,KA05,2026-05-07,2026-05-27,43.37 Lakh,43.37 Lakh,delisted
+C24-100848,Chandigarh,Cars24 Hub – Tricity (simulated),AUDI,A4,35 tdi technology,2019,DIESEL,Automatic,67K km,1st Owner,HR98,2026-11-23,2026-12-12,17.31 Lakh,16.91 Lakh,live
+C24-100326,Bengaluru,Cars24 Hub – Bengaluru (simulated),Audi,Q3,40 TFSI TECHNOLOGY,2025,Petrol,Auto,8.5K km,1st Owner,KA-01,2026-04-01,2026-04-21,34.05 Lakh,34.05 Lakh,delisted
+C24-100293,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,X5,XDRIVE30D M SPORT,2024,Diesel,Automatic,21.5K km,1,MH46,2026-03-18,2026-05-05,69.09 Lakh,67.26 Lakh,delisted
+C24-100801,New Delhi,Cars24 Hub – South Delhi (simulated),Audi,A6,45 TFSI TECHNOLOGY,2018,Petrol,Automatic,55.5K km,2nd Owner,HR-26,2026-11-09,2026-12-08,21.05 Lakh,₹20.10 lakh,delisted
+C24-100686,DELHI NCR,Cars24 Hub – South Delhi (simulated),Land-Rover,Range Rover Evoque,r-dynamic se,2019,Diesel,Auto,60K km,1,UP32,2026-09-29,2026-11-17,18.47 Lakh,18.47 Lakh,delisted
+C24-100195,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E-Class,E 350D AMG LINE,2020,Diesel,Automatic,60.5K km,1st Owner,RJ14,2026-02-03,2026-06-11,34.63 Lakh,34.63 Lakh,delisted
+C24-100009,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,Q7,45 TDI quattro,2021,Diesel,Automatic,43K km,2nd Owner,KA53,19/10/2025,2025-12-20,47.54 Lakh,47.54 Lakh,delisted
+C24-100090,DELHI NCR,Cars24 Hub – South Delhi (simulated),AUDI,Q5,45 TFSI Premium Plus,2022,Petrol,AT,27K km,1st Owner,HR51,05/12/2025,2026-01-01,38.30 Lakh,38.30 Lakh,delisted
+C24-100659,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,C-Class,C 200 Avantgarde,2016,Petrol,Automatic,201.5K km,3,UP80,2026-09-17,2026-11-11,11.56 Lakh,11.05 Lakh,delisted
+C24-100420,New Delhi,Cars24 Hub – Gurugram (simulated),BMW,2 SERIES GRAN COUPE,220D M Sport,2024,Diesel,Automatic,14K km,1st Owner,HR51,14/05/2026,2026-08-06,32.85 Lakh,32.85 Lakh,delisted
+C24-100736,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,Q7,45 Tdi Quattro,2023,DIESEL,Automatic,30K km,3rd Owner,TS-08,18/10/2026,2026-12-12,46.62 Lakh,46.62 Lakh,LIVE
+C24-100773,Delhi NCR,Cars24 Hub – South Delhi (simulated),BMW,3 Series,320d luxury line,2018,Diesel,Automatic,73K km,1,HR06,2026-10-30,2026-12-12,22.65 Lakh,22.65 Lakh,live
+C24-100002,Delhi-NCR,Cars24 Hub – South Delhi (simulated),BMW,5 Series,520D Luxury Line,2016,Diesel,Auto,69K km,2,HR98,2025-06-20,2026-01-21,17.02 Lakh,16.60 Lakh,DELISTED
+C24-100775,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,C-Class,C 200 Avantgarde,2024,PETROL,Automatic,10.5K km,1,PB01,31/10/2026,2026-12-05,40.25 Lakh,40.25 Lakh,Delisted
+C24-100179,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,i4,Edrive40,2023,Electric,Automatic,52K km,1,KA51,2026-01-23,22/03/2026,37.74 Lakh,36.08 Lakh,delisted
+C24-100561,Tricity,Cars24 Hub – Tricity (simulated),BMW,5 Series,520d Luxury Line,2017,Diesel,Automatic,78K km,1st Owner,CH01,2026-07-25,11/10/2026,21.99 Lakh,21.76 Lakh,delisted
+C24-100754,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,C-Class,C 200 AVANTGARDE,2018,Petrol,Auto,96.5K km,1,HR51,2026-10-25,2026-11-05,19.51 Lakh,19.51 Lakh,delisted
+C24-100668,MUMBAI,Cars24 Hub – Mumbai (simulated),MINI,Cooper Countryman,COOPER S JCW INSPIRED,2024,Petrol,Automatic,24.5K km,2nd Owner,MH46,2026-09-23,14/10/2026,31.91 Lakh,31.91 Lakh,delisted
+C24-100152,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,A4,40 Tfsi Premium Plus,2015,Petrol,Auto,41K km,1,KA01,2026-01-07,2026-02-10,₹11.65 lakh,₹11.65 lakh,Delisted
+C24-100525,New Delhi,Cars24 Hub – South Delhi (simulated),MERCEDES,GLE,GLE 300d 4MATIC,2017,Diesel,Automatic,131.5K km,1,HR72,2026-07-05,2026-11-27,22.00 Lakh,₹22.00 lakh,delisted
+C24-100606,New Delhi,Cars24 Hub – South Delhi (simulated),Volvo,XC40,T4 R-DESIGN,2018,Diesel,Auto,"96,000 km",2,HR29,2026-08-13,2026-10-10,₹13.00 lakh,₹12.57 lakh,delisted
+C24-100783,Bangalore,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLS,GLS 450D 4MATIC,2020,Diesel,Automatic,108K km,1st Owner,KA01,2026-11-04,2026-11-21,53.13 Lakh,52.58 Lakh,DELISTED
+C24-100704,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,35 TDI QUATTRO,2024,Diesel,Auto,20.5K km,1st Owner,KA05,05/10/2026,2026-10-27,31.60 Lakh,31.60 Lakh,delisted
+C24-100577,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes,GLS,gls 450 4matic,2025,Petrol,AT,6.5K km,1st Owner,HR26,2026-08-01,2026-08-19,102.52 Lakh,₹102.52 lakh,delisted
+C24-100171,New Delhi,Cars24 Hub – South Delhi (simulated),MERCEDES,GLE,gle 450 4matic lwb,2022,Petrol,AT,37K km,1,UP80,2026-01-18,2026-02-24,56.06 Lakh,56.06 Lakh,DELISTED
+C24-100477,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,S Class,S 350d,2025,Diesel,Automatic,"25,500 km",1,TS13,2026-06-13,2026-07-18,138.75 Lakh,138.75 Lakh,delisted
+C24-100466,DELHI NCR,Cars24 Hub – Gurugram (simulated),MINI,Cooper 3-door,Cooper S,2024,PETROL,AT,15.5K km,1st Owner,HR06,07/06/2026,2026-07-17,30.73 Lakh,29.82 Lakh,delisted
+C24-100859,MUMBAI,Cars24 Hub – Mumbai (simulated),MERCEDES,E-Class,E 220D Exclusive,2018,Diesel,Automatic,57.5K km,1st Owner,MH-12,27/11/2026,2026-12-12,₹27.42 lakh,26.96 Lakh,live
+C24-100224,HYDERABAD,Cars24 Hub – Hyderabad (simulated),BMW,X5,xDrive30d M Sport,2018,Diesel,Auto,43.5K km,1st Owner,TS13,2026-02-17,2026-03-23,36.09 Lakh,36.09 Lakh,delisted
+C24-100719,Mumbai,Cars24 Hub – Mumbai (simulated),Volvo,S60,b4 inscription,2024,Diesel,Automatic,16.5K km,1,MH46,2026-10-11,11/11/2026,32.46 Lakh,₹31.29 lakh,Delisted
+C24-100520,Delhi NCR,Cars24 Hub – South Delhi (simulated),AUDI,A6,45 tfsi premium plus,2021,Petrol,Automatic,"45,000 km",2nd Owner,HR87,2026-07-02,2026-08-09,29.12 Lakh,29.12 Lakh,delisted
+C24-100655,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,E-Class,E 220D EXCLUSIVE,2023,Diesel,Auto,35.5K km,1st Owner,TS13,16/09/2026,2026-10-26,₹46.34 lakh,₹44.99 lakh,delisted
+C24-100451,Chandigarh,Cars24 Hub – Tricity (simulated),Volvo,XC90,B6 Ultimate,2024,Petrol,AT,39.5K km,1,CH01,2026-05-29,2026-07-15,69.24 Lakh,₹69.24 lakh,Delisted
+C24-100011,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Landrover,Range Rover Evoque,Hse Dynamic,2019,Petrol,Automatic,146.5K km,2,TS09,2025-10-22,2025-12-04,18.93 Lakh,₹18.10 lakh,delisted
+C24-100025,Delhi NCR,Cars24 Hub – Gurugram (simulated),PORSCHE,Macan,t,2018,Petrol,Automatic,150.5K km,2,HR98,2025-11-01,25/12/2025,33.31 Lakh,32.88 Lakh,delisted
+C24-100101,Delhi NCR,Cars24 Hub – South Delhi (simulated),BMW,X5,Xdrive30D M Sport,2022,Diesel,Auto,30.5K km,1,UP80,2025-12-12,2025-12-31,59.78 Lakh,59.78 Lakh,delisted
+C24-100787,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,7 Series,730LD,2021,DIESEL,Auto,35K km,1,AP09,2026-11-06,2026-12-05,87.53 Lakh,₹87.53 lakh,delisted
+C24-100005,DELHI NCR,Cars24 Hub – Gurugram (simulated),VOLVO,S90,b5 ultimate,2016,Petrol,Auto,"1,53,500 km",1,HR51,2025-09-20,2025-12-22,17.82 Lakh,17.45 Lakh,Delisted
+C24-100792,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes Benz,GLE,GLE 300D 4MATIC,2018,DIESEL,Automatic,119K km,1st Owner,MH14,2026-11-07,2026-12-12,32.07 Lakh,32.07 Lakh,live
+C24-100271,Bengaluru,Cars24 Hub – Bengaluru (simulated),Audi,A6,45 Tfsi Technology,2020,Petrol,Auto,56.5K km,1,KA01,2026-03-09,2026-04-10,29.33 Lakh,29.33 Lakh,delisted
+C24-100075,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,35 TDI QUATTRO,2019,Diesel,Auto,"91,500 km",1st Owner,KA53,2025-11-25,2025-12-15,18.89 Lakh,18.89 Lakh,delisted
+C24-100710,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,C-Class,C 200 AVANTGARDE,2023,Petrol,Automatic,22K km,2,KA02,2026-10-09,30/10/2026,33.56 Lakh,33.56 Lakh,delisted
+C24-100264,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),PORSCHE,Macan,T,2020,Petrol,AT,105.5K km,2nd Owner,CH04,2026-03-07,2026-06-25,40.80 Lakh,39.43 Lakh,delisted
+C24-100146,Delhi NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,6 Series GT,630I M Sport,2022,Petrol,Automatic,34K km,1,MH46,2026-01-03,2026-01-27,39.18 Lakh,38.66 Lakh,DELISTED
+C24-100851,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,6 Series GT,630I M SPORT,2021,Petrol,Automatic,45.5K km,2,KA53,24/11/2026,2026-12-12,34.55 Lakh,32.92 Lakh,live
+C24-100258,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,GLS,GLS 450 4MATIC,2021,Petrol,Auto,48.5K km,3rd Owner,MH04,2026-03-04,31/03/2026,58.34 Lakh,56.15 Lakh,delisted
+C24-100295,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,i4,Edrive40,2022,Electric,Automatic,33.5K km,2nd Owner,KA05,2026-03-18,2026-05-20,30.75 Lakh,30.75 Lakh,delisted
+C24-100047,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,C-Class,C 200 Avantgarde,2023,Petrol,Automatic,19.5K km,1st Owner,TS09,2025-11-14,2025-12-09,39.31 Lakh,39.31 Lakh,delisted
+C24-100169,MUMBAI,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series,320D LUXURY LINE,2021,DIESEL,AT,60K km,1,MH04,2026-01-17,22/02/2026,₹34.53 lakh,34.53 Lakh,delisted
+C24-100767,Delhi NCR,Cars24 Hub – South Delhi (simulated),Landrover,Range Rover Evoque,HSE DYNAMIC,2022,PETROL,Auto,53.5K km,1,HR72,28/10/2026,2026-11-13,33.31 Lakh,33.31 Lakh,delisted
+C24-100144,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q7,45 tdi quattro,2020,Diesel,Auto,62.5K km,1,MH03,2026-01-02,2026-02-15,₹36.78 lakh,36.78 Lakh,Delisted
+C24-100432,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),VOLVO,XC60,d5 inscription,2023,Diesel,Automatic,41.5K km,2,CH-01,20/05/2026,2026-07-07,₹39.95 lakh,39.95 Lakh,delisted
+C24-100835,Delhi-NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,A-Class Limousine,A 200,2022,PETROL,Auto,64.5K km,1,HR51,2026-11-18,2026-12-12,25.13 Lakh,25.13 Lakh,live
+C24-100419,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLE,GLE 300D 4MATIC,2022,Diesel,Automatic,40.5K km,1,KA51,2026-05-14,2026-06-15,₹57.34 lakh,57.34 Lakh,delisted
+C24-100814,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,35 TDI quattro,2019,Diesel,AT,70K km,1,KA51,2026-11-13,2026-12-07,16.95 Lakh,16.95 Lakh,delisted
+C24-100161,Delhi NCR,Cars24 Hub – South Delhi (simulated),Bmw,X3,XDRIVE20D LUXURY LINE,2023,Diesel,Auto,54.5K km,1st Owner,UP14,2026-01-10,2026-02-10,45.49 Lakh,₹45.49 lakh,Delisted
+C24-100635,Mumbai,Cars24 Hub – Mumbai (simulated),BMW,X3,XDRIVE30I M SPORT,2021,Petrol,Automatic,38.5K km,1st Owner,MH43,2026-09-02,2026-09-25,36.86 Lakh,36.05 Lakh,Delisted
+C24-100615,DELHI NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,C-CLASS,c 300d amg line,2024,Diesel,Auto,16K km,1,HR87,2026-08-22,13/09/2026,40.74 Lakh,39.55 Lakh,delisted
+C24-100026,Tricity,Cars24 Hub – Tricity (simulated),Audi,Q7,55 Tfsi Technology,2023,Petrol,AT,14.5K km,1st Owner,CH04,04/11/2025,03/12/2025,58.87 Lakh,57.64 Lakh,delisted
+C24-100832,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,Q3,40 TFSI Premium Plus,2024,PETROL,Auto,15K km,1,TS09,2026-11-17,2026-12-12,31.88 Lakh,31.88 Lakh,live
+C24-100584,Bengaluru,Cars24 Hub – Bengaluru (simulated),Audi,Q3,40 TFSI PREMIUM PLUS,2024,Petrol,AT,22.5K km,1,KA05,2026-08-04,14/08/2026,29.75 Lakh,29.75 Lakh,Delisted
+C24-100084,Mumbai ,Cars24 Hub – Mumbai (simulated),Audi,A4,40 Tfsi Premium Plus,2024,Petrol,Auto,7.5K km,1st Owner,MH01,2025-12-01,2026-02-25,37.01 Lakh,35.94 Lakh,delisted
+C24-100699,New Delhi,Cars24 Hub – Gurugram (simulated),MINI,Cooper Countryman,COOPER S JCW INSPIRED,2024,Petrol,Automatic,13K km,1st Owner,UP80,2026-10-03,2026-10-29,33.45 Lakh,33.45 Lakh,Delisted
+C24-100416,Mumbai ,Cars24 Hub – Mumbai (simulated),AUDI,A6,45 TFSI Technology,2021,Petrol,Automatic,101K km,1st Owner,MH43,2026-05-12,2026-06-15,27.55 Lakh,27.10 Lakh,delisted
+C24-100694,Delhi NCR,Cars24 Hub – South Delhi (simulated),Volvo,XC40,B4 Ultimate,2024,Petrol,Auto,18.5K km,1,UP14,01/10/2026,2026-10-21,33.46 Lakh,₹33.46 lakh,delisted
+C24-100108,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,Q5,45 tfsi technology,2019,Petrol,AT,78K km,1,UP-16,2025-12-15,2026-01-23,27.15 Lakh,27.15 Lakh,Delisted
+C24-100647,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes,GLA,GLA 200,2021,Petrol,Automatic,"93,000 km",2nd Owner,HR87,2026-09-13,2026-10-21,22.07 Lakh,₹21.69 lakh,delisted
+C24-100124,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,I4,edrive35 m sport,2022,Electric,Automatic,8.5K km,2,UP80,2025-12-25,2026-03-14,33.22 Lakh,32.24 Lakh,delisted
+C24-100021,Delhi-NCR,Cars24 Hub – Gurugram (simulated),PORSCHE,Macan,BASE,2019,Petrol,Automatic,87.5K km,1,TN09,30/10/2025,13/03/2026,₹45.64 lakh,₹43.57 lakh,delisted
+C24-100711,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Audi,Q7,55 TFSI TECHNOLOGY,2021,Petrol,Auto,30.5K km,2,HR98,2026-10-09,2026-10-24,40.02 Lakh,40.02 Lakh,delisted
+C24-100243,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series,330i M Sport,2021,Petrol,Auto,65.5K km,1,MH46,25/02/2026,2026-05-08,36.58 Lakh,35.67 Lakh,Delisted
+C24-100384,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Mini,Cooper 3 door,COOPER S JCW INSPIRED,2022,Petrol,Automatic,37K km,1st Owner,CH04,2026-04-25,2026-05-30,23.54 Lakh,23.54 Lakh,Delisted
+C24-100280,Bengaluru,Cars24 Hub – Bengaluru (simulated),BMW,5 Series,520d Luxury Line,2022,Diesel,Auto,55.5K km,2,KA01,14/03/2026,2026-04-01,37.33 Lakh,37.33 Lakh,delisted
+C24-100221,DELHI NCR,Cars24 Hub – Gurugram (simulated),BMW,X1,sdrive18d m sport,2024,Diesel,Auto,20.5K km,1st Owner,HR87,2026-02-15,2026-03-03,₹33.49 lakh,₹33.49 lakh,DELISTED
+C24-100441,Delhi NCR,Cars24 Hub – South Delhi (simulated),AUDI,A6,45 TFSI Premium Plus,2025,Petrol,Auto,12K km,1,HR26,25/05/2026,2026-07-08,51.37 Lakh,₹51.37 lakh,Delisted
+C24-100379,New Delhi,Cars24 Hub – South Delhi (simulated),MERCEDES,GLC,GLC 220D 4MATIC,2023,Diesel,Automatic,58.5K km,1,UP32,2026-04-23,22/05/2026,47.16 Lakh,47.16 Lakh,delisted
+C24-100781,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLS,GLS 450 4MATIC,2022,PETROL,Automatic,53.5K km,1,KA51,04/11/2026,2026-12-04,74.59 Lakh,70.88 Lakh,delisted
+C24-100289,MUMBAI,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series,320D LUXURY LINE,2023,Diesel,Automatic,43K km,1,MH43,2026-03-17,2026-04-22,46.89 Lakh,₹45.72 lakh,Delisted
+C24-100594,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes Benz,GLC,Glc 220D 4Matic,2017,Diesel,Auto,93.5K km,1,MH03,2026-08-08,2026-09-05,23.04 Lakh,23.04 Lakh,delisted
+C24-100825,DELHI NCR,Cars24 Hub – Gurugram (simulated),AUDI,A4,35 TDI TECHNOLOGY,2020,Diesel,Auto,66.5K km,2nd Owner,HR29,2026-11-15,05/12/2026,18.08 Lakh,18.08 Lakh,delisted
+C24-100759,Delhi NCR,Cars24 Hub – South Delhi (simulated),Bmw,X7,xdrive40i m sport,2024,Petrol,Automatic,26.5K km,1st Owner,HR87,26/10/2026,2026-11-28,93.27 Lakh,91.43 Lakh,delisted
+C24-100114,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes,GLC,glc 220d 4matic,2020,Diesel,Auto,58K km,1,KA04,2025-12-19,2026-01-19,37.82 Lakh,37.82 Lakh,DELISTED
+C24-100786,Hyd,Cars24 Hub – Hyderabad (simulated),MERCEDES,GLC,Glc 300 4Matic,2021,Petrol,Auto,57.5K km,1st Owner,TS13,2026-11-06,2026-11-25,36.48 Lakh,36.48 Lakh,delisted
+C24-100836,New Delhi,Cars24 Hub – South Delhi (simulated),Bmw,2 Series Gran Coupe,218i m sport,2024,Petrol,Automatic,18.5K km,1st Owner,HR72,2026-11-18,2026-12-12,31.55 Lakh,31.55 Lakh,live
+C24-100876,BANGALORE,Cars24 Hub – Bengaluru (simulated),Porsche,Macan,Base,2024,Petrol,Automatic,"31,500 km",1,KA51,2026-12-06,2026-12-12,70.57 Lakh,₹70.57 lakh,live
+C24-100691,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,A6,45 Tfsi Technology,2025,PETROL,Automatic,"10,500 km",1st Owner,GJ01,30/09/2026,2026-11-23,48.94 Lakh,48.94 Lakh,DELISTED
+C24-100168,DELHI NCR,Cars24 Hub – Gurugram (simulated),Porsche,Macan,s,2023,Petrol,Auto,25K km,1,HR06,2026-01-17,2026-02-12,63.35 Lakh,₹63.35 lakh,DELISTED
+C24-100308,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Audi,Q7,45 Tdi Quattro,2024,Diesel,Automatic,8.5K km,1,TS-10,2026-03-23,2026-05-05,59.61 Lakh,58.05 Lakh,DELISTED
+C24-100260,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mini,COOPER COUNTRYMAN,Cooper D,2020,Diesel,Auto,31K km,2,KA-01,05/03/2026,2026-04-04,21.74 Lakh,20.84 Lakh,delisted
+C24-100869,MUMBAI,Cars24 Hub – Mumbai (simulated),LAND ROVER,Range Rover Evoque,se,2021,Petrol,Auto,94.5K km,1,MH14,2026-12-04,2026-12-12,₹28.05 lakh,28.05 Lakh,LIVE
+C24-100444,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes-Benz,GLA,AMG GLA 35,2025,Petrol,Auto,7K km,1,PY01,2026-05-27,2026-06-22,₹38.41 lakh,₹38.41 lakh,delisted
+C24-100160,Bengaluru,Cars24 Hub – Bengaluru (simulated),Land-Rover,DEFENDER,90 HSE,2022,Diesel,Auto,"49,000 km",1st Owner,KA05,2026-01-09,2026-02-24,50.07 Lakh,47.82 Lakh,delisted
+C24-100660,Hyd,Cars24 Hub – Hyderabad (simulated),Audi,Q7,55 TFSI TECHNOLOGY,2016,Petrol,Auto,154K km,1,TS13,2026-09-17,2026-11-15,19.44 Lakh,₹18.80 lakh,DELISTED
+C24-100761,Hyd,Cars24 Hub – Hyderabad (simulated),Volvo,S90,D4 Inscription,2023,Diesel,Automatic,19.5K km,1,TN09,27/10/2026,2026-12-07,40.29 Lakh,40.29 Lakh,delisted
+C24-100261,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q7,45 Tdi Quattro,2022,Diesel,Automatic,47K km,1,MH-14,2026-03-06,2026-04-02,46.35 Lakh,46.35 Lakh,Delisted
+C24-100616,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,X1,SDRIVE20D XLINE,2022,Diesel,Auto,68.5K km,1,HR87,23/08/2026,14/09/2026,26.39 Lakh,₹25.81 lakh,delisted
+C24-100163,Delhi NCR,Cars24 Hub – South Delhi (simulated),PORSCHE,Cayenne,PLATINUM EDITION,2020,Petrol,Automatic,0 km,1,UP14,14/01/2026,08/03/2026,68.97 Lakh,68.97 Lakh,delisted
+C24-100790,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,2 Series Gran Coupe,220D M Sport,2024,Diesel,Automatic,10K km,1,MH14,2026-11-07,2026-11-30,31.53 Lakh,₹31.53 lakh,Delisted
+C24-100834,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Land-Rover,Discovery Sport,Hse,2019,DIESEL,Automatic,109K km,1st Owner,TS09,2026-11-17,2026-12-12,18.47 Lakh,₹18.47 lakh,live
+C24-100641,Hyd,Cars24 Hub – Hyderabad (simulated),VOLVO,S90,B5 Ultimate,2017,Petrol,Automatic,132.5K km,1st Owner,TS08,2026-09-08,09/12/2026,17.37 Lakh,17.37 Lakh,Delisted
+C24-100074,New Delhi,Cars24 Hub – South Delhi (simulated),Landrover,Range Rover Velar,R-DYNAMIC S,2022,Petrol,Auto,40.5K km,1,HR72,2025-11-25,29/12/2025,47.77 Lakh,46.39 Lakh,DELISTED
+C24-100557,MUMBAI,Cars24 Hub – Mumbai (simulated),LAND ROVER,Range Rover Velar,r-dynamic s,2024,PETROL,Automatic,27.5K km,1st Owner,MH12,22/07/2026,2026-08-14,55.96 Lakh,₹55.96 lakh,delisted
+C24-100410,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,A4,35 tdi technology,2024,Diesel,Auto,"24,500 km",1st Owner,TS07,10/05/2026,11/06/2026,30.26 Lakh,₹30.26 lakh,delisted
+C24-100058,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,E-Class,E 200 Exclusive,2021,Petrol,Automatic,27K km,1,HR06,2025-11-20,03/02/2026,43.78 Lakh,₹43.78 lakh,delisted
+C24-100254,DELHI NCR,Cars24 Hub – Gurugram (simulated),Bmw,X1,sdrive18i xline,2024,Petrol,Automatic,13.5K km,1,HR26,02/03/2026,2026-03-21,₹35.54 lakh,35.54 Lakh,delisted
+C24-100757,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,e-tron,50 quattro,2022,Electric,Auto,22.5K km,1st Owner,KA03,2026-10-26,17/11/2026,50.08 Lakh,50.08 Lakh,Delisted
+C24-100452,Delhi-NCR,Cars24 Hub – South Delhi (simulated),BMW,X1,sdrive18i xline,2024,Petrol,Auto,11K km,1,PB65,29/05/2026,05/07/2026,32.95 Lakh,32.95 Lakh,DELISTED
+C24-100378,Tricity,Cars24 Hub – Tricity (simulated),Mercedes Benz,A-Class Limousine,amg a 35 4matic,2022,Petrol,Automatic,51K km,1,CH01,22/04/2026,2026-06-01,₹24.96 lakh,23.88 Lakh,delisted
+C24-100881,Mumbai ,Cars24 Hub – Mumbai (simulated),MERCEDES,E-Class,e 200 exclusive,2019,Petrol,Automatic,0 km,1st Owner,MH04,2026-12-08,12/12/2026,31.46 Lakh,31.46 Lakh,Live
+C24-100821,Bengaluru,Cars24 Hub – Bengaluru (simulated),Audi,A6,45 TFSI TECHNOLOGY,2017,PETROL,Automatic,112K km,1,KA01,2026-11-15,2026-12-08,17.11 Lakh,17.11 Lakh,delisted
+C24-100489,Tricity,Cars24 Hub – Tricity (simulated),Audi,Q3,40 TFSI Premium Plus,2020,Petrol,Automatic,128K km,1st Owner,CH04,20/06/2026,2026-08-25,16.36 Lakh,16.10 Lakh,delisted
+C24-100572,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,E-Class,E 220d Exclusive,2022,Diesel,AT,18K km,2,KA05,2026-07-30,2026-08-22,41.02 Lakh,41.02 Lakh,delisted
+C24-100760,BANGALORE,Cars24 Hub – Bengaluru (simulated),Audi,A6,45 tfsi premium plus,2023,Petrol,Auto,25.5K km,1st Owner,KA03,27/10/2026,2026-11-25,39.17 Lakh,39.17 Lakh,delisted
+C24-100134,BANGALORE,Cars24 Hub – Bengaluru (simulated),MERCEDES,A-CLASS LIMOUSINE,Amg A 35 4Matic,2021,PETROL,Automatic,44.5K km,2nd Owner,KA51,2025-12-29,28/01/2026,23.78 Lakh,23.78 Lakh,delisted
+C24-100189,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Audi,A6,45 Tfsi Premium Plus,2017,PETROL,Automatic,60K km,1st Owner,CH04,30/01/2026,2026-04-06,19.57 Lakh,19.57 Lakh,delisted
+C24-100763,BANGALORE,Cars24 Hub – Bengaluru (simulated),Volvo,S60,B4 INSCRIPTION,2022,Petrol,Auto,26K km,1st Owner,UP32,2026-10-27,2026-12-12,25.82 Lakh,25.82 Lakh,LIVE
+C24-100445,Mumbai,Cars24 Hub – Mumbai (simulated),Audi,Q8,55 Tfsi Quattro,2021,PETROL,Auto,44K km,2,MH14,2026-05-27,2026-07-02,52.57 Lakh,50.45 Lakh,delisted
+C24-100300,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,A Class Limousine,A 200,2021,Petrol,Automatic,114.5K km,1,MH02,2026-03-20,2026-05-11,20.19 Lakh,20.19 Lakh,delisted
+C24-100042,DELHI NCR,Cars24 Hub – Gurugram (simulated),VOLVO,XC90,D5 Inscription,2024,DIESEL,AT,6K km,1st Owner,HR-51,2025-11-13,2025-12-26,79.21 Lakh,₹76.47 lakh,delisted
+C24-100817,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Volvo,S90,d4 inscription,2017,Diesel,Auto,67K km,1st Owner,TS10,2026-11-13,2026-12-12,20.39 Lakh,₹19.76 lakh,LIVE
+C24-100045,Bangalore,Cars24 Hub – Bengaluru (simulated),Mini,Cooper 3 door,Cooper S Jcw Inspired,2018,Petrol,Auto,131.5K km,1st Owner,KA05,2025-11-13,2026-01-24,15.22 Lakh,14.91 Lakh,DELISTED
+C24-100543,Delhi NCR,Cars24 Hub – Gurugram (simulated),Audi,Q7,45 Tdi Quattro,2022,Diesel,AT,36K km,2nd Owner,HR72,2026-07-15,11/08/2026,₹44.16 lakh,44.16 Lakh,Delisted
+C24-100484,Bangalore,Cars24 Hub – Bengaluru (simulated),Volvo,XC40,B4 ULTIMATE,2023,Petrol,Auto,"22,000 km",1st Owner,KA01,2026-06-15,2026-07-10,30.71 Lakh,30.71 Lakh,delisted
+C24-100057,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,C-Class,C 300D AMG LINE,2021,Diesel,Automatic,29.5K km,2,KA53,2025-11-19,2026-01-03,₹30.93 lakh,₹30.47 lakh,delisted
+C24-100778,New Delhi,Cars24 Hub – Gurugram (simulated),Landrover,Range Rover Velar,R-DYNAMIC S,2022,Petrol,Automatic,30K km,1st Owner,HR87,2026-11-02,2026-12-06,42.21 Lakh,₹42.21 lakh,delisted
+C24-100806,New Delhi,Cars24 Hub – South Delhi (simulated),Bmw,3 Series Gran Limousine,330Li Luxury Line,2022,Petrol,Automatic,28.5K km,1,UP16,2026-11-11,28/11/2026,34.77 Lakh,34.77 Lakh,delisted
+C24-100389,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,3 Series Gran Limousine,330li luxury line,2022,Petrol,Automatic,17K km,2,HR29,2026-04-28,08/06/2026,32.56 Lakh,31.50 Lakh,delisted
+C24-100129,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,GLA,GLA 220d 4MATIC,2021,Diesel,Automatic,40.5K km,2nd Owner,KA05,2025-12-28,21/01/2026,26.57 Lakh,26.57 Lakh,delisted
+C24-100450,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A4,35 TDI Technology,2020,Diesel,Auto,172.5K km,1,MH14,29/05/2026,2026-07-12,16.77 Lakh,16.77 Lakh,delisted
+C24-100339,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,A-Class Limousine,A 200d,2023,Diesel,Auto,45.5K km,1st Owner,UP80,2026-04-06,2026-05-11,29.21 Lakh,29.21 Lakh,delisted
+C24-100553,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,GLS,gls 450d 4matic,2021,Diesel,Auto,85K km,1st Owner,TS-09,2026-07-19,2026-09-05,64.00 Lakh,64.00 Lakh,Delisted
+C24-100397,Bangalore,Cars24 Hub – Bengaluru (simulated),Audi,A4,40 TFSI TECHNOLOGY,2018,Petrol,Automatic,59K km,1st Owner,KA04,2026-05-01,2026-05-14,15.93 Lakh,15.93 Lakh,delisted
+C24-100400,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes,E Class,e 350d amg line,2024,Diesel,Automatic,22K km,1st Owner,MH04,03/05/2026,2026-06-04,55.45 Lakh,54.82 Lakh,delisted
+C24-100595,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Volvo,XC90,B6 ULTIMATE,2018,Petrol,AT,114.5K km,1st Owner,HR29,2026-08-09,2026-10-30,30.70 Lakh,₹30.03 lakh,delisted
+C24-100036,Hyderabad,Cars24 Hub – Hyderabad (simulated),Audi,A6,45 Tfsi Premium Plus,2021,Petrol,Automatic,74.5K km,1,GJ01,2025-11-10,2025-12-17,32.10 Lakh,31.55 Lakh,DELISTED
+C24-100123,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes,E-Class,E 350d AMG Line,2023,Diesel,Auto,24K km,1st Owner,KA04,25/12/2025,2026-02-04,56.07 Lakh,54.24 Lakh,DELISTED
+C24-100044,MUMBAI,Cars24 Hub – Mumbai (simulated),Jaguar,XE,S,2019,Petrol,Automatic,48K km,1,MH04,2025-11-13,2026-01-11,17.57 Lakh,17.57 Lakh,DELISTED
+C24-100750,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,3 Series,320D LUXURY LINE,2019,Diesel,Automatic,87.5K km,1,MH12,24/10/2026,2026-11-19,29.16 Lakh,₹29.16 lakh,Delisted
+C24-100703,DELHI NCR,Cars24 Hub – Gurugram (simulated),Audi,A4,40 Tfsi Technology,2022,Petrol,Automatic,76K km,1st Owner,UP32,2026-10-04,2026-10-16,24.63 Lakh,24.63 Lakh,delisted
+C24-100330,DELHI NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,GLE,gle 300d 4matic,2022,Diesel,Automatic,35K km,1st Owner,HR87,02/04/2026,2026-05-02,56.62 Lakh,56.62 Lakh,delisted
+C24-100355,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLC,Glc 220D 4Matic,2022,Diesel,Auto,32K km,1,KA53,13/04/2026,30/04/2026,43.08 Lakh,43.08 Lakh,delisted
+C24-100205,Bangalore,Cars24 Hub – Bengaluru (simulated),JAGUAR,XF,R-Dynamic SE,2024,PETROL,Auto,21.5K km,1,KA05,2026-02-10,2026-03-16,48.05 Lakh,48.05 Lakh,delisted
+C24-100843,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),AUDI,Q3,35 TDI QUATTRO,2020,Diesel,Automatic,81.5K km,2,GJ-05,2026-11-20,2026-12-12,16.84 Lakh,₹16.84 lakh,LIVE
+C24-100403,Delhi-NCR,Cars24 Hub – South Delhi (simulated),BMW,3 Series Gran Limousine,330Li Luxury Line,2022,Petrol,Auto,40K km,1st Owner,DL12,2026-05-05,2026-05-24,₹33.49 lakh,33.49 Lakh,Delisted
+C24-100326,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q3,40 Tfsi Technology,2025,Petrol,Automatic,8.5K km,1st Owner,KA01,2026-04-01,21/04/2026,34.05 Lakh,34.05 Lakh,delisted
+C24-100150,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Mercedes-Benz,S-Class,S 450 4MATIC,2023,Petrol,Auto,27.5K km,2nd Owner,HR51,2026-01-05,2026-01-28,104.04 Lakh,104.04 Lakh,delisted
+C24-100334,New Delhi,Cars24 Hub – Gurugram (simulated),BMW,2 Series Gran Coupe,218i m sport,2021,Petrol,Automatic,65.5K km,1,UP32,2026-04-05,2026-05-05,21.77 Lakh,21.77 Lakh,delisted
+C24-100625,Delhi NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q8,Celebration,2024,Petrol,Auto,59.5K km,1st Owner,HR06,2026-08-29,16/10/2026,₹78.41 lakh,₹76.97 lakh,DELISTED
+C24-100282,Hyd,Cars24 Hub – Hyderabad (simulated),Bmw,X5,XDRIVE30D M SPORT,2022,DIESEL,Automatic,24.5K km,1,TS09,2026-03-15,2026-04-13,54.86 Lakh,54.86 Lakh,DELISTED
+C24-100480,Tricity,Cars24 Hub – Tricity (simulated),Porsche,Cayenne,Base,2022,Petrol,Auto,38K km,1,CH01,2026-06-14,2026-07-18,81.29 Lakh,77.80 Lakh,delisted
+C24-100139,New Delhi,Cars24 Hub – South Delhi (simulated),LAND ROVER,Range Rover Evoque,SE,2020,Petrol,Auto,26.5K km,1,HR06,2026-01-01,2026-02-14,25.59 Lakh,25.59 Lakh,Delisted
+C24-100320,Tricity,Cars24 Hub – Tricity (simulated),Mercedes-Benz,GLS,GLS 450d 4MATIC,2019,Diesel,Auto,50K km,2,CH04,2026-03-27,2026-04-26,48.86 Lakh,48.86 Lakh,delisted
+C24-100738,Delhi NCR,Cars24 Hub – South Delhi (simulated),MERCEDES,GLE,gle 300d 4matic,2016,Diesel,Automatic,191K km,3,DL4C,2026-10-19,12/12/2026,16.26 Lakh,16.26 Lakh,live
+C24-100596,Bangalore,Cars24 Hub – Bengaluru (simulated),Mini,Cooper 3-door,cooper s,2017,Petrol,Automatic,"71,000 km",1,AP09,2026-08-09,2026-09-03,12.96 Lakh,12.82 Lakh,delisted
+C24-100533,Hyd,Cars24 Hub – Hyderabad (simulated),Mercedes,C-Class,C 200 AVANTGARDE,2024,PETROL,Auto,22K km,1,TS08,2026-07-09,2026-09-08,41.75 Lakh,41.75 Lakh,delisted
+C24-100673,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes,C Class,C 220D Progressive,2016,Diesel,AT,78.5K km,1,CH04,2026-09-25,2026-11-05,15.78 Lakh,15.13 Lakh,delisted
+C24-100062,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Jaguar,XE,S,2021,PETROL,Auto,"67,500 km",2,HR98,20/11/2025,2026-01-30,20.13 Lakh,20.13 Lakh,delisted
+C24-100562,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes Benz,GLA,Gla 220D 4Matic,2020,Diesel,AT,53K km,3,GJ01,2026-07-25,2026-09-07,20.25 Lakh,19.69 Lakh,delisted
+C24-100236,Delhi-NCR,Cars24 Hub – South Delhi (simulated),JAGUAR,XE,SE,2025,PETROL,Auto,14K km,2nd Owner,HR51,2026-02-22,2026-06-16,33.39 Lakh,33.39 Lakh,delisted
+C24-100472,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Audi,Q7,45 TDI QUATTRO,2024,Diesel,AT,16.5K km,1,TS10,2026-06-09,2026-07-12,60.72 Lakh,60.72 Lakh,delisted
+C24-100495,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes,GLE,GLE 300d 4MATIC,2021,Diesel,Auto,41K km,2,KA03,2026-06-23,2026-08-10,47.62 Lakh,45.69 Lakh,DELISTED
+C24-100420,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,2 Series Gran Coupe,220D M Sport,2024,Diesel,Auto,14K km,1,HR51,2026-05-14,2026-08-06,32.85 Lakh,32.85 Lakh,DELISTED
+C24-100764,New Delhi,Cars24 Hub – Gurugram (simulated),B.M.W.,3 SERIES GRAN LIMOUSINE,330li m sport,2022,Petrol,Auto,"30,000 km",1st Owner,HR29,2026-10-28,09/11/2026,₹33.64 lakh,33.64 Lakh,Delisted
+C24-100196,HYDERABAD,Cars24 Hub – Hyderabad (simulated),MERCEDES,C-Class,C 200 Avantgarde,2020,PETROL,Auto,89.5K km,2,TN01,2026-02-04,2026-03-03,22.29 Lakh,22.29 Lakh,delisted
+C24-100509,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,X1,sDrive20d xLine,2024,Diesel,Automatic,18.5K km,1,HR72,2026-06-27,2026-07-25,34.08 Lakh,32.59 Lakh,delisted
+C24-100503,Mumbai ,Cars24 Hub – Mumbai (simulated),JAGUAR,XF,Prestige 2.0 Diesel,2021,Diesel,Auto,39K km,1,MH43,2026-06-26,2026-07-21,₹29.73 lakh,29.73 Lakh,delisted
+C24-100371,DELHI NCR,Cars24 Hub – South Delhi (simulated),Jaguar,XE,S,2023,Petrol,Automatic,78.5K km,2,HR87,2026-04-20,2026-06-04,22.83 Lakh,22.83 Lakh,DELISTED
+C24-100755,Bangalore,Cars24 Hub – Bengaluru (simulated),B.M.W.,X1,Sdrive18I Xline,2023,Petrol,Automatic,21.5K km,1,KA04,2026-10-25,2026-11-07,29.81 Lakh,29.81 Lakh,delisted
+C24-100709,Bangalore,Cars24 Hub – Bengaluru (simulated),AUDI,Q7,55 TFSI Technology,2021,Petrol,Automatic,79.5K km,1st Owner,KA-53,2026-10-08,2026-11-01,40.74 Lakh,40.74 Lakh,DELISTED
+C24-100159,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,EQA,Eqa 250+,2024,Electric,AT,21.5K km,2,MH02,2026-01-09,01/03/2026,₹37.07 lakh,37.07 Lakh,delisted
+C24-100212,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,C-Class,C 300d AMG Line,2021,Diesel,Auto,41K km,1,MH02,2026-02-11,2026-03-25,29.43 Lakh,29.43 Lakh,delisted
+C24-100733,Mumbai ,Cars24 Hub – Mumbai (simulated),BMW,X3,xdrive20d luxury line,2023,Diesel,AT,41K km,1,MH03,2026-10-17,2026-10-24,46.14 Lakh,₹44.04 lakh,delisted
+C24-100319,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,GLE,Gle 450 4Matic Lwb,2020,Petrol,Auto,63K km,1,TS07,27/03/2026,2026-05-25,44.72 Lakh,43.80 Lakh,delisted
+C24-100864,Mumbai ,Cars24 Hub – Mumbai (simulated),Land-Rover,Range Rover Velar,Dynamic Hse,2023,Diesel,Automatic,33.5K km,1,MH04,2026-11-30,2026-12-12,49.11 Lakh,49.11 Lakh,live
+C24-100862,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes,A-Class Limousine,amg a 35 4matic,2022,Petrol,Auto,"43,000 km",1,MH12,2026-11-28,2026-12-12,25.29 Lakh,24.58 Lakh,LIVE
+C24-100863,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,A6,35 Tdi Matrix,2023,Diesel,Automatic,35K km,2,GJ01,30/11/2026,2026-12-12,₹35.09 lakh,35.09 Lakh,Live
+C24-100833,DELHI NCR,Cars24 Hub – Gurugram (simulated),BMW,5 Series,530Li M Sport,2025,Petrol,AT,20K km,1,HR06,2026-11-17,2026-12-12,57.50 Lakh,56.12 Lakh,live
+C24-100605,DELHI NCR,Cars24 Hub – South Delhi (simulated),Land Rover,Discovery Sport,r-dynamic se,2018,Diesel,Auto,"55,000 km",3,HR87,2026-08-12,22/10/2026,₹14.27 lakh,13.94 Lakh,delisted
+C24-100104,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes Benz,GLA,GLA 200,2018,Petrol,Auto,49K km,1,HR06,14/12/2025,2026-01-10,19.33 Lakh,19.33 Lakh,delisted
+C24-100270,Delhi-NCR,Cars24 Hub – South Delhi (simulated),Mercedes,E-Class,E 200 EXCLUSIVE,2022,PETROL,Auto,86K km,3,HR-29,2026-03-09,2026-04-21,36.77 Lakh,₹36.77 lakh,DELISTED
+C24-100449,Bengaluru,Cars24 Hub – Bengaluru (simulated),MERCEDES,C-CLASS,C 200 Avantgarde,2024,Petrol,Auto,34K km,1,KA05,2026-05-29,20/06/2026,39.57 Lakh,38.17 Lakh,DELISTED
+C24-100571,BANGALORE,Cars24 Hub – Bengaluru (simulated),Jaguar,F-Pace,PRESTIGE 2.0 DIESEL,2022,Diesel,Auto,17K km,1,KA-02,2026-07-30,14/08/2026,37.20 Lakh,37.20 Lakh,delisted
+C24-100732,Chandigarh,Cars24 Hub – Tricity (simulated),Bmw,3 Series,M340I Xdrive,2021,Petrol,AT,127K km,2nd Owner,HR06,2026-10-17,2026-11-18,29.09 Lakh,₹29.09 lakh,delisted
+C24-100873,Delhi NCR,Cars24 Hub – South Delhi (simulated),Mercedes-Benz,C-Class,c 300d amg line,2020,Diesel,Auto,"67,000 km",3+,HR72,2026-12-05,12/12/2026,22.19 Lakh,21.78 Lakh,live
+C24-100149,Hyderabad,Cars24 Hub – Hyderabad (simulated),Jaguar,XE,S,2025,Diesel,Auto,25K km,1st Owner,PY01,05/01/2026,2026-05-03,33.58 Lakh,33.58 Lakh,Delisted
+C24-100351,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,C-Class,C 200 Avantgarde,2021,Petrol,Auto,31K km,1st Owner,KA51,2026-04-11,28/04/2026,₹29.46 lakh,28.80 Lakh,delisted
+C24-100054,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes,GLC,glc 220d 4matic,2021,Diesel,Auto,24K km,1st Owner,GJ01,2025-11-19,18/12/2025,41.32 Lakh,41.32 Lakh,delisted
+C24-100564,Mumbai,Cars24 Hub – Mumbai (simulated),Land-Rover,Range Rover Velar,r-dynamic s,2021,Diesel,Auto,57K km,1st Owner,MH02,2026-07-27,02/09/2026,₹36.30 lakh,₹36.30 lakh,DELISTED
+C24-100181,Mumbai ,Cars24 Hub – Mumbai (simulated),VOLVO,XC60,B5 ULTIMATE,2020,Petrol,Automatic,42.5K km,1,MH02,2026-01-26,19/02/2026,31.56 Lakh,31.56 Lakh,DELISTED
+C24-100496,Chandigarh,Cars24 Hub – Tricity (simulated),Mercedes,GLA,Gla 200,2025,Petrol,Auto,9.5K km,1,CH04,23/06/2026,2026-07-22,₹37.88 lakh,37.88 Lakh,delisted
+C24-100383,New Delhi,Cars24 Hub – South Delhi (simulated),AUDI,Q7,45 TDI QUATTRO,2023,Diesel,Automatic,27.5K km,1st Owner,HR98,2026-04-25,2026-06-04,52.47 Lakh,52.47 Lakh,delisted
+C24-100323,Bangalore,Cars24 Hub – Bengaluru (simulated),Volvo,XC90,d5 inscription,2024,Diesel,Auto,30K km,1,KA02,30/03/2026,09/05/2026,71.25 Lakh,₹71.25 lakh,delisted
+C24-100623,MUMBAI,Cars24 Hub – Mumbai (simulated),Porsche,CAYENNE,Base,2022,Petrol,Auto,44.5K km,1st Owner,MH04,2026-08-27,22/10/2026,85.96 Lakh,84.01 Lakh,DELISTED
+C24-100398,Mumbai ,Cars24 Hub – Mumbai (simulated),VOLVO,XC90,D5 INSCRIPTION,2024,Diesel,Auto,7K km,1st Owner,MH03,02/05/2026,2026-07-24,71.88 Lakh,₹71.88 lakh,delisted
+C24-100569,BANGALORE,Cars24 Hub – Bengaluru (simulated),Audi,A6,45 TFSI Technology,2023,Petrol,Automatic,17K km,2,KA05,28/07/2026,2026-09-07,38.14 Lakh,₹37.02 lakh,delisted
+C24-100779,Delhi NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q5,40 TDI quattro,2025,Diesel,Auto,"17,000 km",1st Owner,HR98,2026-11-03,07/12/2026,51.44 Lakh,₹50.64 lakh,DELISTED
+C24-100118,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,2 Series Gran Coupe,218I M SPORT,2022,Petrol,Auto,23K km,1,MH-03,2025-12-23,2026-01-13,28.05 Lakh,27.57 Lakh,DELISTED
+C24-100390,Mumbai ,Cars24 Hub – Mumbai (simulated),LEXUS,ES,300h exquisite,2021,Hybrid,Automatic,67.5K km,1st Owner,MH14,29/04/2026,2026-07-22,35.54 Lakh,₹34.23 lakh,Delisted
+C24-100363,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes,GLC,GLC 220D 4MATIC,2021,Diesel,AT,"56,500 km",1st Owner,MH-46,2026-04-17,23/05/2026,36.83 Lakh,36.83 Lakh,delisted
+C24-100566,DELHI NCR,Cars24 Hub – South Delhi (simulated),VOLVO,XC40,B4 Ultimate,2020,PETROL,Automatic,40K km,1st Owner,HR87,2026-07-27,18/08/2026,22.14 Lakh,21.86 Lakh,delisted
+C24-100122,Hyd,Cars24 Hub – Hyderabad (simulated),Land-Rover,Range Rover Velar,DYNAMIC HSE,2023,Diesel,Auto,20K km,1,TS09,2025-12-25,23/01/2026,56.52 Lakh,56.52 Lakh,delisted
+C24-100791,Hyd,Cars24 Hub – Hyderabad (simulated),AUDI,Q8,55 TFSI quattro,2025,,Auto,12.5K km,1,TS09,2026-11-07,12/12/2026,92.49 Lakh,92.49 Lakh,live
+C24-100854,Delhi-NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,E-Class,e 200 exclusive,2022,Petrol,Auto,64.5K km,1st Owner,HR29,2026-11-25,2026-12-12,₹41.59 lakh,41.59 Lakh,live
+C24-100745,Hyderabad,Cars24 Hub – Hyderabad (simulated),Mercedes Benz,A-Class Limousine,Amg A 35 4Matic,2025,Petrol,Auto,8.5K km,1,TS10,24/10/2026,2026-12-04,36.00 Lakh,36.00 Lakh,delisted
+C24-100811,Bengaluru,Cars24 Hub – Bengaluru (simulated),Bmw,X3,xDrive20d Luxury Line,2018,Diesel,Automatic,71K km,1,MH46,2026-11-12,2026-11-26,₹24.35 lakh,₹24.35 lakh,delisted
+C24-100296,Bengaluru,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,E-Class,E 200 EXCLUSIVE,2025,Petrol,Auto,8.5K km,1,KA51,18/03/2026,2026-05-10,63.12 Lakh,63.12 Lakh,delisted
+C24-100519,Bangalore,Cars24 Hub – Bengaluru (simulated),VOLVO,XC60,B5 Ultimate,2024,Petrol,Auto,39K km,1,KA53,2026-07-02,31/07/2026,₹48.33 lakh,48.33 Lakh,DELISTED
+C24-100315,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes,E-Class,E 220D EXCLUSIVE,2021,Diesel,AT,79K km,2,MH43,2026-03-26,02/05/2026,35.04 Lakh,35.04 Lakh,DELISTED
+C24-100331,Bengaluru,Cars24 Hub – Bengaluru (simulated),VOLVO,S60,B4 Inscription,2023,Petrol,Automatic,21.5K km,2,KA51,2026-04-03,2026-05-30,26.24 Lakh,26.24 Lakh,delisted
+C24-100532,Chandigarh,Cars24 Hub – Tricity (simulated),Land-Rover,DEFENDER,90 HSE,2021,Petrol,Auto,"48,000 km",1,CH-01,2026-07-09,2026-08-22,44.06 Lakh,44.06 Lakh,delisted
+C24-100028,DELHI NCR,Cars24 Hub – South Delhi (simulated),Land Rover,RANGE ROVER EVOQUE,Hse Dynamic,2024,Diesel,AT,7.5K km,1st Owner,HR26,2025-11-06,2025-12-31,53.23 Lakh,₹51.81 lakh,Delisted
+C24-100089,New Delhi,Cars24 Hub – Gurugram (simulated),Bmw,6 Series GT,620d luxury line,2020,Diesel,Auto,38.5K km,2,HR-06,2025-12-04,2026-01-09,33.94 Lakh,33.94 Lakh,delisted
+C24-100483,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,3 Series,320d luxury line,2024,Diesel,Auto,27.5K km,1,KA53,2026-06-15,2026-07-07,47.96 Lakh,46.77 Lakh,delisted
+C24-100634,Bengaluru,Cars24 Hub – Bengaluru (simulated),AUDI,Q5,45 TFSI TECHNOLOGY,2017,Petrol,Automatic,123K km,1st Owner,KA53,01/09/2026,2026-10-06,16.80 Lakh,16.80 Lakh,delisted
+C24-100729,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,A4,40 tfsi premium plus,2025,Petrol,Automatic,13.5K km,1st Owner,KA-53,2026-10-15,15/11/2026,37.25 Lakh,37.25 Lakh,delisted
+C24-100493,Delhi NCR,Cars24 Hub – Gurugram (simulated),MERCEDES,C-Class,c 300d amg line,2025,Diesel,Automatic,"19,500 km",1st Owner,TS08,2026-06-22,22/07/2026,42.81 Lakh,₹42.81 lakh,DELISTED
+C24-100120,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,Q3,35 tdi quattro,2021,Diesel,Auto,38K km,1st Owner,UP14,24/12/2025,2026-01-03,23.26 Lakh,22.75 Lakh,delisted
+C24-100194,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLC,GLC 300 4MATIC,2025,Petrol,Automatic,7.5K km,1,KA01,2026-02-02,2026-03-05,₹59.09 lakh,59.09 Lakh,delisted
+C24-100856,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,GLC,glc 220d 4matic,2024,Diesel,Auto,19K km,1,KA04,2026-11-25,2026-12-12,53.08 Lakh,50.65 Lakh,live
+C24-100874,Hyd,Cars24 Hub – Hyderabad (simulated),Audi,Q7,45 TDI QUATTRO,2022,Diesel,Automatic,35K km,3rd Owner,TS09,2026-12-05,2026-12-12,42.01 Lakh,42.01 Lakh,Live
+C24-100377,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q5,45 tfsi technology,2019,Petrol,Automatic,93K km,1,AP09,22/04/2026,2026-05-23,23.47 Lakh,23.47 Lakh,delisted
+C24-100338,BANGALORE,Cars24 Hub – Bengaluru (simulated),BMW,7 Series,730LD,2023,Diesel,Automatic,41.5K km,1,KA03,2026-04-06,09/05/2026,116.89 Lakh,113.71 Lakh,delisted
+C24-100820,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes Benz,C-CLASS,c 220d progressive,2024,Diesel,Auto,20K km,1,MH12,2026-11-14,2026-12-03,41.16 Lakh,39.21 Lakh,delisted
+C24-100740,Delhi NCR,Cars24 Hub – South Delhi (simulated),Landrover,RANGE ROVER EVOQUE,R-Dynamic Se,2025,Diesel,Auto,6.5K km,3rd Owner,UP32,2026-10-20,12/11/2026,46.47 Lakh,45.99 Lakh,Delisted
+C24-100822,MUMBAI,Cars24 Hub – Mumbai (simulated),BMW,3 Series,330i M Sport,2024,Petrol,Automatic,13K km,1st Owner,MH03,2026-11-15,2026-12-12,₹51.88 lakh,₹50.85 lakh,live
+C24-100810,MUMBAI,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,GLC,GLC 220d 4MATIC,2019,Diesel,Auto,101.5K km,1,MH43,2026-11-12,12/12/2026,27.19 Lakh,27.19 Lakh,live
+C24-100183,Chandigarh,Cars24 Hub – Tricity (simulated),B.M.W.,5 Series,530Li M Sport,2023,Petrol,Auto,31.5K km,2,CH-04,2026-01-26,18/03/2026,40.69 Lakh,40.69 Lakh,DELISTED
+C24-100581,Delhi NCR,Cars24 Hub – Gurugram (simulated),BMW,I4,edrive40,2025,Electric,Automatic,19K km,1,TN-09,2026-08-02,2026-09-13,₹50.15 lakh,50.15 Lakh,Delisted
+C24-100006,New Delhi,Cars24 Hub – South Delhi (simulated),Porsche,Macan,T,2024,Petrol,Automatic,14K km,1,HR29,2025-09-26,01/12/2025,76.37 Lakh,76.37 Lakh,delisted
+C24-100103,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Mercedes-Benz,GLC,glc 220d 4matic,2021,Diesel,Automatic,14.5K km,2,TS08,2025-12-13,2026-02-20,39.75 Lakh,39.75 Lakh,Delisted
+C24-100013,Mumbai,Cars24 Hub – Mumbai (simulated),AUDI,A6,35 TDI MATRIX,2015,Diesel,Automatic,61.5K km,2nd Owner,MH04,2025-10-24,06/12/2025,16.44 Lakh,15.96 Lakh,Delisted
+C24-100700,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mercedes,A-Class Limousine,A 200,2024,Petrol,Automatic,18.5K km,1st Owner,HR72,2026-10-03,2026-10-14,29.60 Lakh,29.15 Lakh,Delisted
+C24-100265,DELHI NCR,Cars24 Hub – South Delhi (simulated),LEXUS,ES,300H EXQUISITE,2022,Hybrid,Automatic,79K km,1st Owner,TS08,08/03/2026,2026-04-21,35.63 Lakh,35.63 Lakh,delisted
+C24-100628,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,3 Series,M340i xDrive,2021,Petrol,Automatic,58K km,2nd Owner,PY01,2026-08-30,2026-10-14,₹32.16 lakh,32.16 Lakh,DELISTED
+C24-100231,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,C-Class,C 300D AMG LINE,2023,Diesel,Automatic,55K km,1,MH01,2026-02-18,2026-03-23,37.07 Lakh,37.07 Lakh,delisted
+C24-100010,Bangalore,Cars24 Hub – Bengaluru (simulated),LAND ROVER,Range Rover Sport,Hse Dynamic,2023,Petrol,Auto,19K km,1,KA02,2025-10-20,2025-12-11,93.34 Lakh,90.35 Lakh,delisted
+C24-100762,BANGALORE,Cars24 Hub – Bengaluru (simulated),Bmw,2 Series Gran Coupe,220D M Sport,2021,Diesel,Auto,26.5K km,1,KA51,2026-10-27,2026-12-02,24.91 Lakh,24.91 Lakh,DELISTED
+C24-100016,Chandigarh,Cars24 Hub – Tricity (simulated),MERCEDES,EQB,Eqb 350 4Matic,2024,Electric,Automatic,9.5K km,1,UP16,2025-10-26,2025-12-12,49.01 Lakh,46.76 Lakh,delisted
+C24-100143,DELHI NCR,Cars24 Hub – South Delhi (simulated),B.M.W.,X7,XDRIVE40D DPE,2023,Diesel,Automatic,38K km,1,KA04,2026-01-02,2026-02-12,75.82 Lakh,72.64 Lakh,DELISTED
+C24-100717,BANGALORE,Cars24 Hub – Bengaluru (simulated),AUDI,A6,35 TDI MATRIX,2023,Diesel,Automatic,29.5K km,1st Owner,KA-04,2026-10-11,2026-11-02,40.53 Lakh,39.95 Lakh,Delisted
+C24-100081,BANGALORE,Cars24 Hub – Bengaluru (simulated),MINI,COOPER COUNTRYMAN,COOPER D,2022,Diesel,Auto,20.5K km,1,GJ05,29/11/2025,2025-12-27,28.96 Lakh,28.96 Lakh,Delisted
+C24-100067,Delhi NCR,Cars24 Hub – South Delhi (simulated),BMW,X1,Sdrive18D M Sport,2022,Diesel,Auto,35K km,1,HR72,2025-11-23,2025-12-08,29.77 Lakh,29.77 Lakh,delisted
+C24-100357,Mumbai,Cars24 Hub – Mumbai (simulated),B.M.W.,2 Series Gran Coupe,218i m sport,2022,Petrol,AT,48K km,1,MH14,15/04/2026,2026-04-28,24.66 Lakh,24.66 Lakh,DELISTED
+C24-100249,Hyderabad,Cars24 Hub – Hyderabad (simulated),Audi,Q3,35 tdi quattro,2023,Diesel,Auto,39.5K km,1,TS09,28/02/2026,2026-03-18,25.86 Lakh,25.41 Lakh,delisted
+C24-100643,BANGALORE,Cars24 Hub – Bengaluru (simulated),Mercedes Benz,GLA,Gla 220D 4Matic,2024,Diesel,Auto,"24,500 km",1,KA01,2026-09-08,2026-09-27,35.36 Lakh,35.36 Lakh,delisted
+C24-100105,Bangalore,Cars24 Hub – Bengaluru (simulated),Bmw,iX,XDRIVE40,2021,ELECTRIC,Automatic,42.5K km,2nd Owner,KA53,14/12/2025,31/01/2026,48.71 Lakh,48.71 Lakh,delisted
+C24-100886,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,3 Series Gran Limousine,330li m sport,2021,Petrol,Auto,27.5K km,1st Owner,KA-51,2026-12-12,2026-12-12,31.81 Lakh,31.81 Lakh,live
+C24-100540,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes,E-Class,e 220d exclusive,2017,Diesel,AT,116K km,1st Owner,MH04,2026-07-12,15/09/2026,₹21.91 lakh,21.91 Lakh,DELISTED
+C24-100256,Delhi NCR,Cars24 Hub – South Delhi (simulated),MINI,Cooper 3-door,Cooper S,2023,Petrol,Automatic,61K km,1,UP-32,2026-03-03,2026-03-18,25.56 Lakh,25.56 Lakh,delisted
+C24-100491,Bangalore,Cars24 Hub – Bengaluru (simulated),BMW,X3,,2016,Diesel,Automatic,96.5K km,1st Owner,KA51,2026-06-21,2026-07-13,20.20 Lakh,20.20 Lakh,Delisted
+C24-100392,Delhi-NCR,Cars24 Hub – Gurugram (simulated),AUDI,Q3,40 TFSI TECHNOLOGY,2021,Petrol,Automatic,160.5K km,1st Owner,TN01,2026-04-30,2026-07-04,17.84 Lakh,17.84 Lakh,Delisted
+C24-100241,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Porsche,Cayenne,Base,2022,Petrol,Auto,35K km,1st Owner,TS10,24/02/2026,15/04/2026,₹87.25 lakh,87.25 Lakh,delisted
+C24-100290,Chandigarh,Cars24 Hub – Tricity (simulated),B.M.W.,X1,sDrive18i xLine,2017,Petrol,Automatic,66.5K km,1,CH04,2026-03-17,2026-04-16,15.51 Lakh,15.51 Lakh,delisted
+C24-100414,Delhi NCR,Cars24 Hub – Gurugram (simulated),Landrover,Range Rover Sport,Autobiography Dynamic,2025,Diesel,Automatic,17K km,1,HR06,2026-05-12,2026-07-20,107.15 Lakh,104.68 Lakh,delisted
+C24-100078,Delhi NCR,Cars24 Hub – Gurugram (simulated),MINI,Cooper Countryman,cooper s,2021,Petrol,Auto,30K km,1,HR26,27/11/2025,2025-12-13,26.95 Lakh,26.95 Lakh,Delisted
+C24-100527,Hyderabad,Cars24 Hub – Hyderabad (simulated),AUDI,Q7,45 Tdi Quattro,2024,DIESEL,Automatic,34.5K km,1,TS-13,2026-07-06,2026-07-27,57.11 Lakh,₹57.11 lakh,delisted
+C24-100387,Delhi-NCR,Cars24 Hub – Gurugram (simulated),BMW,X3,XDRIVE20D LUXURY LINE,2017,Diesel,Auto,120K km,2,UP16,27/04/2026,2026-08-08,15.20 Lakh,15.20 Lakh,delisted
+C24-100284,Delhi-NCR,Cars24 Hub – Gurugram (simulated),B.M.W.,7 Series,730LD,2019,DIESEL,Automatic,76.5K km,1,DL9C,2026-03-16,2026-06-22,63.44 Lakh,62.73 Lakh,delisted
+C24-100799,New Delhi,Cars24 Hub – South Delhi (simulated),Mercedes Benz,EQA,Eqa 250+,2024,Electric,Automatic,26K km,1st Owner,RJ14,2026-11-09,2026-12-12,₹36.24 lakh,36.24 Lakh,live
+C24-100511,Mumbai,Cars24 Hub – Mumbai (simulated),Landrover,Range Rover Evoque,hse dynamic,2022,PETROL,Auto,35K km,1,MH12,2026-06-28,2026-07-28,34.03 Lakh,34.03 Lakh,Delisted
+C24-100207,Chandigarh,Cars24 Hub – Tricity (simulated),Land-Rover,DISCOVERY SPORT,R-Dynamic SE,2018,Petrol,Auto,176.5K km,1,HR06,2026-02-11,12/04/2026,14.33 Lakh,₹14.33 lakh,delisted
+C24-100747,Delhi NCR,Cars24 Hub – South Delhi (simulated),Audi,A6,35 Tdi Matrix,2023,Diesel,AT,19.5K km,1,TN01,2026-10-24,2026-12-07,₹38.03 lakh,₹37.55 lakh,delisted
+C24-100818,Bangalore,Cars24 Hub – Bengaluru (simulated),LEXUS,ES,300H EXQUISITE,2019,Hybrid,Auto,98.5K km,1,KA05,2026-11-13,2026-12-12,28.56 Lakh,28.56 Lakh,live
+C24-100507,Delhi NCR,Cars24 Hub – South Delhi (simulated),MERCEDES,EQA,Eqa 250+,2024,ELECTRIC,Auto,18.5K km,1,DL4C,2026-06-26,22/07/2026,39.39 Lakh,38.94 Lakh,Delisted
+C24-100116,HYDERABAD,Cars24 Hub – Hyderabad (simulated),BMW,i4,edrive35 m sport,2022,Electric,Auto,88.5K km,1,TS10,2025-12-21,07/02/2026,34.73 Lakh,34.73 Lakh,delisted
+C24-100770,Hyd,Cars24 Hub – Hyderabad (simulated),Audi,Q3,40 tfsi premium plus,2023,Petrol,Automatic,32K km,1,UP16,2026-10-29,2026-11-09,25.10 Lakh,24.51 Lakh,delisted
+C24-100356,HYDERABAD,Cars24 Hub – Hyderabad (simulated),Bmw,3 Series,320D Luxury Line,2019,Diesel,Auto,83K km,1st Owner,TS10,2026-04-14,09/05/2026,28.18 Lakh,27.69 Lakh,delisted
+C24-100671,Chandigarh Tricity,Cars24 Hub – Tricity (simulated),Volvo,XC90,D5 Inscription,2023,Diesel,Auto,33.5K km,2nd Owner,CH01,24/09/2026,2026-10-25,54.97 Lakh,54.97 Lakh,delisted
+C24-100046,Mumbai ,Cars24 Hub – Mumbai (simulated),Mercedes Benz,E-Class,E 220d Exclusive,2014,Diesel,Automatic,100K km,1,MH03,2025-11-13,12/12/2025,19.15 Lakh,19.15 Lakh,delisted
+C24-100313,New Delhi,Cars24 Hub – South Delhi (simulated),B.M.W.,3 Series,320D Luxury Line,2018,Diesel,AT,52.5K km,1,HR87,2026-03-26,2026-05-11,₹22.89 lakh,22.89 Lakh,delisted
+C24-100017,Hyd,Cars24 Hub – Hyderabad (simulated),JAGUAR,F-PACE,R-DYNAMIC S,2022,PETROL,Auto,22K km,1st Owner,TS-10,2025-10-26,2025-12-26,₹38.93 lakh,37.54 Lakh,delisted
+C24-100219,MUMBAI,Cars24 Hub – Mumbai (simulated),Audi,e-tron,55 QUATTRO TECHNOLOGY,2021,Electric,Auto,50K km,1,MH04,2026-02-14,2026-03-09,43.53 Lakh,41.88 Lakh,Delisted
+C24-100512,DELHI NCR,Cars24 Hub – South Delhi (simulated),Mini,Cooper 3-door,Cooper S,2021,Petrol,Automatic,"44,500 km",1,DL8C,2026-06-30,27/07/2026,21.84 Lakh,21.84 Lakh,delisted
+C24-100038,Delhi NCR,Cars24 Hub – Gurugram (simulated),BMW,X3,XDRIVE20D LUXURY LINE,2023,Diesel,Auto,15.5K km,2,HR72,2025-11-11,11/12/2025,49.66 Lakh,49.66 Lakh,Delisted
+C24-100861,Bangalore,Cars24 Hub – Bengaluru (simulated),Mercedes-Benz,E-Class,e 220d exclusive,2020,Diesel,Automatic,36.5K km,1st Owner,KA03,2026-11-28,2026-12-12,36.39 Lakh,36.39 Lakh,live
+C24-100460,Bangalore,Cars24 Hub – Bengaluru (simulated),Porsche,Macan,t,2020,Petrol,Automatic,45K km,2,UP-32,02/06/2026,2026-09-13,44.95 Lakh,43.61 Lakh,delisted
+C24-100714,BANGALORE,Cars24 Hub – Bengaluru (simulated),PORSCHE,CAYENNE,Base,2025,Petrol,Automatic,8.5K km,1,PY01,10/10/2026,12/12/2026,₹108.62 lakh,108.62 Lakh,LIVE
+C24-100008,Mumbai,Cars24 Hub – Mumbai (simulated),Mercedes-Benz,GLE,GLE 450 4MATIC LWB,2020,Petrol,Automatic,40K km,2,MH02,2025-10-13,2025-12-16,46.31 Lakh,46.31 Lakh,DELISTED
+C24-100744,New Delhi,Cars24 Hub – Gurugram (simulated),Mercedes,GLE,gle 300d 4matic,2024,Diesel,Auto,12K km,1,HR98,2026-10-23,2026-11-24,71.28 Lakh,71.28 Lakh,delisted
+C24-100858,Delhi NCR,Cars24 Hub – Gurugram (simulated),Mercedes Benz,GLC,GLC 300 4MATIC,2024,Petrol,Automatic,23.5K km,1st Owner,HR72,27/11/2026,2026-12-12,51.55 Lakh,51.55 Lakh,live
+C24-100753,Hyd,Cars24 Hub – Hyderabad (simulated),AUDI,A4,40 Tfsi Premium Plus,2024,Petrol,Auto,24K km,1st Owner,TS08,25/10/2026,15/11/2026,₹31.65 lakh,30.57 Lakh,delisted
+C24-100501,MUMBAI,Cars24 Hub – Mumbai (simulated),AUDI,Q7,55 tfsi technology,2024,Petrol,Automatic,"17,500 km",1,MH04,2026-06-26,2026-08-08,₹61.57 lakh,58.90 Lakh,delisted
+C24-100244,Hyderabad,Cars24 Hub – Hyderabad (simulated),Bmw,7 Series,740LI M SPORT,2023,Petrol,Auto,18.5K km,1,TS07,26/02/2026,09/04/2026,112.73 Lakh,112.73 Lakh,delisted
+C24-100504,Hyd,Cars24 Hub – Hyderabad (simulated),Land-Rover,Range Rover Evoque,R-DYNAMIC SE,2023,Diesel,Automatic,18.5K km,1,,2026-06-26,2026-07-28,37.71 Lakh,37.71 Lakh,DELISTED
+C24-100386,Delhi NCR,Cars24 Hub – Gurugram (simulated),VOLVO,XC40,T4 R-Design,2022,Petrol,AT,30K km,2nd Owner,UP16,2026-04-25,2026-05-09,₹25.54 lakh,25.54 Lakh,delisted
+C24-100597,Delhi-NCR,Cars24 Hub – South Delhi (simulated),PORSCHE,Macan,Base,2018,Petrol,Automatic,54.5K km,2nd Owner,UP80,2026-08-09,2026-10-22,37.82 Lakh,37.82 Lakh,delisted
+C24-100307,BANGALORE,Cars24 Hub – Bengaluru (simulated),B.M.W.,3 Series,330i M Sport,2023,Petrol,Automatic,34.5K km,1st Owner,KA01,2026-03-22,2026-04-07,46.23 Lakh,46.23 Lakh,delisted
+C24-100030,DELHI NCR,Cars24 Hub – Gurugram (simulated),Jaguar,F Pace,Prestige 2.0 Diesel,2023,Diesel,Automatic,48K km,1st Owner,MH-04,09/11/2025,2025-12-21,47.23 Lakh,47.23 Lakh,delisted

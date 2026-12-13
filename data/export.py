@@ -6,9 +6,9 @@ The dashboard reads ONLY web/public/data/<source>/*.json. To run it on real data
 map the real feed into the clean schema (scrapers/adapter_template.py), re-run models.py
 and this script with --source live, and nothing in the web app has to change.
 
-  cars24.json      one row per Cars24 owned-stock car (incl. model fair price, price index,
+  spinny.json      one row per Spinny owned-stock car (incl. model fair price, price index,
                    expected days)
-  spinny.json      one row per Spinny listing (public fields only; no costs or margins)
+  cars24.json      one row per Cars24 listing (public fields only; no costs or margins)
   models.json      fair-price + days-to-sell coefficients, elasticity, accuracy, empirical ratios
   km_curves.json   Kaplan-Meier "% still unsold" curves
   meta.json        reference data: brands, models, segments, cities, hubs, distances,
@@ -55,7 +55,7 @@ def write(path: Path, obj) -> int:
     return path.stat().st_size
 
 
-def cars24_rows(c: pd.DataFrame) -> list[dict]:
+def spinny_rows(c: pd.DataFrame) -> list[dict]:
     def cuts(row):
         if not row.price_cut_dates:
             return []
@@ -79,7 +79,7 @@ def cars24_rows(c: pd.DataFrame) -> list[dict]:
     return rows
 
 
-def spinny_rows(s: pd.DataFrame) -> list[dict]:
+def cars24_rows(s: pd.DataFrame) -> list[dict]:
     df = pd.DataFrame({
         "id": s.listing_id, "city": s.city, "hub": s.hub, "brand": s.brand, "model": s.model, "variant": s.variant,
         "segment": s.segment, "year": s.year.astype(int), "age": s.age_years.astype(int), "fuel": s.fuel,
@@ -96,8 +96,8 @@ def meta() -> dict:
     m = CFG["meta"]
     return {
         "data_source": "simulated",
-        "title": "Luxe Owned-Stock Intelligence",
-        "subtitle": "Concept build by Tushar Gupta. Simulated data modelled on public listings.",
+        "title": "Luxury Stock Intelligence",
+        "subtitle": "Concept build for Spinny Max by Tushar Gupta. Simulated data modelled on public listings.",
         "window_start": str(m["window_start"]), "window_end": str(m["window_end"]),
         "snapshot_date": str(m["snapshot_date"]),
         "assumptions": CFG["assumptions"],
@@ -109,7 +109,7 @@ def meta() -> dict:
         "cities": {c: {"home_states": v["home_states"],
                        "hubs": [{"name": h["name"], "state": h["state"], "capacity": h["capacity"]} for h in v["hubs"]]}
                    for c, v in CFG["cities"].items()},
-        "spinny_hubs": CFG["spinny"].get("hubs", {}),
+        "cars24_hubs": CFG["cars24"].get("hubs", {}),
         "city_distance_km": CFG["city_distance_km"],
         "transport": CFG["transport"],
         "holding_cost": CFG["holding_cost"],
@@ -130,23 +130,23 @@ def method(models: dict) -> dict:
         "calibration_samples": int(sum(1 for _ in open(ROOT / "calibration" / "calibration_samples.csv")) - 1),
         "pattern_names": {
             1: "Odometer sweet spot (30–60k km sells fastest)", 2: "1 lakh km price cliff", 3: "Delhi NCR diesel age rule",
-            4: "Out-of-state registration penalty", 5: "City taste (large sedans, SUVs)", 6: "Spinny vs Cars24 pricing by age/km",
+            4: "Out-of-state registration penalty", 5: "City taste (large sedans, SUVs)", 6: "Cars24 vs Spinny pricing by age/km",
             7: "Overpricing penalty", 8: "Price cuts speed up sales", 9: "Seasonality (festive peak, Dec slump)",
             10: "EVs lose value faster", 11: "Owner count", 12: "Rare brands: slow but high-margin",
             13: "Refurb payback on older cars", 14: "Holding cost turns slow movers loss-making", 15: "Mini in young-buyer cities",
         },
         "clean_schema": {
-            "cars24": list(pd.read_parquet(CLEAN / "cars24_owned.parquet").columns),
-            "spinny": list(pd.read_parquet(CLEAN / "spinny.parquet").columns),
+            "spinny": list(pd.read_parquet(CLEAN / "spinny_owned.parquet").columns),
+            "cars24": list(pd.read_parquet(CLEAN / "cars24.parquet").columns),
         },
         "limitations": [
             "All car-level data is simulated. Ranges were calibrated on a handful of public listing pages "
-            "(12 Dec 2026); nothing here is a real Cars24 or Spinny figure.",
-            "Spinny 'sold' means the listing disappeared from the site (delisted). Delisted is not always sold.",
-            "Purchase prices, refurb costs and margins are simulated; Spinny margins are not visible at all.",
-            "The annual target (1,000) and last year's volume (600) are assumptions, editable on the dashboard.",
-            "Hub names other than the two Delhi NCR hubs seen on public listings are generic placeholders.",
-            "Models are fitted on about 900 simulated cars; small groups (under 15 cars) are flagged as low-confidence.",
+            "(12 Dec 2026); nothing here is a real Spinny or Cars24 figure.",
+            "Cars24 'sold' means the listing disappeared from the site (delisted). Delisted is not always sold.",
+            "Purchase prices, refurb costs and margins are simulated; Cars24 margins are not visible at all.",
+            "The annual target and last year's volume are not filled in yet ([SPINNY DATA NEEDED]); enter a target on the dashboard.",
+            "Delhi NCR and Bengaluru hub names are as seen on Spinny's public luxury listings; other cities use generic names, and all capacities are placeholders ([SPINNY DATA NEEDED]).",
+            "Models are fitted on about 1,200 simulated Spinny cars; small groups (under 15 cars) are flagged as low-confidence.",
         ],
         "real_data_plan": [
             "scrapers/adapter_template.py maps any real source (an internal export or a feed) into the clean schema.",
@@ -164,16 +164,16 @@ def main():
     out = ROOT / "web" / "public" / "data" / src
     out.mkdir(parents=True, exist_ok=True)
 
-    c = pd.read_parquet(CLEAN / "scored_cars24.parquet")
-    s = pd.read_parquet(CLEAN / "scored_spinny.parquet")
+    c = pd.read_parquet(CLEAN / "scored_spinny.parquet")
+    s = pd.read_parquet(CLEAN / "scored_cars24.parquet")
     models = json.loads((CLEAN / "models.json").read_text())
     curves = json.loads((CLEAN / "km_curves.json").read_text())
     m = meta()
     m["data_source"] = "simulated" if src == "sim" else "live"
 
     sizes = {
-        "cars24.json": write(out / "cars24.json", cars24_rows(c)),
-        "spinny.json": write(out / "spinny.json", spinny_rows(s)),
+        "spinny.json": write(out / "spinny.json", spinny_rows(c)),
+        "cars24.json": write(out / "cars24.json", cars24_rows(s)),
         "models.json": write(out / "models.json", models),
         "km_curves.json": write(out / "km_curves.json", curves),
         "meta.json": write(out / "meta.json", m),

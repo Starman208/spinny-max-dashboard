@@ -134,15 +134,15 @@ def drop_empty(X: pd.DataFrame) -> pd.DataFrame:
 # ----------------------------------------------------------------------------
 # Data
 # ----------------------------------------------------------------------------
-c24 = pd.read_parquet(HERE / "clean" / "cars24_owned.parquet")
-sp = pd.read_parquet(HERE / "clean" / "spinny.parquet")
-c24["month"] = c24["listed_date"].dt.month
-c24["sale_month"] = (c24["listed_date"] + pd.Timedelta(days=14)).dt.month
-c24["heavy_refurb"] = (c24["refurb_cost"] / c24["first_listed_price"] > 0.03) & (c24["age_years"] >= 5)
-sp["month"] = sp["first_seen_date"].dt.month
-sp["sale_month"] = (sp["first_seen_date"] + pd.Timedelta(days=14)).dt.month
+sp = pd.read_parquet(HERE / "clean" / "spinny_owned.parquet")
+c24 = pd.read_parquet(HERE / "clean" / "cars24.parquet")
+sp["month"] = sp["listed_date"].dt.month
+sp["sale_month"] = (sp["listed_date"] + pd.Timedelta(days=14)).dt.month
+sp["heavy_refurb"] = (sp["refurb_cost"] / sp["first_listed_price"] > 0.03) & (sp["age_years"] >= 5)
+c24["month"] = c24["first_seen_date"].dt.month
+c24["sale_month"] = (c24["first_seen_date"] + pd.Timedelta(days=14)).dt.month
 rng = np.random.default_rng(0)
-c24["holdout"] = rng.random(len(c24)) < 0.2
+sp["holdout"] = rng.random(len(sp)) < 0.2
 
 # ----------------------------------------------------------------------------
 # 1. Fair-price model
@@ -162,7 +162,7 @@ def predict_price(model, rows: pd.DataFrame) -> pd.Series:
     return np.exp(X @ model.params)
 
 
-train, test = c24[~c24.holdout], c24[c24.holdout]
+train, test = sp[~sp.holdout], sp[sp.holdout]
 pm_cv, _ = fit_price(train)
 pred_test = predict_price(pm_cv, test)
 ape = (pred_test / test["first_listed_price"] - 1).abs()
@@ -173,12 +173,12 @@ r2_test = 1 - ((y_t - np.log(pred_test)) ** 2).sum() / ((y_t - y_t.mean()) ** 2)
 sold_t = test[test.status == "sold"]
 ape_sale = (predict_price(pm_cv, sold_t) * 0.985 / sold_t["final_sale_price"] - 1).abs()
 
-pm, n_out = fit_price(c24)
-c24["fair_price"] = predict_price(pm, c24).round(-3)
-c24["price_index"] = c24["first_listed_price"] / c24["fair_price"]
-c24["lpi"] = np.log(c24["price_index"])
+pm, n_out = fit_price(sp)
 sp["fair_price"] = predict_price(pm, sp).round(-3)
-sp["price_index"] = sp["first_listed_price"] / sp["fair_price"]      # vs Cars24's fair level
+sp["price_index"] = sp["first_listed_price"] / sp["fair_price"]
+sp["lpi"] = np.log(sp["price_index"])
+c24["fair_price"] = predict_price(pm, c24).round(-3)
+c24["price_index"] = c24["first_listed_price"] / c24["fair_price"]      # vs Spinny's fair level
 
 price_metrics = {
     "r2_log_holdout": round(float(r2_test), 3),
@@ -190,14 +190,14 @@ price_metrics = {
 }
 
 # ----------------------------------------------------------------------------
-# 2. Days-to-sell survival model (Cars24, listed from window start)
+# 2. Days-to-sell survival model (Spinny, listed from window start)
 # ----------------------------------------------------------------------------
-first_cut = c24["price_cut_dates"].map(lambda s: pd.NaT if s == "" else pd.Timestamp(s.split(";")[0]))
-sold = c24["status"] == "sold"
-c24["T_price"] = np.maximum(np.where(first_cut.notna(), (first_cut - c24["listed_date"]).dt.days,
-                            np.where(sold, c24["days_to_sell"], (SNAP - c24["listed_date"]).dt.days)), 0.5)
-c24["E_price"] = np.where(first_cut.notna(), 0, sold.astype(int))
-cohort = c24[(c24["listed_date"] >= WIN_START) & (c24["lpi"].abs() <= 0.25)]
+first_cut = sp["price_cut_dates"].map(lambda s: pd.NaT if s == "" else pd.Timestamp(s.split(";")[0]))
+sold = sp["status"] == "sold"
+sp["T_price"] = np.maximum(np.where(first_cut.notna(), (first_cut - sp["listed_date"]).dt.days,
+                            np.where(sold, sp["days_to_sell"], (SNAP - sp["listed_date"]).dt.days)), 0.5)
+sp["E_price"] = np.where(first_cut.notna(), 0, sold.astype(int))
+cohort = sp[(sp["listed_date"] >= WIN_START) & (sp["lpi"].abs() <= 0.25)]
 PENALTY = 0.002                                          # tiny ridge, keeps sparse city x body terms stable
 
 
@@ -226,8 +226,8 @@ sigma = float(np.exp(aft.params_.loc["sigma_", "Intercept"]))
 elasticity = float(coef["log_price_index"])
 se_el = float(aft.standard_errors_.loc[("mu_", "log_price_index")])
 
-c24["expected_days"] = np.exp(days_mu(aft, c24)).round(1)           # median days at the car's own price
-c24["expected_days_at_fair"] = np.exp(days_mu(aft, c24.assign(lpi=0.0))).round(1)
+sp["expected_days"] = np.exp(days_mu(aft, sp)).round(1)           # median days at the car's own price
+sp["expected_days_at_fair"] = np.exp(days_mu(aft, sp.assign(lpi=0.0))).round(1)
 
 days_metrics = {
     "concordance_holdout": round(float(c_index), 3),
@@ -241,12 +241,12 @@ days_metrics = {
 # ----------------------------------------------------------------------------
 HORIZON = 180
 grid = np.arange(0, HORIZON + 1)
-c24["T_all"] = np.where(sold, c24["days_to_sell"], (SNAP - c24["listed_date"]).dt.days).clip(min=0.5)
-c24["E_all"] = sold.astype(int)
-sp["T_all"] = sp["days_on_site"].clip(lower=0.5)
-sp["E_all"] = (sp["status"] == "delisted").astype(int)
-k24 = c24[c24.listed_date >= WIN_START]
-ksp = sp[sp.first_seen_date >= WIN_START]
+sp["T_all"] = np.where(sold, sp["days_to_sell"], (SNAP - sp["listed_date"]).dt.days).clip(min=0.5)
+sp["E_all"] = sold.astype(int)
+c24["T_all"] = c24["days_on_site"].clip(lower=0.5)
+c24["E_all"] = (c24["status"] == "delisted").astype(int)
+ksp = sp[sp.listed_date >= WIN_START]
+k24 = c24[c24.first_seen_date >= WIN_START]
 
 
 def km_curve(T, E):
@@ -260,29 +260,29 @@ def km_curve(T, E):
 
 
 curves = {"grid_step_days": 1, "horizon_days": HORIZON,
-          "note": "Cars listed from the window start. Live cars are censored. Spinny 'sold' = delisted (proxy).",
-          "platform": {"Cars24": km_curve(k24.T_all, k24.E_all), "Spinny": km_curve(ksp.T_all, ksp.E_all)},
-          "segment": {}, "km_band": {}, "segment_spinny": {}}
+          "note": "Cars listed from the window start. Live cars are censored. Cars24 'sold' = delisted (proxy).",
+          "platform": {"Spinny": km_curve(ksp.T_all, ksp.E_all), "Cars24": km_curve(k24.T_all, k24.E_all)},
+          "segment": {}, "km_band": {}, "segment_cars24": {}}
 for s_ in SEGMENTS:
-    curves["segment"][s_] = km_curve(k24[k24.segment == s_].T_all, k24[k24.segment == s_].E_all)
-    curves["segment_spinny"][s_] = km_curve(ksp[ksp.segment == s_].T_all, ksp[ksp.segment == s_].E_all)
-kb24 = km_band(k24["km_driven"])
+    curves["segment"][s_] = km_curve(ksp[ksp.segment == s_].T_all, ksp[ksp.segment == s_].E_all)
+    curves["segment_cars24"][s_] = km_curve(k24[k24.segment == s_].T_all, k24[k24.segment == s_].E_all)
+kbsp = km_band(ksp["km_driven"])
 for _, _, b in KM_BANDS:
-    curves["km_band"][b] = km_curve(k24[kb24 == b].T_all, k24[kb24 == b].E_all)
+    curves["km_band"][b] = km_curve(ksp[kbsp == b].T_all, ksp[kbsp == b].E_all)
 
 # ----------------------------------------------------------------------------
 # 4. Empirical numbers the simulators need (from the data, not the generator)
 # ----------------------------------------------------------------------------
-s24 = c24[sold]
-purchase_ratio = c24["purchase_price"] / c24["fair_price"]
-refurb_ratio = c24["refurb_cost"] / c24["fair_price"]
-age_band = pd.cut(c24["age_years"], [-1, 2, 4, 6, 99], labels=["0-2", "3-4", "5-6", "7+"])
+ssp = sp[sold]
+purchase_ratio = sp["purchase_price"] / sp["fair_price"]
+refurb_ratio = sp["refurb_cost"] / sp["fair_price"]
+age_band = pd.cut(sp["age_years"], [-1, 2, 4, 6, 99], labels=["0-2", "3-4", "5-6", "7+"])
 RARE = [b for b, v in CFG["brands"].items() if v.get("rare")]      # brand grouping, not a pattern strength
-rare = c24["brand"].isin(RARE)
-cut_any = c24["n_price_cuts"] > 0
-amts = c24.loc[cut_any, "price_cut_amounts"].map(lambda s: float(s.split(";")[0]))
-first_cut_pct = amts / c24.loc[cut_any, "first_listed_price"]
-cut_day = (first_cut[cut_any] - c24.loc[cut_any, "listed_date"]).dt.days
+rare = sp["brand"].isin(RARE)
+cut_any = sp["n_price_cuts"] > 0
+amts = sp.loc[cut_any, "price_cut_amounts"].map(lambda s: float(s.split(";")[0]))
+first_cut_pct = amts / sp.loc[cut_any, "first_listed_price"]
+cut_day = (first_cut[cut_any] - sp.loc[cut_any, "listed_date"]).dt.days
 
 q = lambda s: {"mean": round(float(s.mean()), 4), "p10": round(float(s.quantile(.1)), 4),
                "p50": round(float(s.median()), 4), "p90": round(float(s.quantile(.9)), 4)}
@@ -290,8 +290,8 @@ empirical = {
     "purchase_to_fair": q(purchase_ratio),
     "purchase_to_fair_by_brand_group": {"common": q(purchase_ratio[~rare]), "rare": q(purchase_ratio[rare])},
     "refurb_to_fair_by_age": {str(b): q(refurb_ratio[age_band == b]) for b in age_band.cat.categories},
-    "listed_to_fair": q(c24["price_index"]),
-    "sale_to_last_listed": q(s24["final_sale_price"] / s24["current_listed_price"]),
+    "listed_to_fair": q(sp["price_index"]),
+    "sale_to_last_listed": q(ssp["final_sale_price"] / ssp["current_listed_price"]),
     "price_cuts": {"share_of_cars_cut": round(float(cut_any.mean()), 3), "first_cut_pct": q(first_cut_pct),
                    "first_cut_day": q(cut_day)},
     "rare_brands_used_for_grouping": RARE,
@@ -305,7 +305,7 @@ def coef_dict(params: pd.Series, drop=("const", "Intercept")) -> dict:
 
 
 # test cases for the TypeScript port: inputs -> expected fair price and median days
-tc_rows = c24.sample(8, random_state=1)
+tc_rows = sp.sample(8, random_state=1)
 tests = [{"input": {"model": r.model, "brand": r.brand, "segment": r.segment, "city": r.city, "fuel": r.fuel,
                     "age_years": int(r.age_years), "km_driven": int(r.km_driven), "owners": int(r.owners),
                     "out_of_state": bool(r.out_of_state), "month": int(r.month), "sale_month": int(r.sale_month),
@@ -359,8 +359,8 @@ out = {
 }
 (HERE / "clean" / "models.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 (HERE / "clean" / "km_curves.json").write_text(json.dumps(curves, ensure_ascii=False))
-c24.drop(columns=["T_price", "E_price", "T_all", "E_all"]).to_parquet(HERE / "clean" / "scored_cars24.parquet", index=False)
-sp.drop(columns=["T_all", "E_all"]).to_parquet(HERE / "clean" / "scored_spinny.parquet", index=False)
+sp.drop(columns=["T_price", "E_price", "T_all", "E_all"]).to_parquet(HERE / "clean" / "scored_spinny.parquet", index=False)
+c24.drop(columns=["T_all", "E_all"]).to_parquet(HERE / "clean" / "scored_cars24.parquet", index=False)
 
 # ----------------------------------------------------------------------------
 print("FAIR-PRICE MODEL (hold-out 20%)")

@@ -2,7 +2,7 @@
 """
 generate.py: writes the RAW, deliberately messy CSVs of SIMULATED listings.
 
-Nothing produced here is real Cars24 or Spinny data. Every number (volumes,
+Nothing produced here is real Spinny or Cars24 data. Every number (volumes,
 prices, pattern strengths) is read from data/config.yaml.
 
 How one simulated car is made (see BRIEF.md section 5):
@@ -16,7 +16,7 @@ How one simulated car is made (see BRIEF.md section 5):
      "MERCEDES", "HR26", missing cells, duplicate rows and a few impossible values.
 
 Run:  .venv/bin/python data/generate.py
-Out:  data/raw/cars24_owned_raw.csv, data/raw/spinny_raw.csv
+Out:  data/raw/spinny_owned_raw.csv, data/raw/cars24_raw.csv
 """
 from __future__ import annotations
 
@@ -53,7 +53,7 @@ LARGE_SEDANS = set(P["p05_city_taste"]["large_sedan_models"])
 SWEET_MODELS = set(P["p01_odometer_sweet_spot"]["sweet_spot_models"])
 K_ELASTIC = P["p07_overpricing"]["elasticity_k"]
 PI = CFG["pricing"]["price_index"]
-PI_MEAN = PI["base"] + PI["gamma_shape"] * PI["gamma_scale"]   # Cars24's average price index
+PI_MEAN = PI["base"] + PI["gamma_shape"] * PI["gamma_scale"]   # Spinny's average price index
 
 
 # ----------------------------------------------------------------------------
@@ -82,8 +82,8 @@ def demand(d: dt.date) -> float:
     return P["p09_seasonality"]["month_demand_mult"][d.month]
 
 
-def spinny_group(age: int, km: int) -> str:
-    g = P["p06_spinny_pricing"]
+def cars24_group(age: int, km: int) -> str:
+    g = P["p06_cars24_pricing"]
     if age <= g["young_lowkm"]["max_age"] and km < g["young_lowkm"]["max_km"]:
         return "young_lowkm"
     if age >= g["old_highkm"]["min_age"] or km > g["old_highkm"]["min_km"]:
@@ -112,15 +112,15 @@ def pick_variant(rng, variants: list, fuel: str) -> str:
 # 1. Car profile
 # ----------------------------------------------------------------------------
 def make_profile(rng, platform: str, listed: dt.date) -> dict:
-    c24 = platform == "cars24"
-    brand_w = {b: v["weight"] for b, v in BRANDS.items()} if c24 else CFG["spinny_brand_weights"]
+    sp = platform == "spinny"
+    brand_w = {b: v["weight"] for b, v in BRANDS.items()} if sp else CFG["cars24_brand_weights"]
     brand = pick(rng, brand_w)
     model = pick(rng, {m: v["w"] for m, v in MODELS.items() if v["brand"] == brand})
     m = MODELS[model]
 
-    city = pick(rng, {c: v["share" if c24 else "spinny_share"] for c, v in CITIES.items()})
+    city = pick(rng, {c: v["share" if sp else "cars24_share"] for c, v in CITIES.items()})
     hubs = CITIES[city]["hubs"]
-    if c24:
+    if sp:
         if len(hubs) == 2:
             f = CFG["hub_split_first"]
             hub = hubs[0] if rng.random() < f else hubs[1]
@@ -128,13 +128,13 @@ def make_profile(rng, platform: str, listed: dt.date) -> dict:
             hub = hubs[0]
         hub_name, hub_state = hub["name"], hub["state"]
     else:
-        hub_name = str(rng.choice(CFG["spinny"]["hubs"][city]))
+        hub_name = str(rng.choice(CFG["cars24"]["hubs"][city]))
         hub_state = hubs[0]["state"]
 
     # Age: never older than the model's availability in India
     since = CFG["model_since"].get(model, CFG["model_since"]["default"])
     max_age = listed.year - since
-    aw = CFG["age_mix"]["weights" if c24 else "spinny_weights"]
+    aw = CFG["age_mix"]["weights" if sp else "cars24_weights"]
     aw = {int(a): w for a, w in aw.items() if int(a) <= max_age}
     age = int(pick(rng, aw)) if aw else max(max_age, 0)
     year = listed.year - age
@@ -153,8 +153,8 @@ def make_profile(rng, platform: str, listed: dt.date) -> dict:
     expected = kc["mean_km_per_year"] * max(age, 0.5)
     s = kc["lognormal_sigma"]
     km = int(max(kc["min_km"], round(expected * math.exp(rng.normal(-s * s / 2, s)))))
-    if not c24:
-        km = int(max(500, round(km / 500) * 500))   # Spinny shows km rounded to 0.5k
+    if not sp:
+        km = int(max(500, round(km / 500) * 500))   # competitor public view: km rounded to 0.5k (simulated display)
 
     owners = int(pick(rng, CFG["owners"] if age > 2 else CFG["owners_young"]))
 
@@ -259,9 +259,9 @@ def clip_days(t: float) -> int:
 
 
 # ----------------------------------------------------------------------------
-# 4a. Cars24 owned stock: pricing, refurb, price cuts, sale
+# 4a. Spinny owned stock: pricing, refurb, price cuts, sale
 # ----------------------------------------------------------------------------
-def sim_cars24(rng, pf: dict, listed: dt.date, book: float | None = None) -> dict:
+def sim_spinny(rng, pf: dict, listed: dt.date, book: float | None = None) -> dict:
     pr, rf = CFG["pricing"], CFG["refurb"]
     book = book_value(pf) if book is None else book
     pi = min(PI["base"] + rng.gamma(PI["gamma_shape"], PI["gamma_scale"]), PI["max"])
@@ -315,25 +315,25 @@ def sim_cars24(rng, pf: dict, listed: dt.date, book: float | None = None) -> dic
 
 
 # ----------------------------------------------------------------------------
-# 4b. Spinny (public view)
+# 4b. Cars24 (public view)
 # ----------------------------------------------------------------------------
-def sim_spinny(rng, pf: dict, listed: dt.date) -> dict:
-    sp, p6 = CFG["spinny"], P["p06_spinny_pricing"]
-    grp = spinny_group(pf["age"], pf["km"])
+def sim_cars24(rng, pf: dict, listed: dt.date) -> dict:
+    c24, p6 = CFG["cars24"], P["p06_cars24_pricing"]
+    grp = cars24_group(pf["age"], pf["km"])
     prem_rng = (p6["young_lowkm"]["premium"] if grp == "young_lowkm"
                 else p6["old_highkm"]["premium"] if grp == "old_highkm" else p6["other_premium"])
-    noise = rng.normal(0, sp["price_noise_sd"])
+    noise = rng.normal(0, c24["price_noise_sd"])
     first = round(book_value(pf) * PI_MEAN * (1 + rng.uniform(*prem_rng)) * (1 + noise), -3)
 
-    t = (base_days(pf) * sp["base_days_mult"] * market_days_mult(pf)
+    t = (base_days(pf) * c24["base_days_mult"] * market_days_mult(pf)
          * (p6["young_lowkm"]["days_mult"] if grp == "young_lowkm" else 1.0)          # pattern 6
          * math.exp(K_ELASTIC * noise)                                                # pattern 7
          / demand(listed + dt.timedelta(days=14))
          * noise_days(rng))
     days = clip_days(t)
     last = first
-    if rng.random() < sp["reprice_share"]:                    # fixed-price model: no speed effect
-        last = first - round(first * rng.uniform(*sp["reprice_pct"]), -3)
+    if rng.random() < c24["reprice_share"]:                    # fixed-price model: no speed effect
+        last = first - round(first * rng.uniform(*c24["reprice_pct"]), -3)
     return dict(first=first, last=last, days=days, delisted=listed + dt.timedelta(days=days))
 
 
@@ -341,7 +341,7 @@ def sim_spinny(rng, pf: dict, listed: dt.date) -> dict:
 # 5. Arrivals over time → keep cars sold in the window or live at the snapshot
 # ----------------------------------------------------------------------------
 def run_platform(platform: str, scale: float):
-    rng = np.random.default_rng(SEED + (0 if platform == "cars24" else 1))
+    rng = np.random.default_rng(SEED + (0 if platform == "spinny" else 1))
     growth = CFG["arrivals"][f"{platform}_growth_per_month"]
     rows, d = [], ARR_START
     while d <= SNAP:
@@ -349,8 +349,8 @@ def run_platform(platform: str, scale: float):
         lam = scale * (1 + growth) ** months * (demand(d) if CFG["arrivals"]["follow_seasonality"] else 1)
         for _ in range(rng.poisson(lam)):
             pf = make_profile(rng, platform, d)
-            out = sim_cars24(rng, pf, d) if platform == "cars24" else sim_spinny(rng, pf, d)
-            end = out["sold"] if platform == "cars24" else out["delisted"]
+            out = sim_spinny(rng, pf, d) if platform == "spinny" else sim_cars24(rng, pf, d)
+            end = out["sold"] if platform == "spinny" else out["delisted"]
             if end < WIN_START:
                 continue                                   # sold before our window: never seen
             rows.append((d, pf, out))
@@ -359,7 +359,7 @@ def run_platform(platform: str, scale: float):
 
 
 def count_window(rows, platform):
-    key = "sold" if platform == "cars24" else "delisted"
+    key = "sold" if platform == "spinny" else "delisted"
     sold = sum(1 for _, _, o in rows if WIN_START <= o[key] <= WIN_END)
     live = sum(1 for _, _, o in rows if o[key] > SNAP)
     return sold, live
@@ -367,7 +367,7 @@ def count_window(rows, platform):
 
 def simulate(platform: str):
     """Tune the arrival rate (2 passes) so ~target cars are sold within the window."""
-    target = CFG["volumes"]["cars24_sold" if platform == "cars24" else "spinny_listings"]
+    target = CFG["volumes"]["spinny_sold" if platform == "spinny" else "cars24_listings"]
     scale = target / 365
     for _ in range(3):
         rows, rng = run_platform(platform, scale)
@@ -379,7 +379,7 @@ def simulate(platform: str):
 # ----------------------------------------------------------------------------
 # 6. Build clean "truth" records
 # ----------------------------------------------------------------------------
-def cars24_records(rows, rng) -> list[dict]:
+def spinny_records(rows, rng) -> list[dict]:
     recs = []
     all_hubs = {c: [h["name"] for h in v["hubs"]] for c, v in CITIES.items()}
     for listed, pf, o in sorted(rows, key=lambda r: r[0]):
@@ -411,19 +411,19 @@ def add_outliers(recs, rng):
     """A few deliberately odd cars (Maybach-style flagship, very cheap old diesels)."""
     for i, ol in enumerate(CFG["outliers"]):
         listed = WIN_START + dt.timedelta(days=int(rng.integers(30, 300)))
-        pf = make_profile(rng, "cars24", listed)
+        pf = make_profile(rng, "spinny", listed)
         m = MODELS[ol["model"]]
         hub = CITIES[ol["city"]]["hubs"][0]
         pf.update(brand=m["brand"], model=ol["model"], variant=ol["variant"], segment=m["segment"],
                   city=ol["city"], hub=hub["name"], year=ol["year"], age=listed.year - ol["year"],
                   km=ol["km"], fuel=ol["fuel"], rare=m["brand"] in RARE)
-        o = sim_cars24(rng, pf, listed, book=ol["fair_price_lakh"] * 1e5)
+        o = sim_spinny(rng, pf, listed, book=ol["fair_price_lakh"] * 1e5)
         rows = [(listed, pf, o)]
-        recs.extend(cars24_records(rows, rng))
+        recs.extend(spinny_records(rows, rng))
     return recs
 
 
-def spinny_records(rows) -> list[dict]:
+def cars24_records(rows) -> list[dict]:
     recs = []
     for listed, pf, o in sorted(rows, key=lambda r: r[0]):
         live = o["delisted"] > SNAP
@@ -458,11 +458,11 @@ def indian_commas(n: int) -> str:
     return ("-" if n < 0 else "") + s
 
 
-def r_price(rng, inr, spinny=False) -> str:
+def r_price(rng, inr, cars24=False) -> str:
     if inr is None or (isinstance(inr, float) and math.isnan(inr)):
         return ""
     lakh = inr / 1e5
-    if spinny:
+    if cars24:
         return f"{lakh:.2f} Lakh" if rng.random() < 0.85 else f"₹{lakh:.2f} lakh"
     if abs(inr) >= 1e7 and rng.random() < 0.7:
         return f"₹{inr / 1e7:.2f} Crore"
@@ -474,15 +474,15 @@ def r_rupees(rng, inr) -> str:
     return f"₹{indian_commas(int(inr))}" if rng.random() < 0.7 else str(int(inr))
 
 
-def r_km(rng, km, spinny=False) -> str:
-    if spinny:
+def r_km(rng, km, cars24=False) -> str:
+    if cars24:
         return f"{km / 1000:g}K km" if rng.random() < 0.9 else f"{indian_commas(km)} km"
     return f"{indian_commas(km)} km" if rng.random() < 0.7 else f"{km:,} km"
 
 
-def r_reg(rng, code, spinny=False) -> str:
+def r_reg(rng, code, cars24=False) -> str:
     st, num = code.split("-")
-    if spinny:
+    if cars24:
         return f"{st}{num}" if rng.random() < 0.9 else code
     u = rng.random()
     return code if u < 0.8 else f"{st}{num}" if u < 0.9 else f"{st} {num}"
@@ -522,7 +522,7 @@ def r_status(rng, s):
     return s if rng.random() < 0.7 else s.title() if rng.random() < 0.5 else s.upper()
 
 
-def render_cars24(rng, r: dict) -> dict:
+def render_spinny(rng, r: dict) -> dict:
     return {
         "stock_id": r["stock_id"],
         "city": str(rng.choice(MESS["city_spellings"][r["city"]])),
@@ -552,7 +552,7 @@ def render_cars24(rng, r: dict) -> dict:
     }
 
 
-def render_spinny(rng, r: dict) -> dict:
+def render_cars24(rng, r: dict) -> dict:
     return {
         "listing_id": r["listing_id"],
         "city": str(rng.choice(MESS["city_spellings"][r["city"]])),
@@ -563,13 +563,13 @@ def render_spinny(rng, r: dict) -> dict:
         "year": str(r["year"]),
         "fuel": r_fuel(rng, r["fuel"]),
         "transmission": r_trans(rng, r["transmission"]),
-        "km_driven": r_km(rng, r["km_driven"], spinny=True),
+        "km_driven": r_km(rng, r["km_driven"], cars24=True),
         "owners": r_owners(rng, r["owners"]),
-        "reg_code": r_reg(rng, r["reg_code"], spinny=True),
+        "reg_code": r_reg(rng, r["reg_code"], cars24=True),
         "first_seen_date": r_date(rng, r["first_seen_date"]),
         "last_seen_date": r_date(rng, r["last_seen_date"]),
-        "first_listed_price": r_price(rng, r["first_listed_price"], spinny=True),
-        "last_listed_price": r_price(rng, r["last_listed_price"], spinny=True),
+        "first_listed_price": r_price(rng, r["first_listed_price"], cars24=True),
+        "last_listed_price": r_price(rng, r["last_listed_price"], cars24=True),
         "status": r_status(rng, r["status"]),
     }
 
@@ -616,25 +616,25 @@ def make_messy(rng, recs: list[dict], render, price_col: str) -> pd.DataFrame:
 def main():
     (HERE / "raw").mkdir(exist_ok=True)
 
-    rows, rng = simulate("cars24")
-    sold, live = count_window(rows, "cars24")
-    recs = add_outliers(cars24_records(rows, rng), rng)
+    rows, rng = simulate("spinny")
+    sold, live = count_window(rows, "spinny")
+    recs = add_outliers(spinny_records(rows, rng), rng)
     recs.sort(key=lambda r: r["listed_date"])
     for i, r in enumerate(recs, 1):
-        r["stock_id"] = f"C24L-{i:06d}"
-    df = make_messy(np.random.default_rng(SEED + 10), recs, render_cars24, "first_listed_price")
-    df.to_csv(HERE / "raw" / "cars24_owned_raw.csv", index=False)
-    print(f"Cars24: {len(recs)} cars ({sold} sold in window, {live} live at {SNAP}) "
+        r["stock_id"] = f"SPMX-{i:06d}"
+    df = make_messy(np.random.default_rng(SEED + 10), recs, render_spinny, "first_listed_price")
+    df.to_csv(HERE / "raw" / "spinny_owned_raw.csv", index=False)
+    print(f"Spinny: {len(recs)} cars ({sold} sold in window, {live} live at {SNAP}) "
           f"-> {len(df)} raw rows")
 
-    srows, _ = simulate("spinny")
-    ssold, slive = count_window(srows, "spinny")
-    srecs = spinny_records(srows)
+    srows, _ = simulate("cars24")
+    ssold, slive = count_window(srows, "cars24")
+    srecs = cars24_records(srows)
     for i, r in enumerate(srecs, 1):
-        r["listing_id"] = f"SPN-{100000 + i}"
-    sdf = make_messy(np.random.default_rng(SEED + 11), srecs, render_spinny, "first_listed_price")
-    sdf.to_csv(HERE / "raw" / "spinny_raw.csv", index=False)
-    print(f"Spinny: {len(srecs)} listings ({ssold} delisted in window, {slive} live) "
+        r["listing_id"] = f"C24-{100000 + i}"
+    sdf = make_messy(np.random.default_rng(SEED + 11), srecs, render_cars24, "first_listed_price")
+    sdf.to_csv(HERE / "raw" / "cars24_raw.csv", index=False)
+    print(f"Cars24: {len(srecs)} listings ({ssold} delisted in window, {slive} live) "
           f"-> {len(sdf)} raw rows")
 
 

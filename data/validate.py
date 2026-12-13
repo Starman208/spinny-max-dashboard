@@ -7,10 +7,10 @@ data/clean/*.parquet with standard statistics and compares the answer with the
 strength planted in config.yaml:
 
   * Price patterns   -> regression of log(first listed price) on model, age, km,
-                        owners, city, ... (Cars24 + Spinny pooled).
+                        owners, city, ... (Spinny + Cars24 pooled).
   * Speed patterns   -> survival regression (log-normal AFT) of days-to-sell.
                         Live cars count as "still unsold" (censored), so slow
-                        cars are not lost. Cars24 cars are censored at their first
+                        cars are not lost. Spinny cars are censored at their first
                         price cut, so a cut does not hide how slow the car was.
   * Margins, price cuts, year-end discount, holding cost -> direct comparisons.
 
@@ -42,8 +42,8 @@ P = CFG["patterns"]
 WIN_START = pd.Timestamp(str(CFG["meta"]["window_start"]))
 SNAP = pd.Timestamp(str(CFG["meta"]["snapshot_date"]))
 
-c24 = pd.read_parquet(HERE / "clean" / "cars24_owned.parquet")
-sp = pd.read_parquet(HERE / "clean" / "spinny.parquet")
+sp = pd.read_parquet(HERE / "clean" / "spinny_owned.parquet")
+c24 = pd.read_parquet(HERE / "clean" / "cars24.parquet")
 
 
 # ----------------------------------------------------------------------------
@@ -52,7 +52,7 @@ sp = pd.read_parquet(HERE / "clean" / "spinny.parquet")
 def features(df: pd.DataFrame, platform: str) -> pd.DataFrame:
     f = pd.DataFrame(index=df.index)
     f["platform"] = platform
-    f["listed"] = df["listed_date" if platform == "cars24" else "first_seen_date"]
+    f["listed"] = df["listed_date" if platform == "spinny" else "first_seen_date"]
     f["price"] = df["first_listed_price"]
     for c in ["model", "brand", "city", "segment", "fuel", "age_years", "km_driven", "owners", "out_of_state"]:
         f[c] = df[c]
@@ -81,14 +81,14 @@ def features(df: pd.DataFrame, platform: str) -> pd.DataFrame:
     f["s_octnov"] = m.isin([10, 11]).astype(int)
     f["s_dec"] = (m == 12).astype(int)
     f["s_mar"] = (m == 3).astype(int)
-    f["is_spinny"] = int(platform == "spinny")
-    g = P["p06_spinny_pricing"]
+    f["is_cars24"] = int(platform == "cars24")
+    g = P["p06_cars24_pricing"]
     young = (age <= g["young_lowkm"]["max_age"]) & (km < g["young_lowkm"]["max_km"])
     old = ((age >= g["old_highkm"]["min_age"]) | (km > g["old_highkm"]["min_km"])) & ~young
-    sp_ = int(platform == "spinny")
-    f["sp_young"] = young.astype(int) * sp_
-    f["sp_old"] = old.astype(int) * sp_
-    f["sp_other"] = (~young & ~old).astype(int) * sp_
+    c24_ = int(platform == "cars24")
+    f["c24_young"] = young.astype(int) * c24_
+    f["c24_old"] = old.astype(int) * c24_
+    f["c24_other"] = (~young & ~old).astype(int) * c24_
     # price-model terms
     f["age_jlr"] = age * f["brand"].isin(["Land Rover", "Jaguar"])
     f["age_pl"] = age * f["brand"].isin(["Porsche", "Lexus"])
@@ -101,7 +101,7 @@ def features(df: pd.DataFrame, platform: str) -> pd.DataFrame:
     return f
 
 
-F24, FSP = features(c24, "cars24"), features(sp, "spinny")
+FSP, F24 = features(sp, "spinny"), features(c24, "cars24")
 results = []   # (pattern, check, planted, recovered, lo, hi, n, ok)
 Z = 2.576      # 99% intervals: ~40 checks run at once, so 95% would give ~2 false alarms by chance
 MIN_N = 15     # fewer cars than this cannot test the effect; shown as LOW-N, not graded
@@ -120,14 +120,14 @@ def judge(pattern, name, planted, est, lo, hi, n, kind="mult", tol=None):
 
 
 # ----------------------------------------------------------------------------
-# A. Price model (log first listed price), Cars24 + Spinny
+# A. Price model (log first listed price), Spinny + Cars24
 # ----------------------------------------------------------------------------
-price_df = pd.concat([F24, FSP])
+price_df = pd.concat([FSP, F24])
 price_terms = ("age_years + age_jlr + age_pl + age_audi + ev3 + xkm + cliff + owner2 + owner3 + dd78 + dd9"
-               " + oos_def + oos_blr + hybrid + sp_young + sp_old + sp_other + C(model) + C(city)")
+               " + oos_def + oos_blr + hybrid + c24_young + c24_old + c24_other + C(model) + C(city)")
 pm = smf.ols(f"np.log(price) ~ {price_terms}", data=price_df).fit()
 ci = pm.conf_int(alpha=0.01)
-F24["r"] = pm.resid.loc[price_df["platform"] == "cars24"].values   # log price index vs fitted book
+FSP["r"] = pm.resid.loc[price_df["platform"] == "spinny"].values   # log price index vs fitted book
 
 
 def price_mult(pattern, name, term, planted, n):
@@ -156,38 +156,38 @@ for term, name, planted, br in [("age_jlr", "JLR yearly retention vs base (pts)"
     b, (lo, hi) = pm.params[term], ci.loc[term]
     tr = lambda x: base_rate * (math.exp(x) - 1)
     judge(12, name, planted, tr(b), tr(lo), tr(hi), int(price_df.brand.isin(br).sum()), "abs", 0.01)
-p6 = P["p06_spinny_pricing"]
-for term, name, rng_ in [("sp_young", "Spinny vs Cars24 price, ≤3 yrs & <40k km", p6["young_lowkm"]["premium"]),
-                         ("sp_old", "Spinny vs Cars24 price, ≥6 yrs or >80k km", p6["old_highkm"]["premium"])]:
+p6 = P["p06_cars24_pricing"]
+for term, name, rng_ in [("c24_young", "Cars24 vs Spinny price, ≤3 yrs & <40k km", p6["young_lowkm"]["premium"]),
+                         ("c24_old", "Cars24 vs Spinny price, ≥6 yrs or >80k km", p6["old_highkm"]["premium"])]:
     b, (lo, hi) = pm.params[term], ci.loc[term]
     judge(6, name, float(np.mean(rng_)), math.exp(b) - 1, math.exp(lo) - 1, math.exp(hi) - 1, nn(term), "abs", 0.01)
 
 # ----------------------------------------------------------------------------
 # B. Days-to-sell survival model (log-normal AFT), listings from window start
 # ----------------------------------------------------------------------------
-def durations_c24(f: pd.DataFrame) -> pd.DataFrame:
-    first_cut = c24["price_cut_dates"].map(lambda s: pd.NaT if s == "" else pd.Timestamp(s.split(";")[0]))
-    sold = c24["status"] == "sold"
+def durations_sp(f: pd.DataFrame) -> pd.DataFrame:
+    first_cut = sp["price_cut_dates"].map(lambda s: pd.NaT if s == "" else pd.Timestamp(s.split(";")[0]))
+    sold = sp["status"] == "sold"
     t = np.where(first_cut.notna(), (first_cut - f["listed"]).dt.days,
-                 np.where(sold, c24["days_to_sell"], (SNAP - f["listed"]).dt.days))
+                 np.where(sold, sp["days_to_sell"], (SNAP - f["listed"]).dt.days))
     e = np.where(first_cut.notna(), 0, sold.astype(int))
     f = f.assign(T=np.maximum(t, 0.5), E=e)
-    f["r_c24"] = f["r"]
-    f["heavy_old"] = ((c24["age_years"] >= P["p13_refurb_payback"]["min_age"])
-                      & (c24["refurb_cost"] / c24["first_listed_price"] > P["p13_refurb_payback"]["min_refurb_pct"])
+    f["r_sp"] = f["r"]
+    f["heavy_old"] = ((sp["age_years"] >= P["p13_refurb_payback"]["min_age"])
+                      & (sp["refurb_cost"] / sp["first_listed_price"] > P["p13_refurb_payback"]["min_refurb_pct"])
                       ).astype(int)
     return f
 
 
-def durations_sp(f: pd.DataFrame) -> pd.DataFrame:
-    return f.assign(T=np.maximum(sp["days_on_site"], 0.5), E=(sp["status"] == "delisted").astype(int),
-                    r_c24=0.0, heavy_old=0)
+def durations_c24(f: pd.DataFrame) -> pd.DataFrame:
+    return f.assign(T=np.maximum(c24["days_on_site"], 0.5), E=(c24["status"] == "delisted").astype(int),
+                    r_sp=0.0, heavy_old=0)
 
 
-D24 = durations_c24(F24)
-D24 = D24[D24["r"].abs() <= 0.25]                          # drop the handful of price outliers
 DSP = durations_sp(FSP)
-days_df = pd.concat([D24, DSP])
+DSP = DSP[DSP["r"].abs() <= 0.25]                          # drop the handful of price outliers
+D24 = durations_c24(F24)
+days_df = pd.concat([DSP, D24])
 days_df = days_df[days_df["listed"] >= WIN_START]          # cohort fully observed from listing
 
 seg = pd.get_dummies(days_df["segment"], prefix="seg").drop(columns="seg_mid_suv").astype(int)
@@ -195,7 +195,7 @@ cty = pd.get_dummies(days_df["city"], prefix="city").drop(columns="city_Delhi NC
 cty.columns = [c.replace(" ", "_") for c in cty.columns]
 xcols = ["kb_lt15", "kb_15_30", "kb_30_60", "kb_100p", "sweet", "dd78", "dd9", "oos_def", "oos_blr",
          "lsed_slow", "suv_chd", "owner2", "owner3", "rare", "mini_bm", "mini_chd", "s_octnov", "s_dec",
-         "s_mar", "is_spinny", "sp_young", "r_c24", "heavy_old"]
+         "s_mar", "is_cars24", "c24_young", "r_sp", "heavy_old"]
 X = pd.concat([days_df[xcols + ["T", "E"]].reset_index(drop=True),
                seg.reset_index(drop=True), cty.reset_index(drop=True)], axis=1).astype(float)
 aft = LogNormalAFTFitter().fit(X, duration_col="T", event_col="E")
@@ -225,10 +225,10 @@ days_mult(4, "Out-of-state (not Bengaluru): days ×", "oos_def", p4["default"]["
 days_mult(4, "Out-of-state in Bengaluru: days ×", "oos_blr", p4["Bengaluru"]["days_mult"])
 days_mult(5, "Large sedans in Chandigarh/Hyderabad: days ×", "lsed_slow", 1.5)
 days_mult(5, "SUVs in Chandigarh: days ×", "suv_chd", P["p05_city_taste"]["suv_cities"]["Chandigarh Tricity"])
-days_mult(6, "Spinny young low-km: days ×", "sp_young", p6["young_lowkm"]["days_mult"])
-b, lo, hi = S.loc["r_c24", "coef"], S.loc["r_c24", "coef lower 95%"], S.loc["r_c24", "coef upper 95%"]
+days_mult(6, "Cars24 young low-km: days ×", "c24_young", p6["young_lowkm"]["days_mult"])
+b, lo, hi = S.loc["r_sp", "coef"], S.loc["r_sp", "coef lower 95%"], S.loc["r_sp", "coef upper 95%"]
 judge(7, "Overpricing k in days × exp(k·(index−1))", P["p07_overpricing"]["elasticity_k"], b, lo, hi,
-      int((X.is_spinny == 0).sum()), "mult", 0.15)
+      int((X.is_cars24 == 0).sum()), "mult", 0.15)
 dm = P["p09_seasonality"]["month_demand_mult"]
 days_mult(9, "Demand × Oct–Nov (festive)", "s_octnov", dm[10], invert=True)
 days_mult(9, "Demand × December", "s_dec", dm[12], invert=True)
@@ -248,7 +248,7 @@ days_mult(15, "Mini in Chandigarh: days ×", "mini_chd", pm15["Chandigarh Tricit
 # C. Price cuts (pattern 8): remaining time after the cut, cut vs not cut
 # ----------------------------------------------------------------------------
 p8 = P["p08_price_cuts"]
-c = c24.assign(listed=F24["listed"])
+c = sp.assign(listed=FSP["listed"])
 c = c[(c["listed"] >= WIN_START) & (c["listed"] + pd.Timedelta(days=p8["check_day"] + 2) <= SNAP)]
 first_cut = c["price_cut_dates"].map(lambda s: pd.NaT if s == "" else pd.Timestamp(s.split(";")[0]))
 total = np.where(c["status"] == "sold", c["days_to_sell"], (SNAP - c["listed"]).dt.days)
@@ -265,12 +265,12 @@ judge(8, "Share of cars unsold at ~day 21 that get a cut", p8["cut_share_of_unso
       share - Z * se, share + Z * se, len(R), "abs", 0.05)
 
 # ----------------------------------------------------------------------------
-# D. Margins, year-end discount, holding cost (Cars24 sold cars)
+# D. Margins, year-end discount, holding cost (Spinny sold cars)
 # ----------------------------------------------------------------------------
-s = c24[c24["status"] == "sold"].copy()
-s["r"] = F24.loc[s.index, "r"]
+s = sp[sp["status"] == "sold"].copy()
+s["r"] = FSP.loc[s.index, "r"]
 s["gm"] = (s.final_sale_price - s.purchase_price - s.refurb_cost) / s.final_sale_price
-s["rare"] = F24.loc[s.index, "rare"]
+s["rare"] = FSP.loc[s.index, "rare"]
 s["heavy"] = (s.refurb_cost / s.first_listed_price > P["p13_refurb_payback"]["min_refurb_pct"]).astype(int)
 s["discount"] = np.log(s.final_sale_price / s.first_listed_price)
 
@@ -336,13 +336,13 @@ for pat, name, planted, est, lo, hi, n, ok in results:
 summary = [f"Pattern {p}: {'PASS' if (v and all(v)) else 'FAIL'}" for p, v in sorted(by_pattern.items())]
 n_pass = sum(bool(v) and all(v) for v in by_pattern.values())
 
-sold = c24[c24.status == "sold"]
+sold = sp[sp.status == "sold"]
 win = sold[(sold.sold_date >= WIN_START) & (sold.sold_date <= pd.Timestamp(str(CFG["meta"]["window_end"])))]
 gm_all = (win.final_sale_price - win.purchase_price - win.refurb_cost) / win.final_sale_price
 realism = [
-    f"- Cars24 sold in window: **{len(win)}**; live/reserved at {SNAP.date()}: **{(c24.status != 'sold').sum()}**",
-    f"- Spinny delisted in window: **{((sp.status == 'delisted') & (sp.last_seen_date <= pd.Timestamp(str(CFG['meta']['window_end'])))).sum()}**; live: **{(sp.status == 'live').sum()}**",
-    f"- Median Cars24 days-to-sell: **{sold.days_to_sell.median():.0f}** (target 25–35); over 90 days: **{(sold.days_to_sell > 90).mean():.1%}**",
+    f"- Spinny sold in window: **{len(win)}**; live/reserved at {SNAP.date()}: **{(sp.status != 'sold').sum()}**",
+    f"- Cars24 delisted in window: **{((c24.status == 'delisted') & (c24.last_seen_date <= pd.Timestamp(str(CFG['meta']['window_end'])))).sum()}**; live: **{(c24.status == 'live').sum()}**",
+    f"- Median Spinny days-to-sell: **{sold.days_to_sell.median():.0f}** (target 25–35); over 90 days: **{(sold.days_to_sell > 90).mean():.1%}**",
     f"- Average gross margin: **{gm_all.mean():.1%}** (target 6–9%); average net margin after holding cost: **{s.loc[s.index.isin(win.index), 'nm'].mean():.1%}** (cars sold in window)",
     f"- Price model R² (log price): **{pm.rsquared:.3f}**; days model concordance: **{aft.concordance_index_:.2f}**",
 ]

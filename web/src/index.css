@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #f3f5f8;
+  --color-ink: #f6f4f9;
   --color-panel: #ffffff;
-  --color-panel2: #f6f8fb;
-  --color-line: #e2e7ee;
-  --color-text: #14213d;
-  --color-muted: #52617a;
-  --color-dim: #66738a;
-  --color-gold: #b8502a;      /* UI accent: dark coral, readable on white (token name kept) */
-  --color-c24: #e0602f;       /* Cars24 chart marks */
-  --color-spn: #3b6ea5;       /* Spinny chart marks */
-  --color-navy: #11395d;     /* header band */
-  --color-peach: #fd9b6c;    /* accent on navy */
-  --shadow-card: 0 1px 2px rgb(20 33 61 / 0.04), 0 6px 20px rgb(20 33 61 / 0.06);
+  --color-panel2: #f8f6fb;
+  --color-line: #e6e1ee;
+  --color-text: #22153a;
+  --color-muted: #5a5170;
+  --color-dim: #6e6684;
+  --color-gold: #c8173f;      /* UI accent: dark Spinny red, readable on white (token name kept) */
+  --color-own: #ed264f;       /* Spinny chart marks (Spinny red) */
+  --color-comp: #2a7f8f;      /* Cars24 chart marks (neutral teal, not Cars24 branding) */
+  --color-navy: #2e054e;     /* header band: Spinny deep purple (token name kept) */
+  --color-peach: #ff7d96;    /* accent on the purple band (token name kept) */
+  --shadow-card: 0 1px 2px rgb(46 5 78 / 0.04), 0 6px 20px rgb(46 5 78 / 0.06);
   --color-good: #23804f;
   --color-warn: #9a6210;
   --color-bad: #c43a4a;
@@ -23,7 +23,7 @@
 html { background: var(--color-ink); color: var(--color-text); -webkit-text-size-adjust: 100%; }
 body { margin: 0; font-family: var(--font-sans); font-feature-settings: "tnum" 1; }
 .tabular { font-variant-numeric: tabular-nums; }
-::selection { background: #fd9b6c55; }
+::selection { background: #ff7d9655; }
 
 /* two-thumb range slider built from two overlaid native inputs */
 .dual { position: relative; height: 28px; }

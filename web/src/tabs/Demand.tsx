@@ -6,7 +6,7 @@ import { grossMargin } from "../lib/data";
 import { groupBy, kaplanMeier, median } from "../lib/stats";
 import { fmtDays, fmtINR, fmtInt, fmtKm, fmtPct } from "../lib/format";
 import { ageBand, kmBand5 } from "../lib/insights";
-import { C, RAMP_BLUE, RAMP_C24, SERIES } from "../lib/theme";
+import { C, RAMP_COMP, RAMP_OWN, SERIES } from "../lib/theme";
 import { Card, ChartCard, Segmented, SmallButton } from "../components/ui";
 import type { Platform, Row } from "../lib/types";
 import { csvRow } from "./Overview";
@@ -32,7 +32,7 @@ export default function Demand() {
   const { data, filters } = useApp();
   const narrow = useNarrow();
   const panelRef = useRef<HTMLDivElement>(null);
-  const plat: Platform = filters.platform === "Spinny" ? "Spinny" : "Cars24";
+  const plat: Platform = filters.platform === "Cars24" ? "Cars24" : "Spinny";
   const [metric, setMetric] = useState<Metric>("days");
   const [dim, setDim] = useState<RowDim>("model");
   const [width, setWidth] = useState(20_000);
@@ -44,7 +44,7 @@ export default function Demand() {
   const rows = useMemo(() => applyFilters(data.rows, filters).filter((r) => r.platform === plat), [data.rows, filters, plat]);
   const segLabel = (s: string) => data.meta.segments[s]?.label ?? s;
   const keyOf = (r: Row) => (dim === "model" ? r.model : segLabel(r.segment));
-  const m: Metric = plat === "Spinny" && metric === "margin" ? "days" : metric;
+  const m: Metric = plat === "Cars24" && metric === "margin" ? "days" : metric;
 
   // ------------------------------------------------------------------ heatmap
   const cutoff30 = new Date(Date.parse(data.meta.snapshot_date) - 30 * 86_400_000).toISOString().slice(0, 10);
@@ -91,7 +91,7 @@ export default function Demand() {
   }, [rows, width, dim, m, data.meta.segments, cutoff30]);
 
   const metricLabel = { days: "Median days to sell", sold: "Cars sold", sellthrough: "Sold within 30 days", margin: "Median gross margin" }[m];
-  const ramp = plat === "Spinny" ? RAMP_BLUE : RAMP_C24;
+  const ramp = plat === "Cars24" ? RAMP_COMP : RAMP_OWN;
   const heatData: Data[] = [{
     type: "heatmap",
     x: heat.bands.map((b) => b.label), y: heat.names.map((n) => (narrow ? shortLabel(n) : n)), z: heat.z, text: heat.text as never, customdata: heat.custom as never,
@@ -119,7 +119,7 @@ export default function Demand() {
   const curveGroups = useMemo(() => groupBy(cohort, curveKey), [cohort, curveDim]);
   const curveOrder = curveDim === "km"
     ? ["<15k km", "15–30k km", "30–60k km", "60k–1 lakh km", ">1 lakh km"]
-    : curveDim === "platform" ? ["Cars24", "Spinny"]
+    : curveDim === "platform" ? ["Spinny", "Cars24"]
       : Array.from(curveGroups.keys()).sort((a, b) => curveGroups.get(b)!.length - curveGroups.get(a)!.length);
   const available = curveOrder.filter((k) => (curveGroups.get(k)?.length ?? 0) >= 10);
   const defaultPick = curveDim === "km" ? ["15–30k km", "30–60k km", "60k–1 lakh km", ">1 lakh km"] : available.slice(0, 4);
@@ -146,7 +146,7 @@ export default function Demand() {
     type: "scatter", mode: "markers", x: sold.map((r) => r.km), y: sold.map((r) => r.age + (hash(r.id) - 0.5) * 0.6),
     text: sold.map((r) => `${r.year} ${r.model}<br>${fmtKm(r.km)} · ${r.city}<br>${r.days} days`) as never,
     marker: {
-      size: 8, color: sold.map((r) => Math.min(r.days!, 90)), colorscale: (plat === "Spinny" ? RAMP_BLUE : RAMP_C24).slice(1).map(([, c], i, a) => [i / (a.length - 1), c]) as never, reversescale: true,
+      size: 8, color: sold.map((r) => Math.min(r.days!, 90)), colorscale: (plat === "Cars24" ? RAMP_COMP : RAMP_OWN).slice(1).map(([, c], i, a) => [i / (a.length - 1), c]) as never, reversescale: true,
       opacity: 0.85, line: { color: C.panel, width: 1 },
       showscale: !narrow,
       colorbar: { thickness: 10, outlinewidth: 0, tickfont: { color: C.muted, size: 10 }, ticksuffix: "" },
@@ -162,7 +162,7 @@ export default function Demand() {
   return (
     <div className="space-y-4">
       {filters.platform === "both" && (
-        <p className="text-xs text-muted">Showing Cars24 owned stock. Pick <b className="text-text">Spinny</b> in the platform switch to see Spinny (days = until delisted).</p>
+        <p className="text-xs text-muted">Showing Spinny owned stock. Pick <b className="text-text">Cars24</b> in the platform switch to see Cars24 (days = until delisted).</p>
       )}
       <ChartCard
         title={`Where demand is: ${dim === "model" ? "model" : "segment"} × km band`}
@@ -171,7 +171,7 @@ export default function Demand() {
           <>
             <Segmented<Metric> label="Metric" value={m} onChange={(v) => { setMetric(v); }}
               options={[{ value: "days", label: "Days" }, { value: "sold", label: "Sold" }, { value: "sellthrough", label: "Sold ≤30d" },
-                ...(plat === "Cars24" ? [{ value: "margin" as Metric, label: "Margin" }] : [])]} />
+                ...(plat === "Spinny" ? [{ value: "margin" as Metric, label: "Margin" }] : [])]} />
             <Segmented<RowDim> label="Rows" value={dim} onChange={(v) => { setDim(v); setSel(null); }}
               options={[{ value: "model", label: "Model" }, { value: "segment", label: "Segment" }]} />
           </>
@@ -222,7 +222,7 @@ export default function Demand() {
                     <td className="px-2 py-1.5">{fmtInt(r.km)}</td>
                     <td className="px-2 py-1.5">{r.city}<div className="text-dim">{r.hub.replace(" (simulated)", "")}</div></td>
                     <td className="px-2 py-1.5">{fmtINR(r.firstPrice)}<div className="text-dim">{(r.pi * 100 - 100).toFixed(0)}% vs fair</div></td>
-                    <td className="px-2 py-1.5">{r.sold ? (plat === "Spinny" ? "delisted" : "sold") : r.status}</td>
+                    <td className="px-2 py-1.5">{r.sold ? (plat === "Cars24" ? "delisted" : "sold") : r.status}</td>
                     <td className="px-2 py-1.5">{r.sold ? r.days : `${r.ageOnSite} so far`}</td>
                   </tr>
                 ))}

@@ -43,7 +43,7 @@ function MultiSelect({ label, options, value, onChange, format }: {
               <label key={o} className="flex cursor-pointer items-center gap-2 rounded px-2 py-1.5 text-sm hover:bg-white/5">
                 <input
                   type="checkbox"
-                  className="accent-[#b8502a]"
+                  className="accent-[#c8173f]"
                   checked={on}
                   onChange={() => onChange(on ? value.filter((v) => v !== o) : [...value, o])}
                 />
@@ -142,7 +142,7 @@ export default function FilterBar({ rows, meta, filters, setFilters, bounds, mod
           label="Platform"
           value={filters.platform}
           onChange={(v) => set("platform", v)}
-          options={[{ value: "both", label: "Both" }, { value: "Cars24", label: "Cars24 owned" }, { value: "Spinny", label: "Spinny" }]}
+          options={[{ value: "both", label: "Both" }, { value: "Spinny", label: "Spinny owned" }, { value: "Cars24", label: "Cars24" }]}
         />}
         {n > 0 && (
           <button type="button" className="text-xs text-gold underline-offset-2 hover:underline" onClick={() => setFilters(defaultFilters(bounds))}>
@@ -182,7 +182,7 @@ export default function FilterBar({ rows, meta, filters, setFilters, bounds, mod
           <div className="col-span-2 lg:col-span-1"><DualRange label="Listed price (₹ lakh)" min={bounds.priceLakh[0]} max={bounds.priceLakh[1]} step={1} value={filters.priceLakh}
             onChange={(v) => set("priceLakh", v)} format={(n) => `${n} L`} /></div>
           <p className="col-span-2 self-end text-[11px] leading-snug text-dim lg:col-span-1">
-            Live stock is always included. The period applies to sold (Cars24) and delisted (Spinny) cars.
+            Live stock is always included. The period applies to sold (Spinny) and delisted (Cars24) cars.
           </p>
           <button type="button" onClick={() => setOpen(false)} className="col-span-2 rounded-lg bg-gold py-2 text-sm font-semibold text-white lg:hidden">
             Show results

@@ -1,6 +1,6 @@
 // Shapes of the JSON files written by data/export.py
 
-export interface Cars24Raw {
+export interface SpinnyRaw {
   id: string; city: string; hub: string; brand: string; model: string; variant: string; segment: string;
   year: number; age: number; fuel: string; trans: string; km: number; owners: number; reg: string;
   reg_state: string; oos: boolean; colour: string; stock_in: string; purchase: number; refurb: number;
@@ -10,28 +10,28 @@ export interface Cars24Raw {
   cuts: [string, number][];
 }
 
-export interface SpinnyRaw {
+export interface Cars24Raw {
   id: string; city: string; hub: string; brand: string; model: string; variant: string; segment: string;
   year: number; age: number; fuel: string; trans: string; km: number; owners: number; reg: string;
   oos: boolean; first_seen: string; last_seen: string; first_price: number; price: number;
   status: "live" | "delisted"; days: number; fair: number; pi: number; imputed: boolean;
 }
 
-export type Platform = "Cars24" | "Spinny";
+export type Platform = "Spinny" | "Cars24";
 
-/** One car on either platform, in a common shape. Spinny "sold" = delisted (a proxy). */
+/** One car on either platform, in a common shape. Cars24 "sold" = delisted (a proxy). */
 export interface Row {
   id: string; platform: Platform; city: string; hub: string; brand: string; model: string; variant: string;
   segment: string; year: number; age: number; fuel: string; km: number; owners: number; reg: string;
   oos: boolean;
-  listed: string;            // listed date (Cars24) / first seen (Spinny)
-  end: string | null;        // sold date (Cars24) / last seen if delisted (Spinny)
-  sold: boolean;             // sold (Cars24) or delisted (Spinny)
+  listed: string;            // listed date (Spinny) / first seen (Cars24)
+  end: string | null;        // sold date (Spinny) / last seen if delisted (Cars24)
+  sold: boolean;             // sold (Spinny) or delisted (Cars24)
   live: boolean;             // live or reserved at the snapshot
   firstPrice: number; price: number; fair: number; pi: number;
   days: number | null;       // days to sell / days on site for sold rows
   ageOnSite: number;         // days since listing at snapshot (live) or days to sell (sold)
-  // Cars24 only
+  // Spinny only
   purchase?: number; refurb?: number; salePrice?: number | null; cuts?: [string, number][]; stockIn?: string;
   status: string; expDays?: number; regState?: string; imputed: boolean;
 }
@@ -39,12 +39,12 @@ export interface Row {
 export interface CityMeta { home_states: string[]; hubs: { name: string; state: string; capacity: number }[] }
 export interface Meta {
   data_source: string; title: string; subtitle: string; window_start: string; window_end: string;
-  snapshot_date: string; assumptions: { annual_target: number; last_year_sales: number };
+  snapshot_date: string; assumptions: { annual_target: number | null; last_year_sales: number | null };
   brands: Record<string, { rare: boolean }>;
   segments: Record<string, { label: string }>;
   models: Record<string, { brand: string; segment: string; new_price_lakh: number; fuels: string[]; variants: string[] }>;
   cities: Record<string, CityMeta>;
-  spinny_hubs: Record<string, string[]>;
+  cars24_hubs: Record<string, string[]>;
   city_distance_km: Record<string, Record<string, number>>;
   transport: Record<string, number>;
   holding_cost: { pct_of_purchase_per_day: number; fixed_inr_per_day: number };

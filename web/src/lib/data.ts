@@ -1,4 +1,4 @@
-import type { Cars24Raw, Curves, Dataset, Meta, Models, Row, SpinnyRaw } from "./types";
+import type { SpinnyRaw, Curves, Dataset, Meta, Models, Row, Cars24Raw } from "./types";
 
 const dayMs = 86_400_000;
 export const daysBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / dayMs);
@@ -10,9 +10,9 @@ async function getJson<T>(source: string, file: string): Promise<T> {
 }
 
 export async function loadDataset(source: "sim" | "live" = "sim"): Promise<Dataset> {
-  const [c24, sp, meta, models, curves, method] = await Promise.all([
-    getJson<Cars24Raw[]>(source, "cars24.json"),
+  const [sp, c24, meta, models, curves, method] = await Promise.all([
     getJson<SpinnyRaw[]>(source, "spinny.json"),
+    getJson<Cars24Raw[]>(source, "cars24.json"),
     getJson<Meta>(source, "meta.json"),
     getJson<Models>(source, "models.json"),
     getJson<Curves>(source, "km_curves.json"),
@@ -20,8 +20,8 @@ export async function loadDataset(source: "sim" | "live" = "sim"): Promise<Datas
   ]);
   const snap = meta.snapshot_date;
   const rows: Row[] = [
-    ...c24.map((c): Row => ({
-      id: c.id, platform: "Cars24", city: c.city, hub: c.hub, brand: c.brand, model: c.model, variant: c.variant,
+    ...sp.map((c): Row => ({
+      id: c.id, platform: "Spinny", city: c.city, hub: c.hub, brand: c.brand, model: c.model, variant: c.variant,
       segment: c.segment, year: c.year, age: c.age, fuel: c.fuel, km: c.km, owners: c.owners, reg: c.reg, oos: c.oos,
       listed: c.listed, end: c.sold, sold: c.status === "sold", live: c.status !== "sold",
       firstPrice: c.first_price, price: c.price, fair: c.fair, pi: c.pi, days: c.days,
@@ -29,8 +29,8 @@ export async function loadDataset(source: "sim" | "live" = "sim"): Promise<Datas
       purchase: c.purchase, refurb: c.refurb, salePrice: c.sale_price, cuts: c.cuts, status: c.status, stockIn: c.stock_in,
       expDays: c.exp_days, regState: c.reg_state, imputed: c.imputed,
     })),
-    ...sp.map((s): Row => ({
-      id: s.id, platform: "Spinny", city: s.city, hub: s.hub, brand: s.brand, model: s.model, variant: s.variant,
+    ...c24.map((s): Row => ({
+      id: s.id, platform: "Cars24", city: s.city, hub: s.hub, brand: s.brand, model: s.model, variant: s.variant,
       segment: s.segment, year: s.year, age: s.age, fuel: s.fuel, km: s.km, owners: s.owners, reg: s.reg, oos: s.oos,
       listed: s.first_seen, end: s.status === "delisted" ? s.last_seen : null, sold: s.status === "delisted",
       live: s.status === "live", firstPrice: s.first_price, price: s.price, fair: s.fair, pi: s.pi,
@@ -46,7 +46,7 @@ export function holdingCost(purchase: number, days: number, h: { pctPerDay: numb
 }
 
 export function grossMargin(r: Row): number | null {
-  if (r.platform !== "Cars24" || !r.sold || !r.salePrice || r.purchase == null) return null;
+  if (r.platform !== "Spinny" || !r.sold || !r.salePrice || r.purchase == null) return null;
   return r.salePrice - r.purchase - (r.refurb ?? 0);
 }
 
@@ -56,7 +56,7 @@ export function daysOwned(r: Row, snapshot: string): number {
   return daysBetween(r.stockIn, r.sold && r.end ? r.end : snapshot);
 }
 
-/** Net margin after holding cost (₹), Cars24 sold cars only. */
+/** Net margin after holding cost (₹), Spinny sold cars only. */
 export function netMargin(r: Row, snapshot: string, h: { pctPerDay: number; fixedPerDay: number }): number | null {
   const g = grossMargin(r);
   if (g == null) return null;

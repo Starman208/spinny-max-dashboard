@@ -3,7 +3,7 @@ import type { Bounds, Filters } from "./lib/filters";
 import type { Dataset } from "./lib/types";
 
 export interface Settings {
-  annualTarget: number;           // assumption, editable
+  annualTarget: number | null;    // assumption, editable; null until a Spinny target is entered
   holdPctPerDay: number;          // holding cost as share of purchase price per day
   holdFixedPerDay: number;        // ₹ per car per day
 }

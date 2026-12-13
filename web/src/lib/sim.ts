@@ -55,8 +55,8 @@ export interface Ratios {
 }
 export function ratiosFrom(models: Models, rows: Row[], meta: Meta): Ratios {
   const e = models.empirical as Record<string, Record<string, Record<string, number>>>;
-  const sold = rows.filter((r) => r.platform === "Cars24" && r.sold && r.salePrice);
-  const prep = rows.filter((r) => r.platform === "Cars24" && r.stockIn).map((r) => (Date.parse(r.listed) - Date.parse(r.stockIn!)) / 86_400_000);
+  const sold = rows.filter((r) => r.platform === "Spinny" && r.sold && r.salePrice);
+  const prep = rows.filter((r) => r.platform === "Spinny" && r.stockIn).map((r) => (Date.parse(r.listed) - Date.parse(r.stockIn!)) / 86_400_000);
   const ref = e.refurb_to_fair_by_age as unknown as Record<string, { mean: number }>;
   void meta;
   return {
@@ -97,7 +97,7 @@ export function candidates(inp: ProcInputs, meta: Meta, models: Models, rows: Ro
   const minYear = new Map<string, number>();
   const evidence = new Map<string, number>();
   for (const r of rows) {
-    if (r.platform !== "Cars24") continue;
+    if (r.platform !== "Spinny") continue;
     minYear.set(r.model, Math.min(minYear.get(r.model) ?? 9999, r.year));
     if (r.sold && r.city === inp.city && r.end! >= meta.window_start) evidence.set(r.model, (evidence.get(r.model) ?? 0) + 1);
   }

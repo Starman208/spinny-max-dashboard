@@ -14,7 +14,7 @@ interface MethodJson {
     elasticity: { coef_log_price_index: number; ci99: [number, number]; plain: string };
   };
   calibration_notes: string; calibration_samples: number; pattern_names: Record<string, string>;
-  clean_schema: { cars24: string[]; spinny: string[] };
+  clean_schema: { spinny: string[]; cars24: string[] };
   limitations: string[]; real_data_plan: string[]; built_with: string;
 }
 
@@ -84,8 +84,8 @@ export default function Method() {
     const cs = m.validation.checks.filter((c) => c.pattern === p);
     return { p, name: m.pattern_names[p], cs, pass: !cs.some((c) => c.result === "FAIL"), lowN: cs.filter((c) => c.result.startsWith("LOW")).length };
   });
-  const [c24Log, spLog] = m.cleaning;
-  const rowsOf = (t: typeof c24Log, k: string) => t.steps.find((s) => s.step === k)?.rows ?? 0;
+  const [spLog, c24Log] = m.cleaning;
+  const rowsOf = (t: typeof spLog, k: string) => t.steps.find((s) => s.step === k)?.rows ?? 0;
   const realism = m.validation.realism.filter((r) => !r.startsWith("Price model")).map((r) => r.replace(/\*\*/g, ""));
 
   return (
@@ -94,7 +94,7 @@ export default function Method() {
         <div className="mb-1 text-xs font-semibold uppercase tracking-wide text-gold">Read this first</div>
         <p>
           <b>Every car, price, margin and day count on this dashboard is simulated.</b> The simulation was calibrated on {fmtInt(m.calibration_samples)} rows
-          read by hand from 4 public listing pages on 12 Dec 2026. Nothing here is a real Cars24 or Spinny figure. The point is the <b>method</b>:
+          read by hand from 4 public listing pages on 12 Dec 2026. Nothing here is a real Spinny or Cars24 figure. The point is the <b>method</b>:
           the same tool would run on real data (see the bottom of this page).
         </p>
       </div>
@@ -103,13 +103,13 @@ export default function Method() {
         <Kpi label="Planted patterns recovered" value={`${m.validation.n_pass} / ${m.validation.n_patterns}`} tone={m.validation.n_pass === m.validation.n_patterns ? "good" : "warn"} sub={`${m.validation.checks.length} checks, 99% intervals`} />
         <Kpi label="Fair-price error (holdout)" value={fmtPct(fp.median_abs_pct_error_listed_holdout, 1)} sub={`median; R² ${fp.r2_log_holdout.toFixed(3)} on log price`} />
         <Kpi label="Days model ranking accuracy" value={fmtPct(ds.concordance_holdout, 0)} sub={`${fmtPct(ds.share_within_2x_holdout, 0)} of holdout cars within 2× of prediction`} />
-        <Kpi label="Rows cleaned" value={fmtInt(rowsOf(c24Log, "Rows in") + rowsOf(spLog, "Rows in"))} sub={`→ ${fmtInt(rowsOf(c24Log, "Rows out") + rowsOf(spLog, "Rows out"))} after fixes and drops`} />
+        <Kpi label="Rows cleaned" value={fmtInt(rowsOf(spLog, "Rows in") + rowsOf(c24Log, "Rows in"))} sub={`→ ${fmtInt(rowsOf(spLog, "Rows out") + rowsOf(c24Log, "Rows out"))} after fixes and drops`} />
       </div>
 
       <Card title="How it was built" subtitle="Four steps; each one is a script you can re-run.">
         <ol className="grid gap-3 text-[13px] leading-snug md:grid-cols-4">
           {[
-            ["1. Calibrate", "Read 4 public luxury listing pages (Cars24 and Spinny, Delhi NCR and Bengaluru) to set realistic ranges: stock counts, prices, km, registration codes, hub names."],
+            ["1. Calibrate", "Read 4 public luxury listing pages (Spinny and Cars24, Delhi NCR and Bengaluru) to set realistic ranges: stock counts, prices, km, registration codes, hub names."],
             ["2. Simulate", "Generate ~2,200 cars over 12 months. Prices come from new-car price × depreciation × km × owners × city; days-to-sell from segment × city × 15 planted business patterns × random noise."],
             ["3. Clean", "The raw files are deliberately messy (\"₹25.90 lakh\", \"MERCEDES\", duplicates, impossible km). A cleaning script fixes them and logs every rule."],
             ["4. Model", "A regression for fair price, a survival model for days-to-sell (handles unsold cars correctly), and price elasticity. Coefficients are exported so the browser can run what-ifs."],
@@ -194,8 +194,8 @@ export default function Method() {
       <Card title="Calibration notes" subtitle="What was seen on real public pages, and how it set the simulation's ranges."
         right={<SmallButton onClick={() => setShowNotes(!showNotes)} active={showNotes}>{showNotes ? "Hide" : "Read notes"}</SmallButton>}>
         {showNotes ? <Markdown text={m.calibration_notes} /> : (
-          <p className="text-[13px] text-muted">4 public pages read once on 12 Dec 2026 (no logins, no hidden APIs): Cars24 Luxe Delhi NCR showed 47 cars (17 owned stock), Bengaluru 31 (6 owned stock);
-            Spinny luxury showed about 50 in Delhi NCR and 41 in Bengaluru. Premium mass-market models in the Luxe filter (Fortuner, Gloster and similar) are excluded here.</p>
+          <p className="text-[13px] text-muted">4 public pages read once on 12 Dec 2026 (no logins, no hidden APIs): Spinny luxury showed about 50 cars in Delhi NCR and 41 in Bengaluru;
+            Cars24 Luxe showed 47 in Delhi NCR (17 of them Cars24-owned) and 31 in Bengaluru (6 owned). Premium mass-market models in Cars24's Luxe filter (Fortuner, Gloster and similar) are excluded here.</p>
         )}
       </Card>
 
@@ -209,13 +209,13 @@ export default function Method() {
         </Card>
         <Card title="How this would run on real data" subtitle="The dashboard only reads JSON files. Swap the files and every chart updates.">
           <ol className="list-decimal space-y-1.5 pl-5 text-[13px]">
-            <li>A real export (internal stock data; Spinny public listing snapshots) goes through <code className="rounded bg-panel2 px-1">scrapers/adapter_template.py</code>, which renames columns and maps statuses and cities.</li>
+            <li>A real export (internal stock data; Cars24 public listing snapshots) goes through <code className="rounded bg-panel2 px-1">scrapers/adapter_template.py</code>, which renames columns and maps statuses and cities.</li>
             <li>The same cleaning, model and export scripts run unchanged and write <code className="rounded bg-panel2 px-1">data/live/</code>.</li>
             <li>The header toggle switches Simulated → Live. No dashboard code changes.</li>
           </ol>
           <div className="mt-3 text-[11px] text-dim">
-            Clean schema, Cars24 ({m.clean_schema.cars24.length} fields): {m.clean_schema.cars24.filter((c) => !c.endsWith("_imputed")).join(", ")}.
-            <br />Spinny ({m.clean_schema.spinny.length} fields, public view only, no costs or margins): {m.clean_schema.spinny.filter((c) => !c.endsWith("_imputed")).join(", ")}.
+            Clean schema, Spinny ({m.clean_schema.spinny.length} fields): {m.clean_schema.spinny.filter((c) => !c.endsWith("_imputed")).join(", ")}.
+            <br />Cars24 ({m.clean_schema.cars24.length} fields, public view only, no costs or margins): {m.clean_schema.cars24.filter((c) => !c.endsWith("_imputed")).join(", ")}.
           </div>
         </Card>
       </div>

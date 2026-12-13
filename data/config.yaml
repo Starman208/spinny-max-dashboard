@@ -1,5 +1,5 @@
 # ============================================================================
-# Luxe Owned-Stock Intelligence: simulation config
+# Luxury Stock Intelligence (Spinny Max concept): simulation config
 # Every volume, weight and pattern strength lives here. generate.py reads this
 # file; nothing in the generator should be hard-coded.
 # ALL DATA PRODUCED FROM THIS FILE IS SIMULATED. Calibration: calibration/calibration_notes.md
@@ -12,20 +12,20 @@ meta:
   window_end: 2026-11-30
   snapshot_date: 2026-12-12          # "today": live stock is as of this date
   data_label: SIMULATED DATA
-  title: "Luxe Owned-Stock Intelligence (concept build by Tushar Gupta)"
+  title: "Luxury Stock Intelligence (concept build for Spinny Max by Tushar Gupta)"
 
 assumptions:                          # shown in the dashboard and marked "assumption"
-  annual_target: 1000                 # editable on dashboard
-  last_year_sales: 600                # from interview memory, unconfirmed
+  annual_target: null                 # [SPINNY DATA NEEDED] Spinny Max annual sales target; enter on the dashboard
+  last_year_sales: null               # [SPINNY DATA NEEDED] Spinny Max sales last year
 
-volumes:
-  cars24_sold: 800
-  cars24_live: 70
-  spinny_listings: 1100               # delisted within window (proxy for sold)
+volumes:                              # simulated scale, not real figures. [SPINNY DATA NEEDED] real Spinny Max volumes
+  spinny_sold: 1100                   # public pages show more Spinny luxury stock than Cars24 owned stock (calibration notes)
   spinny_live: 90
+  cars24_listings: 800                # competitor: delisted within window (proxy for sold)
+  cars24_live: 70
 
 # ---------------------------------------------------------------------------
-# Brands. weight = share of Cars24 rows. Brand-level effects are pattern 12.
+# Brands. weight = share of Spinny rows. Brand-level effects are pattern 12.
 # ---------------------------------------------------------------------------
 brands:
   Mercedes-Benz: {weight: 0.30, rare: false, retention_adj_per_yr: 0.00}
@@ -38,7 +38,7 @@ brands:
   Porsche:       {weight: 0.03, rare: true,  retention_adj_per_yr: 0.02}    # holds value
   Lexus:         {weight: 0.03, rare: true,  retention_adj_per_yr: 0.02}    # holds value
 
-spinny_brand_weights:                 # Spinny luxury mix is a bit more Mercedes/Audi
+cars24_brand_weights:                 # competitor mix: assumed a bit more Mercedes/Audi
   Mercedes-Benz: 0.31
   BMW: 0.25
   Audi: 0.19
@@ -174,47 +174,49 @@ model_since:
 cities:
   Delhi NCR:
     share: 0.35
-    spinny_share: 0.33
+    cars24_share: 0.33
     home_states: [DL, HR, UP]
     days_mult: 0.95
     price_mult: 1.00
     hubs:
-      - {name: "M3M Urbana, Golf Course Ext., Gurugram", state: HR, capacity: 18}
-      - {name: "DLF South Court, Saket",                 state: DL, capacity: 14}
+      # Hub names as seen on Spinny's public luxury listings (12 Dec 2026). Capacities are placeholders.
+      # [SPINNY DATA NEEDED] which hubs hold Spinny Max stock, and their real capacities
+      - {name: "Sector 29, Gurgaon", state: HR, capacity: 24}
+      - {name: "Nehru Place, Delhi", state: DL, capacity: 19}
   Mumbai:
     share: 0.22
-    spinny_share: 0.24
+    cars24_share: 0.24
     home_states: [MH]
     days_mult: 1.00
     price_mult: 1.01
     hubs:
-      - {name: "Mumbai Hub – West (simulated)",    state: MH, capacity: 12}
-      - {name: "Mumbai Hub – Navi Mumbai (simulated)", state: MH, capacity: 10}
+      - {name: "Mumbai Hub – West (simulated)",    state: MH, capacity: 16}
+      - {name: "Mumbai Hub – Navi Mumbai (simulated)", state: MH, capacity: 14}
   Bengaluru:
     share: 0.20
-    spinny_share: 0.22
+    cars24_share: 0.22
     home_states: [KA]
     days_mult: 1.00
     price_mult: 1.02
     hubs:
-      - {name: "Bengaluru Hub – East (simulated)",  state: KA, capacity: 12}
-      - {name: "Bengaluru Hub – North (simulated)", state: KA, capacity: 10}
+      - {name: "Mantri Commercio, Bellandur",       state: KA, capacity: 16}   # seen on public listings
+      - {name: "Hunasamaranahalli, Yelahanka",      state: KA, capacity: 14}   # seen on public listings
   Hyderabad:
     share: 0.13
-    spinny_share: 0.12
+    cars24_share: 0.12
     home_states: [TS]
     days_mult: 1.05
     price_mult: 1.00
     hubs:
-      - {name: "Hyderabad Hub (simulated)", state: TS, capacity: 12}
+      - {name: "Hyderabad Hub (simulated)", state: TS, capacity: 16}
   Chandigarh Tricity:
     share: 0.10
-    spinny_share: 0.09
+    cars24_share: 0.09
     home_states: [CH, PB, HR]
     days_mult: 1.10
     price_mult: 0.99
     hubs:
-      - {name: "Chandigarh Tricity Hub (simulated)", state: CH, capacity: 10}
+      - {name: "Chandigarh Tricity Hub (simulated)", state: CH, capacity: 14}
 
 # RTO codes per state (reg_code drawn from these)
 rto_codes:
@@ -254,9 +256,9 @@ transport:                            # enclosed carrier, luxury cars (editable 
 # ---------------------------------------------------------------------------
 # Car profile generation
 # ---------------------------------------------------------------------------
-age_mix:                              # Cars24 owned stock age (years at listing) weights
+age_mix:                              # Spinny owned stock age (years at listing) weights
   weights: {1: 0.07, 2: 0.13, 3: 0.16, 4: 0.16, 5: 0.14, 6: 0.11, 7: 0.09, 8: 0.07, 9: 0.04, 10: 0.02, 11: 0.007, 12: 0.003}
-  spinny_weights: {1: 0.10, 2: 0.15, 3: 0.16, 4: 0.15, 5: 0.13, 6: 0.10, 7: 0.08, 8: 0.06, 9: 0.04, 10: 0.02, 11: 0.007, 12: 0.003}
+  cars24_weights: {1: 0.10, 2: 0.15, 3: 0.16, 4: 0.15, 5: 0.13, 6: 0.10, 7: 0.08, 8: 0.06, 9: 0.04, 10: 0.02, 11: 0.007, 12: 0.003}
   diesel_tilt_per_year: 0.08          # diesel weight × (1 + 0.08 × age): older cars skew diesel
 
 km:
@@ -270,8 +272,8 @@ hub_split_first: 0.55                 # in 2-hub cities, share of stock at the f
 
 arrivals:                             # how cars arrive for listing over time
   start: 2025-06-01                   # simulate from here so Dec 2025 already has a full pipeline
-  cars24_growth_per_month: 0.035      # the division is scaling up (≈600 last year → ~1,000 target)
-  spinny_growth_per_month: 0.01
+  spinny_growth_per_month: 0.035      # placeholder: luxury vertical scaling up. [SPINNY DATA NEEDED] real growth
+  cars24_growth_per_month: 0.01
   follow_seasonality: true            # procurement leans into festive months too
 colours: {White: 0.30, Black: 0.22, Grey: 0.16, Silver: 0.10, Blue: 0.09, Red: 0.05, Brown: 0.05, Green: 0.03}
 
@@ -290,14 +292,14 @@ depreciation:
   fuel_mult: {Petrol: 1.00, Diesel: 1.00, Hybrid: 1.03, Electric: 1.00}
 # "Book" fair value = the formula above WITHOUT the ±4% noise: what a buyer can
 # benchmark from model/age/km/owners/city. Listing prices are set off book;
-# the noisy value drives what Cars24 paid (condition varies car to car).
+# the noisy value drives what Spinny paid (condition varies car to car).
 
 pricing:
   purchase_ratio: [0.82, 0.90]        # purchase = noisy fair × U(a,b)
   # price index = first listed ÷ book. Right-skewed: base + Gamma(shape, scale).
   # Mean 0.99, ~0.93–1.12 spread. (A 1.03 mean pushed gross margin above the 6–9% target.)
   price_index: {base: 0.925, gamma_shape: 3, gamma_scale: 0.02, max: 1.13}
-  negotiation: [0.97, 1.00]           # final = last listed × U(a,b)
+  negotiation: [0.97, 1.00]           # final = last listed × U(a,b): offers/discounts at sale. [SPINNY DATA NEEDED] real sale-vs-listed gap
 
 refurb:                               # % of (noisy) fair value
   old_age: 5                          # "old" for refurb purposes (matches pattern 13)
@@ -349,11 +351,12 @@ patterns:
     large_sedan_slow_cities: {Chandigarh Tricity: 1.5, Hyderabad: 1.5}
     suv_cities: {Chandigarh Tricity: 0.85}
     suv_segments: [entry_suv, mid_suv, large_suv]
-  p06_spinny_pricing:
-    # premium = Spinny listed ÷ (book × Cars24's average price index), i.e. vs a typical Cars24 listing
-    young_lowkm: {max_age: 3, max_km: 40000, premium: [0.03, 0.06], days_mult: 0.9}
-    old_highkm:  {min_age: 6, min_km: 80000, premium: [-0.03, -0.01]}   # age ≥6 OR km >80k
-    other_premium: [-0.01, 0.02]
+  p06_cars24_pricing:
+    # premium = Cars24 listed ÷ (book × Spinny's average price index), i.e. vs a typical Spinny listing.
+    # Direction follows the public calibration pages: Spinny is pricier on young cars, so Cars24 undercuts there.
+    young_lowkm: {max_age: 3, max_km: 40000, premium: [-0.06, -0.03], days_mult: 0.9}
+    old_highkm:  {min_age: 6, min_km: 80000, premium: [0.01, 0.03]}     # age ≥6 OR km >80k
+    other_premium: [-0.02, 0.01]
   p07_overpricing:
     elasticity_k: 8.7                 # days × exp(k × (price_index − 1))
   p08_price_cuts:
@@ -393,20 +396,20 @@ patterns:
     city_days_mult: {Bengaluru: 0.8, Mumbai: 0.8, Chandigarh Tricity: 1.3}
 
 # ---------------------------------------------------------------------------
-# Spinny-specific
+# Competitor (Cars24, public view only)
 # ---------------------------------------------------------------------------
-spinny:
+cars24:
   base_days_mult: 1.05                # delisting is a noisier, slightly slower proxy
   live_age_cap_days: 120
   hubs:                               # generic, one or two per city
-    Delhi NCR: ["Spinny Hub – Gurugram (simulated)", "Spinny Hub – South Delhi (simulated)"]
-    Mumbai: ["Spinny Hub – Mumbai (simulated)"]
-    Bengaluru: ["Spinny Hub – Bengaluru (simulated)"]
-    Hyderabad: ["Spinny Hub – Hyderabad (simulated)"]
-    Chandigarh Tricity: ["Spinny Hub – Tricity (simulated)"]
-  price_noise_sd: 0.02                # Spinny's own pricing scatter; buyers react to it (pattern 7 k)
+    Delhi NCR: ["Cars24 Hub – Gurugram (simulated)", "Cars24 Hub – South Delhi (simulated)"]
+    Mumbai: ["Cars24 Hub – Mumbai (simulated)"]
+    Bengaluru: ["Cars24 Hub – Bengaluru (simulated)"]
+    Hyderabad: ["Cars24 Hub – Hyderabad (simulated)"]
+    Chandigarh Tricity: ["Cars24 Hub – Tricity (simulated)"]
+  price_noise_sd: 0.02                # competitor's pricing scatter; buyers react to it (pattern 7 k)
   reprice_share: 0.35                 # share of listings repriced once (observed real strikes 1–7%)
-  reprice_pct: [0.01, 0.05]           # Spinny = "fixed price": repricing has no speed effect
+  reprice_pct: [0.01, 0.05]           # competitor repricing modelled with no speed effect
 
 # ---------------------------------------------------------------------------
 # Transfers (past, for the transferred_from_hub field)
@@ -450,6 +453,6 @@ messiness:
     Chandigarh Tricity: ["Chandigarh Tricity", "Chandigarh", "Tricity"]
   date_formats: ['%Y-%m-%d', '%d/%m/%Y']   # Indian dd/mm/yyyy mixed in
   variant_case_mix: [upper, lower, title, as_is]
-  km_formats: ['{km:,} km', '{km_in} km', '{km_k}K km']   # "79,874 km", Indian "1,39,131 km", Spinny-style "59.5K km"
+  km_formats: ['{km:,} km', '{km_in} km', '{km_k}K km']   # "79,874 km", Indian "1,39,131 km", "59.5K km" style
   price_formats: ['₹{lakh:.2f} lakh', '₹{lakh:.2f}L', '{lakh:.2f} Lakh', '₹{cr:.2f} Crore']
   reg_formats: ['{st}-{num}', '{st}{num}', '{st} {num}']

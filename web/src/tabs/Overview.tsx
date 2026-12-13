@@ -5,7 +5,7 @@ import { applyFilters, matchesCar, inPeriod, defaultFilters } from "../lib/filte
 import { daysBetween, grossMargin, netMargin } from "../lib/data";
 import { groupBy, mean, median, monthsBetween, ym } from "../lib/stats";
 import { fmtDays, fmtINR, fmtInt, fmtMonth, fmtPct, fmtSignedPct } from "../lib/format";
-import { matchSpinny } from "../lib/compare";
+import { matchCars24 } from "../lib/compare";
 import { ageingCapital, fastestCell, localMismatch, type Insight } from "../lib/insights";
 import { C, platformColor } from "../lib/theme";
 import { Card, ChartCard, Kpi } from "../components/ui";
@@ -19,32 +19,32 @@ export default function Overview() {
   const narrowed = JSON.stringify({ ...filters, platform: "both", date: null }) !== JSON.stringify({ ...defaultFilters(bounds), date: null });
   const snap = data.meta.snapshot_date;
   const hold = { pctPerDay: settings.holdPctPerDay, fixedPerDay: settings.holdFixedPerDay };
-  const showC24 = filters.platform !== "Spinny";
   const showSp = filters.platform !== "Cars24";
+  const showC24 = filters.platform !== "Spinny";
 
   const rows = useMemo(() => applyFilters(data.rows, filters), [data.rows, filters]);
-  const c24 = useMemo(() => rows.filter((r) => r.platform === "Cars24"), [rows]);
   const sp = useMemo(() => rows.filter((r) => r.platform === "Spinny"), [rows]);
-  const soldC = c24.filter((r) => r.sold);
-  const liveC = c24.filter((r) => r.live);
+  const c24 = useMemo(() => rows.filter((r) => r.platform === "Cars24"), [rows]);
   const soldS = sp.filter((r) => r.sold);
   const liveS = sp.filter((r) => r.live);
+  const soldC = c24.filter((r) => r.sold);
+  const liveC = c24.filter((r) => r.live);
 
   const periodDays = daysBetween(filters.date[0], filters.date[1]) + 1;
-  const runRate = (soldC.length / periodDays) * 365;
-  const gm = soldC.map((r) => grossMargin(r)! / r.salePrice!);
-  const nm = soldC.map((r) => netMargin(r, snap, hold)! / r.salePrice!);
-  const ageing = liveC.filter((r) => r.ageOnSite > AGEING_DAYS);
+  const runRate = (soldS.length / periodDays) * 365;
+  const gm = soldS.map((r) => grossMargin(r)! / r.salePrice!);
+  const nm = soldS.map((r) => netMargin(r, snap, hold)! / r.salePrice!);
+  const ageing = liveS.filter((r) => r.ageOnSite > AGEING_DAYS);
 
-  // price gap vs comparable Spinny cars: uses both platforms whatever the platform toggle says
+  // price gap vs comparable Cars24 cars: uses both platforms whatever the platform toggle says
   const gap = useMemo(() => {
-    const spAll = data.rows.filter((r) => r.platform === "Spinny" && matchesCar(r, filters) && inPeriod(r, filters));
-    const pairs = matchSpinny(c24.length ? c24 : data.rows.filter((r) => r.platform === "Cars24" && matchesCar(r, filters) && inPeriod(r, filters)), spAll);
+    const c24All = data.rows.filter((r) => r.platform === "Cars24" && matchesCar(r, filters) && inPeriod(r, filters));
+    const pairs = matchCars24(sp.length ? sp : data.rows.filter((r) => r.platform === "Spinny" && matchesCar(r, filters) && inPeriod(r, filters)), c24All);
     return { pairs, med: median(pairs.map((p) => p.gap)) };
-  }, [data.rows, filters, c24]);
+  }, [data.rows, filters, sp]);
 
   // ---- city / hub cards
-  const primary: Platform = showC24 ? "Cars24" : "Spinny";
+  const primary: Platform = showSp ? "Spinny" : "Cars24";
   const cityStats = useMemo(() => {
     const prim = rows.filter((r) => r.platform === primary);
     const overall = median(prim.filter((r) => r.sold).map((r) => r.days!));
@@ -56,27 +56,27 @@ export default function Overview() {
         const hubs = Array.from(groupBy(rs, (r) => r.hub)).map(([hub, hr]) => {
           const cap = data.meta.cities[city].hubs.find((h) => h.name === hub)?.capacity;
           return { hub, sold: hr.filter((r) => r.sold).length, med: median(hr.filter((r) => r.sold).map((r) => r.days!)),
-                   live: hr.filter((r) => r.live).length, cap: primary === "Cars24" ? cap : undefined };
+                   live: hr.filter((r) => r.live).length, cap: primary === "Spinny" ? cap : undefined };
         }).sort((a, b) => b.sold - a.sold);
-        const spMed = median(sp.filter((r) => r.city === city && r.sold).map((r) => r.days!));
-        return { city, sold: sold.length, med: median(sold.map((r) => r.days!)), live: rs.filter((r) => r.live).length, hubs, spMed };
+        const c24Med = median(c24.filter((r) => r.city === city && r.sold).map((r) => r.days!));
+        return { city, sold: sold.length, med: median(sold.map((r) => r.days!)), live: rs.filter((r) => r.live).length, hubs, c24Med };
       });
     return { out, overall };
-  }, [rows, sp, primary, data.meta.cities, filters.cities]);
+  }, [rows, c24, primary, data.meta.cities, filters.cities]);
 
   // ---- monthly trend
   const months = monthsBetween(filters.date[0], filters.date[1]);
-  const plats: Platform[] = [...(showC24 ? ["Cars24" as const] : []), ...(showSp ? ["Spinny" as const] : [])];
+  const plats: Platform[] = [...(showSp ? ["Spinny" as const] : []), ...(showC24 ? ["Cars24" as const] : [])];
   const byMonth = (p: Platform) => {
-    const sold = (p === "Cars24" ? soldC : soldS);
+    const sold = (p === "Spinny" ? soldS : soldC);
     const g = groupBy(sold, (r) => ym(r.end!));
     return months.map((m) => ({ m, n: g.get(m)?.length ?? 0, med: median((g.get(m) ?? []).map((r) => r.days!)) }));
   };
   const series = plats.map((p) => ({ p, pts: byMonth(p) }));
   const volData: Data[] = series.map(({ p, pts }) => ({
-    type: "bar", name: p === "Spinny" ? "Spinny (delisted)" : "Cars24 sold", x: pts.map((d) => fmtMonth(d.m)), y: pts.map((d) => d.n),
+    type: "bar", name: p === "Cars24" ? "Cars24 (delisted)" : "Spinny sold", x: pts.map((d) => fmtMonth(d.m)), y: pts.map((d) => d.n),
     marker: { color: platformColor(p), line: { color: C.ink, width: 1 } },
-    hovertemplate: `%{x}<br>${p === "Spinny" ? "Delisted" : "Sold"}: %{y}<extra></extra>`,
+    hovertemplate: `%{x}<br>${p === "Cars24" ? "Delisted" : "Sold"}: %{y}<extra></extra>`,
   }));
   const daysData: Data[] = series.map(({ p, pts }) => ({
     type: "scatter", mode: "lines+markers", name: p, x: pts.map((d) => fmtMonth(d.m)), y: pts.map((d) => d.med),
@@ -93,55 +93,56 @@ export default function Overview() {
 
   // ---- insights
   const insights: Insight[] = useMemo(() => {
-    const sold = showC24 ? soldC : soldS;
-    return [fastestCell(sold, showC24), localMismatch(sold, showC24), showC24 ? ageingCapital(liveC, AGEING_DAYS) : null].filter(
+    const sold = showSp ? soldS : soldC;
+    return [fastestCell(sold, showSp), localMismatch(sold, showSp), showSp ? ageingCapital(liveS, AGEING_DAYS) : null].filter(
       (x): x is Insight => x != null,
     );
-  }, [soldC, soldS, liveC, showC24]);
+  }, [soldS, soldC, liveS, showSp]);
 
-  const targetPct = runRate / settings.annualTarget;
+  const targetPct = settings.annualTarget ? runRate / settings.annualTarget : null;
   const csvRows = () => rows.map(csvRow);
 
   return (
     <div className="space-y-4">
       {/* KPIs */}
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-        {showC24 ? (
+        {showSp ? (
           <>
-            <Kpi label="Cars sold" value={fmtInt(soldC.length)} sub={`${months.length}-month period · Cars24 owned`} />
+            <Kpi label="Cars sold" value={fmtInt(soldS.length)} sub={`${months.length}-month period · Spinny owned`} />
             <div className="rounded-xl border border-line bg-panel px-4 py-3">
               <div className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wide text-muted">
                 Run-rate vs target
                 <span className="rounded border border-gold/40 px-1 text-[9px] normal-case tracking-normal text-gold">assumption</span>
               </div>
-              <div className={`tabular mt-1 text-2xl font-semibold sm:text-[28px] ${narrowed ? "text-text" : targetPct >= 1 ? "text-good" : targetPct >= 0.85 ? "text-warn" : "text-bad"}`}>
-                {fmtPct(targetPct, 0)}
+              <div className={`tabular mt-1 text-2xl font-semibold sm:text-[28px] ${targetPct == null ? "text-dim" : narrowed ? "text-text" : targetPct >= 1 ? "text-good" : targetPct >= 0.85 ? "text-warn" : "text-bad"}`}>
+                {targetPct == null ? "—" : fmtPct(targetPct, 0)}
               </div>
               <label className="mt-0.5 flex items-center gap-1 text-xs text-muted">
                 {fmtInt(runRate)}/yr vs
                 <input
-                  type="number" min={100} step={50} value={settings.annualTarget} aria-label="Annual target (cars)"
-                  onChange={(e) => setSettings({ ...settings, annualTarget: Math.max(1, +e.target.value || 1) })}
+                  type="number" min={100} step={50} value={settings.annualTarget ?? ""} placeholder="target" aria-label="Annual target (cars)"
+                  onChange={(e) => setSettings({ ...settings, annualTarget: +e.target.value > 0 ? +e.target.value : null })}
                   className="w-16 rounded border border-line bg-panel2 px-1 py-0.5 text-text"
                 />
               </label>
-              {narrowed && <div className="text-[11px] text-dim">Selection's share of the company-wide target</div>}
+              {settings.annualTarget == null ? <div className="text-[11px] text-gold">[SPINNY DATA NEEDED] Enter Spinny Max's annual target</div>
+                : narrowed && <div className="text-[11px] text-dim">Selection's share of the company-wide target</div>}
             </div>
-            <Kpi label="Median days to sell" value={fmtDays(median(soldC.map((r) => r.days!)))} sub={`P90 ${fmtDays(quant(soldC, 0.9))}`} />
+            <Kpi label="Median days to sell" value={fmtDays(median(soldS.map((r) => r.days!)))} sub={`P90 ${fmtDays(quant(soldS, 0.9))}`} />
             <Kpi label="Gross / net margin" value={<>{fmtPct(mean(gm), 1)} <span className="text-base text-muted">/ {fmtPct(mean(nm), 1)}</span></>}
               sub="Net = after holding cost" />
-            <Kpi label="Live stock" value={fmtInt(liveC.length)} sub={`${liveC.filter((r) => r.status === "reserved").length} reserved · ${fmtINR(liveC.reduce((s, r) => s + r.purchase!, 0))} at cost`} />
+            <Kpi label="Live stock" value={fmtInt(liveS.length)} sub={`${liveS.filter((r) => r.status === "reserved").length} reserved · ${fmtINR(liveS.reduce((s, r) => s + r.purchase!, 0))} at cost`} />
             <Kpi label={`Ageing > ${AGEING_DAYS} days`} value={fmtInt(ageing.length)} tone={ageing.length ? "warn" : "good"}
-              sub={ageing.length ? `${fmtPct(ageing.length / Math.max(liveC.length, 1), 0)} of live stock` : "None"} />
-            <Kpi label="Spinny price vs Cars24" value={fmtSignedPct(gap.med)} sub={`median over ${gap.pairs.length} comparable cars`} />
-            <Kpi label="Live Spinny listings" value={fmtInt(liveS.length)} sub={showSp ? `${fmtInt(soldS.length)} delisted in period` : "Switch platform to Both to compare"} />
+              sub={ageing.length ? `${fmtPct(ageing.length / Math.max(liveS.length, 1), 0)} of live stock` : "None"} />
+            <Kpi label="Cars24 price vs Spinny" value={fmtSignedPct(gap.med)} sub={`median over ${gap.pairs.length} comparable cars`} />
+            <Kpi label="Live Cars24 listings" value={fmtInt(liveC.length)} sub={showC24 ? `${fmtInt(soldC.length)} delisted in period` : "Switch platform to Both to compare"} />
           </>
         ) : (
           <>
-            <Kpi label="Spinny delisted" value={fmtInt(soldS.length)} sub="Proxy for sold" />
-            <Kpi label="Median days on site" value={fmtDays(median(soldS.map((r) => r.days!)))} sub="Delisted listings" />
-            <Kpi label="Live Spinny listings" value={fmtInt(liveS.length)} />
-            <Kpi label="Spinny price vs Cars24" value={fmtSignedPct(gap.med)} sub={`median over ${gap.pairs.length} comparable cars`} />
+            <Kpi label="Cars24 delisted" value={fmtInt(soldC.length)} sub="Proxy for sold" />
+            <Kpi label="Median days on site" value={fmtDays(median(soldC.map((r) => r.days!)))} sub="Delisted listings" />
+            <Kpi label="Live Cars24 listings" value={fmtInt(liveC.length)} />
+            <Kpi label="Cars24 price vs Spinny" value={fmtSignedPct(gap.med)} sub={`median over ${gap.pairs.length} comparable cars`} />
           </>
         )}
       </div>
@@ -162,7 +163,7 @@ export default function Overview() {
 
       {/* City / hub cards */}
       <Card
-        title={`Cities and hubs · median days to sell (${primary === "Cars24" ? "Cars24 owned" : "Spinny, delisted"})`}
+        title={`Cities and hubs · median days to sell (${primary === "Spinny" ? "Spinny owned" : "Cars24, delisted"})`}
         subtitle={`Faster / slower = at least 10% away from the overall median of ${fmtDays(cityStats.overall)}.`}
       >
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -181,7 +182,7 @@ export default function Overview() {
                 </div>
                 <div className="tabular mt-1 text-2xl font-semibold">{fmtDays(c.med)}</div>
                 <div className="text-xs text-muted">
-                  {c.sold} sold · {c.live} live{showC24 && showSp && c.spMed != null ? ` · Spinny ${Math.round(c.spMed)} days` : ""}
+                  {c.sold} sold · {c.live} live{showSp && showC24 && c.c24Med != null ? ` · Cars24 ${Math.round(c.c24Med)} days` : ""}
                 </div>
                 <ul className="mt-2 space-y-1 border-t border-line pt-2 text-xs">
                   {c.hubs.map((h) => (
@@ -203,7 +204,7 @@ export default function Overview() {
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <ChartCard
           title="Cars sold per month"
-          subtitle={showSp ? "Spinny = listings delisted (proxy for sold)" : undefined}
+          subtitle={showC24 ? "Cars24 = listings delisted (proxy for sold)" : undefined}
           data={volData}
           layout={{ barmode: "group", bargap: 0.25, yaxis: { title: { text: "Cars" } }, showlegend: plats.length > 1 }}
           file="sales_by_month"

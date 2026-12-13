@@ -36,8 +36,8 @@ export default function Logistics() {
   const [maxCut, setMaxCut] = useState(0.1);
   const [caps, setCaps] = useState<Record<string, number>>({});
 
-  const live = useMemo(() => applyFilters(data.rows, { ...filters, platform: "Cars24" }).filter((r) => r.platform === "Cars24" && r.live), [data.rows, filters]);
-  const liveAll = useMemo(() => data.rows.filter((r) => r.platform === "Cars24" && r.live), [data.rows]);
+  const live = useMemo(() => applyFilters(data.rows, { ...filters, platform: "Spinny" }).filter((r) => r.platform === "Spinny" && r.live), [data.rows, filters]);
+  const liveAll = useMemo(() => data.rows.filter((r) => r.platform === "Spinny" && r.live), [data.rows]);
   const capOf = (hub: string, city: string) => caps[hub] ?? meta.cities[city].hubs.find((h) => h.name === hub)?.capacity ?? 0;
   const freeAt = (city: string) => meta.cities[city].hubs
     .map((h) => ({ hub: h.name, free: capOf(h.name, city) - liveAll.filter((r) => r.hub === h.name).length }))
@@ -216,7 +216,7 @@ export default function Logistics() {
                       </span>
                     </div>
                     <div className="mt-1 h-2 overflow-hidden rounded-full bg-line">
-                      <div className="h-full rounded-full" style={{ width: `${Math.min(100, h.util * 100)}%`, background: h.util >= 0.9 ? "#c43a4a" : h.util >= 0.75 ? "#d9a13b" : "#e0602f" }} />
+                      <div className="h-full rounded-full" style={{ width: `${Math.min(100, h.util * 100)}%`, background: h.util >= 0.9 ? "#b3261e" : h.util >= 0.75 ? "#d9a13b" : "#2a7f8f" }} />
                     </div>
                     {h.inbound > 0 && <div className="mt-0.5 text-dim">+{h.inbound} inbound from transfers</div>}
                   </li>

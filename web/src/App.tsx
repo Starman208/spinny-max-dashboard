@@ -61,7 +61,7 @@ export default function App() {
     return (
       <div className="grid min-h-screen place-items-center text-sm text-muted">
         <div className="text-center">
-          <div className="mb-2 text-gold">Luxe Owned-Stock Intelligence</div>
+          <div className="mb-2 text-gold">Luxury Stock Intelligence</div>
           Loading simulated data…
         </div>
       </div>
@@ -72,7 +72,7 @@ export default function App() {
       <Header meta={data.meta} tab={tab} setTab={setTab} />
       <FilterBar rows={data.rows} meta={data.meta} filters={filters} setFilters={setFilters} bounds={bounds}
         mode={tab === "procurement" || tab === "method" ? "hidden" : tab === "logistics" || tab === "compare" ? "noPlatform" : "full"}
-        note={tab === "method" ? "How this was built, how accurate it is, and what it can't tell you." : tab === "procurement" ? "The simulator uses its own inputs below (the global filters don't apply here)." : tab === "logistics" ? "Cars24 owned stock only" : "Always compares both platforms"} />
+        note={tab === "method" ? "How this was built, how accurate it is, and what it can't tell you." : tab === "procurement" ? "The simulator uses its own inputs below (the global filters don't apply here)." : tab === "logistics" ? "Spinny owned stock only" : "Always compares both platforms"} />
       <main className="mx-auto max-w-7xl px-3 py-4 sm:px-4 sm:py-6">
         <Suspense fallback={<div className="p-6 text-sm text-muted">Loading…</div>}>
           {tab === "overview" && <Overview />}
@@ -86,7 +86,7 @@ export default function App() {
       </main>
       <footer className="mx-auto max-w-7xl px-4 pb-8 text-[11px] leading-relaxed text-dim">
         Simulated data modelled on public listings ({fmtDate(data.meta.window_start)} – {fmtDate(data.meta.window_end)}, live stock as of{" "}
-        {fmtDate(data.meta.snapshot_date)}). Not real Cars24 or Spinny figures. Built with Claude Code: data generation, cleaning,
+        {fmtDate(data.meta.snapshot_date)}). Not real Spinny or Cars24 figures. Built with Claude Code: data generation, cleaning,
         modelling and dashboard.
       </footer>
     </AppCtx.Provider>

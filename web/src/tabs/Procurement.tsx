@@ -44,14 +44,14 @@ export default function Procurement() {
   const capital = picks.reduce((s, p) => s + p.count * (p.c.purchase + p.c.refurb), 0);
   const expNet = picks.reduce((s, p) => s + p.count * p.c.net, 0);
   const hubInfo = meta.cities[inp.city].hubs.find((h) => h.name === inp.hub) ?? meta.cities[inp.city].hubs[0];
-  const liveAtHub = data.rows.filter((r) => r.platform === "Cars24" && r.live && r.hub === hubInfo.name).length;
+  const liveAtHub = data.rows.filter((r) => r.platform === "Spinny" && r.live && r.hub === hubInfo.name).length;
   const free = Math.max(0, hubInfo.capacity - liveAtHub);
   const segOpts = Object.entries(meta.segments).map(([k, v]) => ({ value: k, label: v.label }));
   const brandOpts = Object.keys(meta.brands).map((b) => ({ value: b, label: b.replace("Mercedes-Benz", "Mercedes") }));
 
   // ---- charts
   const hist: Data[] = [{
-    type: "histogram", x: mc.profits.map((p) => p / 1e5), nbinsx: 40, marker: { color: C.c24, line: { color: C.panel, width: 1 } },
+    type: "histogram", x: mc.profits.map((p) => p / 1e5), nbinsx: 40, marker: { color: C.own, line: { color: C.panel, width: 1 } },
     hovertemplate: "Net profit ₹%{x} L: %{y} runs<extra></extra>",
   } as Data];
   const shapes = [mc.p10, mc.p50, mc.p90].map((v, i) => ({
@@ -64,7 +64,7 @@ export default function Procurement() {
   const capData: Data[] = [
     { type: "scatter", mode: "lines", x: mc.capital.map((c) => c.day), y: mc.capital.map((c) => c.p90 / 1e7), line: { width: 0 }, showlegend: false, hoverinfo: "skip" },
     { type: "scatter", mode: "lines", x: mc.capital.map((c) => c.day), y: mc.capital.map((c) => c.p10 / 1e7), fill: "tonexty", fillcolor: "rgba(224,96,47,0.18)", line: { width: 0 }, name: "P10–P90", hoverinfo: "skip" },
-    { type: "scatter", mode: "lines", x: mc.capital.map((c) => c.day), y: mc.capital.map((c) => c.p50 / 1e7), line: { color: C.c24, width: 2.5 }, name: "Median",
+    { type: "scatter", mode: "lines", x: mc.capital.map((c) => c.day), y: mc.capital.map((c) => c.p50 / 1e7), line: { color: C.own, width: 2.5 }, name: "Median",
       hovertemplate: "Day %{x}: ₹%{y:.2f} Cr tied up<extra></extra>" },
   ];
   const peak = mc.capital.reduce((a, b) => (b.p50 > a.p50 ? b : a), mc.capital[0]);
@@ -140,7 +140,7 @@ export default function Procurement() {
           )}
           <Card
             title={`Recommended buy list (${picks.length} profiles)`}
-            subtitle={<>Ranked by expected net margin per ₹ invested. Each model is capped at about {RISK[inp.risk].monthsOfSales} month{RISK[inp.risk].monthsOfSales > 1 ? "s" : ""} of its past sales in {inp.city} (sourcing limit). Pay-up-to = what the data says Cars24 typically pays ({fmtPct(R.purchaseCommon, 0)} of fair value; {fmtPct(R.purchaseRare, 0)} for rare brands).</>}
+            subtitle={<>Ranked by expected net margin per ₹ invested. Each model is capped at about {RISK[inp.risk].monthsOfSales} month{RISK[inp.risk].monthsOfSales > 1 ? "s" : ""} of its past sales in {inp.city} (sourcing limit). Pay-up-to = what the data says Spinny typically pays ({fmtPct(R.purchaseCommon, 0)} of fair value; {fmtPct(R.purchaseRare, 0)} for rare brands).</>}
             right={<><SmallButton onClick={() => downloadCsv(csv(), "buy_list")}>CSV</SmallButton><SmallButton onClick={save} title="Save to compare (up to 3)">Save scenario</SmallButton></>}
           >
             <div className="max-h-96 overflow-auto">

@@ -22,12 +22,12 @@ Accuracy is measured on a random 20% of cars the model did not see while fitting
 
 | Hold-out metric | Value |
 |---|---|
-| R² (log price) | 0.995 |
+| R² (log price) | 0.994 |
 | Median error vs listed price | 2.3% |
-| 90th-percentile error vs listed price | 5.3% |
-| Median error vs final sale price | 3.1% |
+| 90th-percentile error vs listed price | 5.7% |
+| Median error vs final sale price | 2.7% |
 
-**Price index** = listed price ÷ fair price. Across Cars24 stock it runs from 0.96 (10th percentile) to 1.04 (90th percentile).
+**Price index** = listed price ÷ fair price. Across Spinny stock it runs from 0.96 (10th percentile) to 1.05 (90th percentile).
 
 **Caveat:** a model fitted on real data would likely show errors of 6–10%. Real cars differ in condition, service history and options, and the simulation does not model those. This should be stated on the Method page.
 
@@ -53,28 +53,28 @@ Accuracy is measured on a random 20% of cars the model did not see while fitting
 
 | Hold-out metric | Value |
 |---|---|
-| Concordance (0.5 = coin toss, 1 = perfect ordering) | 0.80 |
-| Median of predicted ÷ actual days | 0.99 |
-| Cars predicted within 2× of actual | 94% |
+| Concordance (0.5 = coin toss, 1 = perfect ordering) | 0.78 |
+| Median of predicted ÷ actual days | 1.07 |
+| Cars predicted within 2× of actual | 90% |
 
 ## 3. Price elasticity
 
-The coefficient on log(price index) is **8.2** (99% CI 7.0–9.3).
-- Each 1% above fair price adds about **8.5%** to expected days.
-- Each 1% below fair price takes off about **7.9%**.
+The coefficient on log(price index) is **8.3** (99% CI 7.4–9.3).
+- Each 1% above fair price adds about **8.7%** to expected days.
+- Each 1% below fair price takes off about **8.0%**.
 
 The repricing slider, the ageing price-cut suggestions and the fair-price calculator all use this number.
 
 ## 4. Kaplan–Meier curves
 
 These are "% still unsold after N days" curves for days 0–180.
-- They are drawn by platform, by Cars24 segment, by Spinny segment and by km band.
+- They are drawn by platform, by Spinny segment, by Cars24 segment and by km band.
 - They use the full history, including price cuts.
 
 | Platform | Median days |
 |---|---|
-| Cars24 | 26 |
-| Spinny | 33 (time until delisting) |
+| Spinny | 26 |
+| Cars24 | 33 (time until delisting) |
 
 ## 5. Not using the answer key
 

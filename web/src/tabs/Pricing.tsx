@@ -191,13 +191,13 @@ function Calculator() {
   const days = medianDays(M, input);
   const p30 = probSoldBy(M, input, 30);
   const tag = priceTag(1 + adj / 100);
-  const similar = data.rows.filter((r) => r.platform === "Cars24" && r.sold && r.model === model && Math.abs(r.year - y) <= 1 && Math.abs(r.km - km) <= 15_000);
+  const similar = data.rows.filter((r) => r.platform === "Spinny" && r.sold && r.model === model && Math.abs(r.year - y) <= 1 && Math.abs(r.km - km) <= 15_000);
   const simMed = median(similar.map((r) => r.salePrice!));
   const curveX: number[] = [];
   for (let a = -10; a <= 15; a += 0.5) curveX.push(a);
   const curve: Data[] = [
     { type: "scatter", mode: "lines", x: curveX.map((a) => lakh(fair * (1 + a / 100))), y: curveX.map((a) => medianDays(M, { ...input, price_index: 1 + a / 100 })),
-      line: { color: C.c24, width: 2 }, hovertemplate: "₹%{x:.1f} L → %{y:.0f} days<extra></extra>", name: "Expected days" },
+      line: { color: C.own, width: 2 }, hovertemplate: "₹%{x:.1f} L → %{y:.0f} days<extra></extra>", name: "Expected days" },
     { type: "scatter", mode: "markers", x: [lakh(price)], y: [days], marker: { size: 12, color: C.gold, line: { color: C.ink, width: 2 } },
       hovertemplate: "Your price: ₹%{x:.1f} L → %{y:.0f} days<extra></extra>", name: "Your price" },
   ];
@@ -283,7 +283,7 @@ function Mispriced() {
   const snap = meta.snapshot_date;
   const [hi, setHi] = useState(1.06);
   const [lo, setLo] = useState(0.96);
-  const live = useMemo(() => applyFilters(data.rows, { ...filters, platform: "Cars24" }).filter((r) => r.platform === "Cars24" && r.live), [data.rows, filters]);
+  const live = useMemo(() => applyFilters(data.rows, { ...filters, platform: "Spinny" }).filter((r) => r.platform === "Spinny" && r.live), [data.rows, filters]);
   const items = live.map((r) => {
     const pi = r.price / r.fair;
     const over = pi > hi;
