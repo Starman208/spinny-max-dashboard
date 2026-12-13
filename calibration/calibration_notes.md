@@ -16,14 +16,14 @@ The 62 rows we kept are in `calibration_samples.csv`. `in_scope = 0` marks premi
 
 So on public pages Spinny shows more luxury stock per city than Cars24's owned stock (roughly 41–53 vs 6–17). Every Spinny car is Spinny's own stock; most Cars24 luxury listings are direct sellers.
 
-We didn't open Wayback Machine saves this round. [SPINNY DATA NEEDED] Older Spinny luxury counts (for a trend) have not been checked.
+We didn't open Wayback Machine saves this round, so there is no older Spinny count to compare with.
 
 ## What the listing cards show
 
 **Spinny:** current price plus a struck-through price on almost every card (`34.98 Lakh` / `35.90 Lakh`), km rounded to 0.5k (`30K km`, `59.5K km`), reg without a dash (`HR98`), hub name (Sector 29 Gurgaon, Nehru Place, Sector 4 Greater Noida, Mantri Commercio Bellandur, Hunasamaranahalli Yelahanka). Many struck discounts are a token **₹10,000**; real ones are **1–7%** (e.g. ₹92k on a Q5, ₹1.5L on an A4).
 - The Spinny Delhi NCR filter lists 14 hubs. We model only a handful of luxury hubs per city. Delhi NCR and Bengaluru use hub names seen on the cards; the other cities use generic "(simulated)" names.
 - Spinny cars in the sample: 2014–2025 models (median 2020), 13.5k–89k km (median 44.5k).
-- The simulator's internal price-cut history (pattern 8: 3–5% cuts around day 21) is an assumption. The struck prices suggest real cuts of 1–7%. [SPINNY DATA NEEDED] Spinny Max's actual repricing rules.
+- The simulator's internal price-cut history (pattern 8: 3–5% cuts around day 21) is an assumption. The struck prices suggest real cuts of 1–7%.
 
 **Cars24 (competitor):** year + model + variant (variant often in CAPS, e.g. `SDRIVE 18D M SPORT`), km as `27,720 km` (Indian grouping, e.g. `1,39,131 km`), fuel, `Auto`, reg code like `UP-32` / `HR-26` / `DL-1C` / `KA-51`, EMI, price as `₹48.81 lakh`. A struck-through older price appears **only on some direct-seller cards** (e.g. `₹54.00L` → `₹52.89 lakh`). Brand is spelled `Mercedes Benz` and `Landrover` (no hyphen or space).
 - Cards marked "Includes RC transfer & more" sit at mall/hub-style locations (Noida, Rohini, Greater Noida, Rajouri Garden, Gurgaon; Bellandur and Bellahalli in Bengaluru). Cards marked "Price Negotiable" show a seller's locality. We **infer** the first group is Cars24's owned/hub stock: 12 of the 20 visible Delhi cards (page total 17) and 4 of 20 in Bengaluru (page total 6), which fits.
@@ -60,6 +60,6 @@ Stored per model in `config.yaml` (`new_price_lakh`). These are **rounded mid-va
 The dashboard's colours come from Spinny's public site palette (red `#ED264F`, deep purple `#2E054E`), read from spinny.com on 13 Dec 2026. No Spinny logo or other brand assets are used. Cars24 is drawn in a neutral teal, not in its own brand colours.
 
 ## Assumptions (not observed, configurable)
-- Annual volume and target: **[SPINNY DATA NEEDED]**. No Spinny Max sales figure or target is filled in. The dashboard leaves the target box empty until one is entered (`assumptions.annual_target`).
-- Simulated volumes: ~1,100 Spinny luxury sales in the 12-month window + ~90 live; ~800 Cars24 luxury listings delisted + ~70 live. These are sized to the public stock counts above and are not real sales figures. [SPINNY DATA NEEDED] real Spinny Max volumes.
-- Hub capacities: placeholders. [SPINNY DATA NEEDED] which hubs hold Spinny Max stock, and their capacity.
+- Annual target: **fictional**, default 1,500 cars (`assumptions.annual_target`), on a slider the viewer can move. Spinny Max's real figures are not public.
+- Simulated volumes: ~1,100 Spinny luxury sales in the 12-month window + ~90 live; ~800 Cars24 luxury listings delisted + ~70 live. These are fictional, sized to the public stock counts above.
+- Hub capacities: fictional.

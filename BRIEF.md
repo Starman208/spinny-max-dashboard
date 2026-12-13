@@ -6,17 +6,17 @@
 
 ## 0. Context (read first)
 
-I'm a B.Com student pitching to **Spinny's luxury used-car business (Spinny Max)**: the team that buys, refurbishes and sells used luxury cars from Spinny's own stock. [CONFIRM: Spinny's current name for the luxury section; the repo assumes "Spinny Max".]
+I'm a B.Com student pitching to **Spinny's luxury used-car business (Spinny Max)**: the team that buys, refurbishes and sells used luxury cars from Spinny's own stock.
 
-- **Who I'm pitching to:** [SPINNY DATA NEEDED: POC name], [SPINNY DATA NEEDED: role / team].
-- **The problem or angle I'm pitching:** [SPINNY DATA NEEDED: the specific problem or angle, e.g. what they told me, or what I want to show them].
-- **Any numbers they've shared:** [SPINNY DATA NEEDED: volumes, targets, hubs, anything real]. Until then, every number is simulated or a placeholder.
+- **Who I'm pitching to:** several people on the Spinny Max team (not one fixed contact), so nothing in the dashboard names a person.
+- **The angle:** show that I can build a decision-grade dashboard with Claude Code, on the questions a luxury owned-stock team faces every week.
+- **Real Spinny numbers:** none. Every volume, target, capacity and margin is **fictional**, sized to look realistic, and labelled as simulated.
 
 **Goal:** build a proof-of-concept analytics dashboard, on **simulated data modelled on real public listings**, that shows:
 1. I can build a serious, decision-grade analytics tool with AI (Claude Code).
 2. I understand the business: procurement, pricing, inventory ageing, hub logistics, and the competitor (Cars24).
 
-**Audience:** [SPINNY DATA NEEDED: who opens the link, and on what channel]. Assume one senior person opening a link **on their phone first**. They know the real numbers, so the data must look realistic and every chart must answer a real business question.
+**Audience:** people on the Spinny Max team, each opening the link opening a link **on their phone first**. They know the real numbers, so the data must look realistic and every chart must answer a real business question.
 
 **Non-negotiables**
 - The data is **simulated**. Show it clearly in a header badge and on a Method page. Never present outputs as real Spinny or Cars24 facts.
@@ -76,7 +76,7 @@ Record per model where visible: year, variant, km, fuel, transmission, registrat
 - Spinny luxury cards show year, model, variant, km rounded to 0.5k ("59.5K km"), fuel, transmission, reg code without a dash ("HR98"), a current price with a struck-through earlier price on almost every card, and a hub name (e.g. "Sector 29, Gurgaon", "Nehru Place", "Mantri Commercio, Bellandur").
 - On 12 Dec 2026 the Spinny Delhi NCR luxury page showed **47–53 cars** (52 on 13 Dec) and Bengaluru **41**. Cars24's Luxe pages showed 47 in Delhi NCR (only 17 Cars24-owned) and 31 in Bengaluru (6 owned).
 - Cars24's Luxe filter includes premium mass-market models (Fortuner, Endeavour, Gloster). **We exclude these.** Luxury is defined by brand (section 3).
-- Spinny Max sales last year and this year's target: **[SPINNY DATA NEEDED]**. Treat any number as a **configurable assumption** only; the dashboard leaves the target empty until one is entered.
+- Spinny Max sales last year and this year's target are not public. The dashboard uses a **fictional** annual target (default 1,500) on a slider the viewer can move, labelled "assumption".
 
 Write findings into `calibration/calibration_notes.md`. Keep the sample to tens of rows, not thousands.
 
@@ -101,13 +101,13 @@ Write findings into `calibration/calibration_notes.md`. Keep the sample to tens 
 Tag each model with a **segment**: entry sedan, mid sedan, large sedan, entry SUV, mid SUV, large SUV, EV, hatch, performance. Look up **approximate current new ex-showroom prices** per model and store them in `config.yaml`. They anchor the depreciation engine.
 
 **Cities and hubs** (owned stock sits at hubs):
-- Delhi NCR: Sector 29 Gurgaon, Nehru Place. Bengaluru: Mantri Commercio Bellandur, Hunasamaranahalli Yelahanka. Hub names observed on Spinny's public luxury listings; capacities are placeholders. [SPINNY DATA NEEDED: which hubs hold Spinny Max stock.]
+- Delhi NCR: Sector 29 Gurgaon, Nehru Place. Bengaluru: Mantri Commercio Bellandur, Hunasamaranahalli Yelahanka. Hub names observed on Spinny's public luxury listings; capacities are fictional.
 - Mumbai: 2 hubs, Hyderabad: 1 hub, Chandigarh Tricity: 1 hub. Use **generic names** for these, e.g. "Mumbai Hub – West (simulated)".
 
 **Time window:** 12 months, **1 Dec 2025 – 30 Nov 2026**, plus current live stock as of 12 Dec 2026.
 
 **Volumes** (all in `config.yaml`):
-- Spinny owned stock: **~1,100 cars sold** in the window across the 5 cities, plus **~90 currently live** (sized to the public stock counts; [SPINNY DATA NEEDED: real volumes]). The annual target box on the dashboard starts empty ([SPINNY DATA NEEDED]), is editable and labelled "assumption".
+- Spinny owned stock: **~1,100 cars sold** in the window across the 5 cities, plus **~90 currently live** (fictional, sized to the public stock counts). The annual target is a slider (default 1,500, fictional), labelled "assumption".
 - Cars24 (luxury brands only): **~800 listings** in the window plus ~70 live.
 - City split (Spinny): Delhi NCR 35%, Mumbai 22%, Bengaluru 20%, Hyderabad 13%, Chandigarh 10%.
 
@@ -215,7 +215,7 @@ Put every pattern and its exact strength in `config.yaml` **and** document them 
 - Export: download current view as CSV and PNG.
 
 ### Tab 1: Overview (readable in 30 seconds)
-- Top numbers: cars sold (period), **run-rate vs annual target** (editable target, empty until a Spinny figure is entered, marked "assumption"), median days-to-sell, average gross and net margin %, live stock count, ageing alerts (>45 days), average Spinny-vs-Cars24 price gap.
+- Top numbers: cars sold (period), **run-rate vs annual target** (target on a slider, fictional default 1,500, marked "assumption"), median days-to-sell, average gross and net margin %, live stock count, ageing alerts (>45 days), average Spinny-vs-Cars24 price gap.
 - City/hub cards (or an India map) coloured by median days-to-sell.
 - Monthly sales and median days-to-sell trend (shows seasonality).
 - 3 automatically generated insight cards.

@@ -117,16 +117,14 @@ export default function Overview() {
               <div className={`tabular mt-1 text-2xl font-semibold sm:text-[28px] ${targetPct == null ? "text-dim" : narrowed ? "text-text" : targetPct >= 1 ? "text-good" : targetPct >= 0.85 ? "text-warn" : "text-bad"}`}>
                 {targetPct == null ? "—" : fmtPct(targetPct, 0)}
               </div>
-              <label className="mt-0.5 flex items-center gap-1 text-xs text-muted">
-                {fmtInt(runRate)}/yr vs
-                <input
-                  type="number" min={100} step={50} value={settings.annualTarget ?? ""} placeholder="target" aria-label="Annual target (cars)"
-                  onChange={(e) => setSettings({ ...settings, annualTarget: +e.target.value > 0 ? +e.target.value : null })}
-                  className="w-16 rounded border border-line bg-panel2 px-1 py-0.5 text-text"
-                />
-              </label>
-              {settings.annualTarget == null ? <div className="text-[11px] text-gold">[SPINNY DATA NEEDED] Enter Spinny Max's annual target</div>
-                : narrowed && <div className="text-[11px] text-dim">Selection's share of the company-wide target</div>}
+              <div className="mt-0.5 text-xs text-muted">
+                {fmtInt(runRate)}/yr vs target <b className="tabular text-text">{fmtInt(settings.annualTarget ?? 0)}</b>
+              </div>
+              <input
+                type="range" className="single mt-1" min={500} max={3000} step={50} value={settings.annualTarget ?? 1500}
+                aria-label="Annual target (cars)" onChange={(e) => setSettings({ ...settings, annualTarget: +e.target.value })}
+              />
+              <div className="text-[11px] text-dim">{narrowed ? "Selection's share of the company-wide target" : "Fictional target: drag to set your own"}</div>
             </div>
             <Kpi label="Median days to sell" value={fmtDays(median(soldS.map((r) => r.days!)))} sub={`P90 ${fmtDays(quant(soldS, 0.9))}`} />
             <Kpi label="Gross / net margin" value={<>{fmtPct(mean(gm), 1)} <span className="text-base text-muted">/ {fmtPct(mean(nm), 1)}</span></>}

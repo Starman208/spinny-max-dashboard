@@ -15,10 +15,10 @@ meta:
   title: "Luxury Stock Intelligence (concept build for Spinny Max by Tushar Gupta)"
 
 assumptions:                          # shown in the dashboard and marked "assumption"
-  annual_target: null                 # [SPINNY DATA NEEDED] Spinny Max annual sales target; enter on the dashboard
-  last_year_sales: null               # [SPINNY DATA NEEDED] Spinny Max sales last year
+  annual_target: 1500                 # fictional default; a slider on the dashboard
+  last_year_sales: 900                # fictional
 
-volumes:                              # simulated scale, not real figures. [SPINNY DATA NEEDED] real Spinny Max volumes
+volumes:                              # fictional scale, not real figures
   spinny_sold: 1100                   # public pages show more Spinny luxury stock than Cars24 owned stock (calibration notes)
   spinny_live: 90
   cars24_listings: 800                # competitor: delisted within window (proxy for sold)
@@ -179,8 +179,7 @@ cities:
     days_mult: 0.95
     price_mult: 1.00
     hubs:
-      # Hub names as seen on Spinny's public luxury listings (12 Dec 2026). Capacities are placeholders.
-      # [SPINNY DATA NEEDED] which hubs hold Spinny Max stock, and their real capacities
+      # Hub names as seen on Spinny's public luxury listings (12 Dec 2026). Capacities are fictional.
       - {name: "Sector 29, Gurgaon", state: HR, capacity: 24}
       - {name: "Nehru Place, Delhi", state: DL, capacity: 19}
   Mumbai:
@@ -272,7 +271,7 @@ hub_split_first: 0.55                 # in 2-hub cities, share of stock at the f
 
 arrivals:                             # how cars arrive for listing over time
   start: 2025-06-01                   # simulate from here so Dec 2025 already has a full pipeline
-  spinny_growth_per_month: 0.035      # placeholder: luxury vertical scaling up. [SPINNY DATA NEEDED] real growth
+  spinny_growth_per_month: 0.035      # fictional: luxury vertical scaling up
   cars24_growth_per_month: 0.01
   follow_seasonality: true            # procurement leans into festive months too
 colours: {White: 0.30, Black: 0.22, Grey: 0.16, Silver: 0.10, Blue: 0.09, Red: 0.05, Brown: 0.05, Green: 0.03}
@@ -299,7 +298,7 @@ pricing:
   # price index = first listed ÷ book. Right-skewed: base + Gamma(shape, scale).
   # Mean 0.99, ~0.93–1.12 spread. (A 1.03 mean pushed gross margin above the 6–9% target.)
   price_index: {base: 0.925, gamma_shape: 3, gamma_scale: 0.02, max: 1.13}
-  negotiation: [0.97, 1.00]           # final = last listed × U(a,b): offers/discounts at sale. [SPINNY DATA NEEDED] real sale-vs-listed gap
+  negotiation: [0.97, 1.00]           # final = last listed × U(a,b): offers/discounts at sale (fictional)
 
 refurb:                               # % of (noisy) fair value
   old_age: 5                          # "old" for refurb purposes (matches pattern 13)

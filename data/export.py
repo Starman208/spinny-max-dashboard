@@ -144,8 +144,8 @@ def method(models: dict) -> dict:
             "(12 Dec 2026); nothing here is a real Spinny or Cars24 figure.",
             "Cars24 'sold' means the listing disappeared from the site (delisted). Delisted is not always sold.",
             "Purchase prices, refurb costs and margins are simulated; Cars24 margins are not visible at all.",
-            "The annual target and last year's volume are not filled in yet ([SPINNY DATA NEEDED]); enter a target on the dashboard.",
-            "Delhi NCR and Bengaluru hub names are as seen on Spinny's public luxury listings; other cities use generic names, and all capacities are placeholders ([SPINNY DATA NEEDED]).",
+            "The annual target (default 1,500, on a slider) and last year's volume (900) are fictional assumptions.",
+            "Delhi NCR and Bengaluru hub names are as seen on Spinny's public luxury listings; other cities use generic names, and all capacities are fictional.",
             "Models are fitted on about 1,200 simulated Spinny cars; small groups (under 15 cars) are flagged as low-confidence.",
         ],
         "real_data_plan": [

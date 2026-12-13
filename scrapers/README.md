@@ -13,7 +13,7 @@ real source ──► scrapers/adapter_template.py ──► data/clean.py ─�
 ## Steps
 
 1. **Get the data.**
-   - *Spinny Max owned stock:* an internal export ([SPINNY DATA NEEDED]: which system it comes from and its column names) (procurement, listing, price changes, sale) is the right source. It has purchase prices and refurb costs, which no public page shows.
+   - *Spinny Max owned stock:* an internal export (procurement, listing, price changes, sale) is the right source. It has purchase prices and refurb costs, which no public page shows.
    - *Cars24:* public listing pages only, captured as a daily snapshot. Each listing's first and last date seen give `first_seen_date` / `last_seen_date`. A listing that disappears is treated as "delisted" (a proxy for sold).
 2. **Edit the maps** at the top of `adapter_template.py`: `SPINNY_FIELD_MAP`, `SPINNY_STATUS_MAP`, `CITY_MAP` (and the Cars24 maps). Values can stay messy. `clean.py` handles text prices ("₹25.90 lakh"), "79,874 km", brand spellings and dd/mm/yyyy dates, and logs every fix.
 3. **Check it:** `.venv/bin/python scrapers/adapter_template.py --dry-run` shows a sample export going through the real cleaner.
