@@ -8,6 +8,7 @@ export const TABS = [
   { id: "compare", label: "vs Cars24" },
   { id: "procurement", label: "Procurement" },
   { id: "logistics", label: "Hubs & ageing" },
+  { id: "data", label: "Data" },
   { id: "method", label: "Method" },
 ] as const;
 export type TabId = (typeof TABS)[number]["id"];

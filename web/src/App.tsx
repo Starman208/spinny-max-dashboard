@@ -14,6 +14,7 @@ const Pricing = lazy(() => import("./tabs/Pricing"));
 const Compare = lazy(() => import("./tabs/Compare"));
 const Procurement = lazy(() => import("./tabs/Procurement"));
 const Logistics = lazy(() => import("./tabs/Logistics"));
+const Data = lazy(() => import("./tabs/Data"));
 const Method = lazy(() => import("./tabs/Method"));
 
 const tabFromHash = (): TabId => {
@@ -81,6 +82,7 @@ export default function App() {
           {tab === "compare" && <Compare />}
           {tab === "procurement" && <Procurement />}
           {tab === "logistics" && <Logistics />}
+          {tab === "data" && <Data />}
           {tab === "method" && <Method />}
         </Suspense>
       </main>
